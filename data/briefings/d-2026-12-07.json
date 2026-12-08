@@ -1,0 +1,54 @@
+{
+  "kind": "daily",
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T05:23:54Z",
+  "mood": "mixed",
+  "headline": "Fed and CPI week begins after tech jitters",
+  "summary": "Search returned no confirmed index, yield, FX, commodity or crypto levels dated within two days, so price tiles are omitted. The week is dominated by the FOMC decision and US CPI, plus RBA, RBNZ, SNB, BoC and UK GDP.",
+  "tiles": [],
+  "top": [
+    {
+      "title": "FOMC decision and US CPI headline the week",
+      "why": "Newsquawk's week-ahead lists the Fed meeting and US CPI as the key events. A hawkish tilt or hot CPI would pressure equities, crypto and gold while lifting the dollar and yields.",
+      "cls": "macro",
+      "impact": "high",
+      "assets": ["US10Y", "DXY", "SPX", "Gold"]
+    },
+    {
+      "title": "Tech jitters carried into the weekend",
+      "why": "US stock futures were mostly lower on Dec 4 as tech jitters returned, and Saxo cited an OpenAI growth-target miss weighing on risk sentiment. Continued AI-complex weakness would weigh on Nasdaq and high-beta crypto.",
+      "cls": "stocks",
+      "impact": "med",
+      "assets": ["NDX", "NVDA", "BTC"]
+    },
+    {
+      "title": "Wave of central-bank decisions this week",
+      "why": "RBA, RBNZ, SNB and BoC meet this week alongside UK GDP. Surprises can move FX crosses and global yields.",
+      "cls": "fx",
+      "impact": "med",
+      "assets": ["AUD", "NZD", "CHF", "CAD", "GBP"]
+    }
+  ],
+  "calendar": [],
+  "watch": [
+    "FOMC rate decision and guidance",
+    "US CPI print",
+    "AI/tech sentiment after OpenAI target-miss reports",
+    "RBA, RBNZ, SNB, BoC decisions",
+    "UK GDP"
+  ],
+  "sources": [
+    {
+      "title": "Newsquawk: Week in Focus Dec 7-11 2026",
+      "url": "https://www.newsquawk.com/headlines/week-in-focus-december-7-11th-2026---highlights-include-fomc-us-cpi-rba-rbnz-snb-boc-and-uk-gdp"
+    },
+    {
+      "title": "Morningstar: Stock Futures Mostly Lower as Tech Jitters Return",
+      "url": "https://www.morningstar.com/news/dow-jones/202612043365/stock-futures-mostly-lower-as-tech-jitters-return-update"
+    },
+    {
+      "title": "Saxo Market Quick Take 4 Dec 2026",
+      "url": "https://www.home.saxo/en-gb/content/articles/macro/market-quick-take--risk-sentiment-dips-on-openai-growth-target-miss--4-december-2026-04122026"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "kind": "daily",
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T06:00:00Z",
+  "mood": "risk-off",
+  "headline": "AI doubts hit tech; Fed hike looms with yields above 5%",
+  "summary": "US stocks sold off Friday on AI-spending doubts while the 10y stayed above 5% ahead of Wednesday's expected Fed hike. Levels are from the latest confirmed closes (Dec 4, some Dec 7 snapshots); no fresh overnight Asia/Europe wrap or futures could be confirmed, so those are omitted.",
+  "tiles": [
+    { "label": "S&P 500", "value": "7,297.07", "change": -1.47 },
+    { "label": "Nasdaq", "value": "24,186.78", "change": -2.37 },
+    { "label": "Dow", "value": "50,760.79", "change": -0.77 },
+    { "label": "VIX", "value": "21.67", "change": 17.39 },
+    { "label": "US 10y yield", "value": "5.022%", "change": null },
+    { "label": "Dollar index", "value": "104.95", "change": -0.09 },
+    { "label": "WTI", "value": "$83.15", "change": -1.43 },
+    { "label": "Gold", "value": "$3,779", "change": -0.1 },
+    { "label": "Bitcoin", "value": "$46,675", "change": 0.61 }
+  ],
+  "top": [
+    {
+      "title": "AI-return doubts slam tech",
+      "why": "Nasdaq fell 2.37% Friday with Oracle, AMD and Broadcom down 8-9%; the S&P had its worst day since Nov 20. Pressure on AI names may persist into Broadcom and Adobe earnings Wednesday.",
+      "cls": "stocks",
+      "impact": "high",
+      "assets": ["NDX", "ORCL", "AVGO", "AMD"]
+    },
+    {
+      "title": "Fed expected to hike Wednesday",
+      "why": "Markets priced about 96% odds of a 25bp hike to 4.00-4.25% on Dec 9, with the dot plot and guidance the focus. A hawkish tone would lift yields and the dollar and pressure equities and gold.",
+      "cls": "macro",
+      "impact": "high",
+      "assets": ["US10Y", "DXY", "SPX"]
+    },
+    {
+      "title": "10y yield holds above 5%",
+      "why": "The 10-year closed at 5.022% Friday even as stocks fell, tightening financial conditions. Further rises would weigh on valuations of long-duration tech.",
+      "cls": "macro",
+      "impact": "high",
+      "assets": ["US10Y", "QQQ"]
+    },
+    {
+      "title": "Bitcoin at multi-year lows",
+      "why": "Bitcoin dropped to a two-year low near $50.9k last week and sits around $46.7k after record spot ETF outflows and encryption-related selling. Weak momentum risks further liquidation.",
+      "cls": "crypto",
+      "impact": "high",
+      "assets": ["BTC", "ETH"]
+    },
+    {
+      "title": "Gold rebounds, oil eases",
+      "why": "Gold rallied toward $3,780 as softer ADP hiring and crypto outflows drove haven demand, while WTI slipped to about $83 on supply-glut worries despite Gulf shipping risks. A hawkish Fed is the main risk to gold.",
+      "cls": "commodities",
+      "impact": "med",
+      "assets": ["XAU", "WTI", "Brent"]
+    },
+    {
+      "title": "Dollar near 20-month highs",
+      "why": "DXY sits around 104.7-105 after three straight monthly gains, supported by rate-hike pricing. A stronger dollar pressures commodities and emerging-market assets.",
+      "cls": "fx",
+      "impact": "med",
+      "assets": ["DXY", "EURUSD", "USDJPY"]
+    }
+  ],
+  "calendar": [
+    { "time": "05:30", "event": "RBA policy decision", "importance": 2, "note": "Expected hold at 4.85%; Bullock speaks (time approximate)" },
+    { "time": "15:30", "event": "US trade balance (Oct)", "importance": 1, "note": "Time approximate" },
+    { "time": "19:00", "event": "EIA Short-Term Energy Outlook", "importance": 2, "note": "Time approximate" },
+    { "time": "23:00", "event": "Synopsys earnings", "importance": 2, "note": "After US close; time approximate" }
+  ],
+  "watch": [
+    "Fed decision and dot plot Wed Dec 9",
+    "Broadcom and Adobe earnings Wed",
+    "US CPI Thu Dec 10",
+    "10y yield vs 5%",
+    "Bitcoin $50k area and ETF flows"
+  ],
+  "sources": [
+    { "title": "S&P 500 ends the week flat after 1.47% Friday drop", "url": "https://journalarta.com/en/2026/12/05/sp-500-ends-the-week-flat-after-a-1-47-friday-drop-with-6910-in-focus/" },
+    { "title": "Gold jumps 2.6% as bitcoin hits a two-year low", "url": "https://www.nationthailand.com/business/40074245" },
+    { "title": "Newsquawk weekly economic release 7th-11th December 2026", "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-7th-11th-december-2026" },
+    { "title": "Trading Economics Week Ahead Dec 7", "url": "https://tradingeconomics.com/articles/12042026175734.htm" },
+    { "title": "FXStreet: December Fed gauntlet", "url": "https://www.fxstreet.com/analysis/gold-bitcoin-and-oil-navigating-the-december-fed-gauntlet-after-a-bruising-november-202612010924" }
+  ]
+}
