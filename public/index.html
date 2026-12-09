@@ -446,6 +446,8 @@ a{color:var(--plum);text-underline-offset:2px}
     settle(); render();
   }
   /* The briefings arrive as one small file the site rebuilds whenever a new briefing is saved. */
+  var DATA_URL = 'https://raw.githubusercontent.com/gks-alter-ego/market-tape/data/briefings.json';
+  var BACKUP_URL = 'https://cdn.jsdelivr.net/gh/gks-alter-ego/market-tape@data/briefings.json';
   var pulling = false;
   function pull(){
     if (pulling) return;
@@ -457,14 +459,35 @@ a{color:var(--plum);text-underline-offset:2px}
     }, 10000);
     var stop = function(){ if (timer){ clearTimeout(timer); timer = null; } };
     var failed = function(){ stop(); pulling = false; state.loaded = true; if (state.docs.length) state.unsure = true; else state.problem = 'down'; render(); };
-    fetch('briefings.json', { cache: 'no-cache' }).then(function(r){
-      if (!r.ok) throw new Error('http ' + r.status);
-      return r.json();
-    }).then(function(j){
-      stop(); pulling = false; state.unsure = false;
-      var docs = rows(j && j.briefings);
+    /* Newest briefings live on the repo's data branch, so a new one needs no site deploy.
+       If that cannot be reached, use the copy shipped with the site, then the last one this device saw. */
+    var get = function(url){
+      return fetch(url, { cache: 'no-store' }).then(function(r){
+        if (!r.ok) throw new Error('http ' + r.status);
+        return r.json();
+      }).then(function(j){
+        if (!j || !Array.isArray(j.briefings) || !j.briefings.length) throw new Error('empty');
+        return j;
+      });
+    };
+    var minute = Math.floor(Date.now() / 60000);
+    get(DATA_URL + '?v=' + minute).then(function(j){
+      try { localStorage.setItem('mt-last', JSON.stringify(j)); } catch (e) {}
+      return { j: j, live: true };
+    }).catch(function(){
+      return get(BACKUP_URL).then(function(j){ return { j: j, live: false }; });
+    }).catch(function(){
+      return get('briefings.json').then(function(j){ return { j: j, live: false }; });
+    }).catch(function(){
+      var saved = null;
+      try { saved = JSON.parse(localStorage.getItem('mt-last') || 'null'); } catch (e) {}
+      if (!saved || !Array.isArray(saved.briefings)) throw new Error('nothing');
+      return { j: saved, live: false };
+    }).then(function(res){
+      stop(); pulling = false; state.unsure = !res.live;
+      var docs = rows(res.j.briefings);
       docs.sort(function(a, b){ return a.date < b.date ? 1 : a.date > b.date ? -1 : 0; });
-      accept(docs.slice(0, 90), true);
+      accept(docs.slice(0, 90), res.live);
     }).catch(failed);
   }
   function connect(){

@@ -7,7 +7,7 @@ A calm daily and weekly briefing on markets and the economy, installable on a ph
 - `scripts/build.mjs` merges the briefing files into `briefings.json` at build time (newest 90)
 - `netlify.toml` build settings: command `node scripts/build.mjs`, publish `dist`
 
-Adding a briefing = adding one JSON file to `data/briefings/` and pushing; Netlify rebuilds and the app shows it.
+New briefings do NOT go on this branch. They go on the `data` branch (see its README), which Netlify does not deploy, and the app reads `briefings.json` from there at runtime. `data/briefings/` here is only the fallback copy shipped with the site. Push to `main` only to change the app itself: every push to `main` is a Netlify production deploy.
 
 ## Briefing file shape
 `kind` ("daily"|"weekly"), `date` (YYYY-MM-DD), `generatedAt` (ISO UTC), `mood` ("risk-on"|"risk-off"|"mixed"), `headline`, `summary`, optional `tilesNote`,

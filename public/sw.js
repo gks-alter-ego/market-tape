@@ -1,5 +1,5 @@
 /* Keeps the shell available offline; briefings are fetched fresh when there is a connection. */
-var SHELL = 'mt-shell-v1';
+var SHELL = 'mt-shell-v2';
 var FILES = ['./', 'index.html', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/favicon.svg'];
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(SHELL).then(function (c) { return c.addAll(FILES); }).then(function () { return self.skipWaiting(); }));
