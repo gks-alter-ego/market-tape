@@ -1,0 +1,81 @@
+{
+  "kind": "daily",
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T07:58:00Z",
+  "mood": "risk-off",
+  "headline": "Fed decision day after Nvidia and Tesla sink tech",
+  "summary": "The Fed is expected to raise rates tonight (21:00 Athens) after Monday's tech-led drop took US stocks to their lowest close since late November. Tuesday's US close and a fresh bitcoin level could not be confirmed, so the numbers below are Monday's closes.",
+  "tilesNote": "Monday 7 December closes. Tuesday's close could not be confirmed.",
+  "tiles": [
+    { "label": "S&P 500", "value": "Lowest since 25 Nov", "change": -1.0 },
+    { "label": "Nasdaq", "value": "Lowest since 25 Nov", "change": -1.5 },
+    { "label": "Dow", "value": "Lowest since 25 Nov", "change": -0.7 },
+    { "label": "VIX", "value": "23.64", "change": 9.09 },
+    { "label": "WTI", "value": "$81.30", "change": -2.2 },
+    { "label": "Tesla", "value": "$368.12", "change": -10.4 }
+  ],
+  "top": [
+    {
+      "title": "Fed decision tonight, hike priced in",
+      "why": "Markets put about 94% odds on a quarter-point hike to 4.00-4.25%, so the dot plot and Chair Warsh's tone matter more than the move. A hawkish message would lift yields and the dollar and pressure stocks, gold and crypto.",
+      "cls": "macro",
+      "impact": "high",
+      "assets": ["US10Y", "DXY", "SPX", "Gold"]
+    },
+    {
+      "title": "Nvidia delays filing, AI stocks slide",
+      "why": "Nvidia fell 5.7% Monday after delaying its quarterly filing and disclosing weaknesses in its financial controls, dragging chip and AI names. Its CEO faces a closed House hearing on Dec 10, so the pressure can continue.",
+      "cls": "stocks",
+      "impact": "high",
+      "assets": ["NVDA", "NDX", "SOX"]
+    },
+    {
+      "title": "Tesla sinks as SpaceX merger talks end",
+      "why": "Tesla dropped 10.4% to $368.12 on Monday after the two companies ended merger talks over valuation. Together with Nvidia it made up about half of the S&P 500's 1% fall.",
+      "cls": "stocks",
+      "impact": "high",
+      "assets": ["TSLA", "SPX"]
+    },
+    {
+      "title": "Oil at a two-week low",
+      "why": "WTI fell 2.2% to $81.30 on Monday, its lowest close since Nov 23. Lower oil eases inflation pressure a little going into the Fed and Thursday's CPI.",
+      "cls": "commodities",
+      "impact": "med",
+      "assets": ["WTI", "Brent"]
+    },
+    {
+      "title": "Gold holds near a two-week high",
+      "why": "Gold pulled back from a two-week high early Monday, near $3,760, and was reported 0.5% higher by the US close. The Fed's guidance tonight is the main risk in either direction.",
+      "cls": "commodities",
+      "impact": "med",
+      "assets": ["Gold"]
+    },
+    {
+      "title": "Dollar eases before the Fed",
+      "why": "The dollar slipped 0.3% on Monday from its recent highs. A hawkish Fed would push it back up, which weighs on commodities and emerging markets.",
+      "cls": "fx",
+      "impact": "low",
+      "assets": ["DXY", "EURUSD"]
+    }
+  ],
+  "calendar": [
+    { "time": "16:45", "event": "Bank of Canada rate decision", "importance": 2, "note": "Time approximate" },
+    { "time": "21:00", "event": "Fed rate decision and projections", "importance": 3, "note": "Quarter-point hike expected" },
+    { "time": "21:30", "event": "Fed Chair Warsh press conference", "importance": 3 },
+    { "time": "23:15", "event": "Broadcom earnings", "importance": 2, "note": "After the US close; time approximate" }
+  ],
+  "watch": [
+    "Fed dot plot and Warsh's tone",
+    "Broadcom results after the close",
+    "Nvidia: filing delay and Dec 10 hearing",
+    "US CPI tomorrow, 15:30",
+    "Bitcoin: no confirmed level today"
+  ],
+  "sources": [
+    { "title": "Anadolu: US stocks close lower on Tesla-SpaceX fallout, Nvidia delay", "url": "https://aa.com.tr/en/economy/us-stocks-close-lower-on-tesla-spacex-fallout-nvidia-delay/4151203" },
+    { "title": "TheStreet Pro: AI names and Tesla drag S&P 500 to its lowest close since before Thanksgiving", "url": "https://pro.thestreet.com/market-commentary/ai-names-and-tesla-drag-sp-500-to-its-lowest-close-since-before-thanksgiving" },
+    { "title": "How major US stock indexes fared Monday 12/7/2026", "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-monday-1272026-nid07122026/" },
+    { "title": "Traders cut gold and Nasdaq bets before a Fed hike priced at 94%", "url": "https://www.financialcontent.com/article/optimistfi-2026-12-7-traders-cut-gold-and-nasdaq-bets-before-a-fed-hike-priced-at-94" },
+    { "title": "Khaleej Times: Gold retreats from over two-week high; Fed rate decision in focus", "url": "https://www.khaleejtimes.com/business/gold-retreats-from-over-two-week-high-fed-rate-decision-in-focus" }
+  ]
+}

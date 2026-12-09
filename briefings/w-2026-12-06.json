@@ -1,0 +1,103 @@
+{
+  "kind": "weekly",
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T06:00:00Z",
+  "mood": "mixed",
+  "headline": "AI selloff erases gains; Fed hike looms after weak jobs",
+  "summary": "US indices ended the week flat after a Friday AI-led selloff (Nasdaq -2.4%) wiped out earlier gains, while the dollar hit a 20-month high. November payrolls fell 6k, yet markets still price a Fed hike on Dec 9. Strong dollar, yields near 5% and crypto weakness define a cautious, mixed regime.",
+  "tiles": [
+    { "label": "S&P 500", "value": "7,297", "change": 0 },
+    { "label": "Nasdaq", "value": "24,187", "change": 0.2 },
+    { "label": "Dow", "value": "50,761", "change": 0 },
+    { "label": "Russell 2000", "value": "2,773", "change": 0.8 },
+    { "label": "Bloomberg Dollar Idx", "value": "20-mth high", "change": 0.8 },
+    { "label": "US 10Y yield", "value": "5.02%", "change": null },
+    { "label": "Gold", "value": "~$3,797", "change": null },
+    { "label": "WTI", "value": "$83.15", "change": null },
+    { "label": "Bitcoin", "value": "~$43,300", "change": null },
+    { "label": "Bloomberg Commodity", "value": "TR index", "change": -0.1 }
+  ],
+  "top": [
+    {
+      "title": "AI chip selloff hits Nasdaq",
+      "why": "Doubts that AI earns enough to justify chip and data-centre spend sank Nvidia and the Nasdaq 2.4% Friday, erasing weekly gains. Breadth stayed positive, with more S&P stocks up than down.",
+      "cls": "stocks",
+      "impact": "high",
+      "assets": ["Nasdaq", "NVDA", "S&P 500"]
+    },
+    {
+      "title": "Weak jobs, yet Fed hike priced",
+      "why": "November NFP came in at -6k vs +90k expected with unemployment at 4.0%. Markets still expect a 25bp Fed hike to 4.00-4.25% on Dec 9, so the dot plot is key.",
+      "cls": "macro",
+      "impact": "high",
+      "assets": ["USD", "UST", "SPX"]
+    },
+    {
+      "title": "Dollar at 20-month high",
+      "why": "The Bloomberg Dollar Index rose 0.8% on the week as US 2-year yields climbed 15bp to 4.85%. A firm dollar pressures commodities and risk assets.",
+      "cls": "fx",
+      "impact": "high",
+      "assets": ["DXY", "USDJPY", "AUD"]
+    },
+    {
+      "title": "Bitcoin plunges to 2-year lows",
+      "why": "Bitcoin fell as much as 14% Thursday to below $50,800 after an NSA quantum-cryptography warning, and sat near $43,300 Friday. Liquidity thinning into year-end adds risk.",
+      "cls": "crypto",
+      "impact": "high",
+      "assets": ["BTC"]
+    },
+    {
+      "title": "Oil firm but Friday slip",
+      "why": "Crude had modest weekly gains, then WTI fell 1.4% Friday to $83.15. Hormuz supply risk is offset by a possible 2027 surplus flagged by IEA and Rystad.",
+      "cls": "commodities",
+      "impact": "med",
+      "assets": ["WTI", "Brent"]
+    },
+    {
+      "title": "Gold flat near $3,700-3,800",
+      "why": "Gold was broadly unchanged on the week, topping $3,700 Thursday. Rate-hike risk and a strong dollar cap upside.",
+      "cls": "commodities",
+      "impact": "med",
+      "assets": ["Gold"]
+    },
+    {
+      "title": "Nat gas near 10-month high",
+      "why": "US gas futures rose six straight weeks to about $3.65/MMBtu; agriculture was the weakest commodity sector. Palladium rose 7.1%.",
+      "cls": "commodities",
+      "impact": "low",
+      "assets": ["NatGas", "Palladium"]
+    }
+  ],
+  "calendar": [
+    { "day": "Mon", "time": "", "event": "EZ Q3 GDP 3rd est; Japan Q3 GDP revision", "importance": 1 },
+    { "day": "Tue", "time": "", "event": "RBA decision (hold expected 4.85%); EIA STEO", "importance": 2 },
+    { "day": "Tue", "time": "", "event": "China trade balance (Nov); US trade balance (Oct)", "importance": 1 },
+    { "day": "Wed", "time": "21:00", "event": "Fed decision and SEPs (+25bp to 4.00-4.25% expected)", "importance": 3, "note": "Press conference 30 min later" },
+    { "day": "Wed", "time": "", "event": "BoC (+25bp exp), RBNZ (+25bp exp), BCB decisions", "importance": 2 },
+    { "day": "Wed", "time": "", "event": "China CPI (Nov); French Senate 2027 budget vote", "importance": 1 },
+    { "day": "Thu", "time": "15:30", "event": "US CPI Nov (core 2.9% y/y exp)", "importance": 3 },
+    { "day": "Thu", "time": "", "event": "SNB (hold exp), CBRT decisions", "importance": 2 },
+    { "day": "Fri", "time": "", "event": "US government funding deadline", "importance": 2 },
+    { "day": "Fri", "time": "", "event": "UK GDP (Oct); IEA oil market report", "importance": 2 }
+  ],
+  "sectors": [
+    { "name": "Small caps (Russell)", "change": 0.8, "note": "Outperformed large-cap tech" },
+    { "name": "Energy (Europe, Dec 2)", "change": null, "note": "Led Stoxx 600 midweek" },
+    { "name": "Tech/Chips", "change": null, "note": "Hit by Friday AI selloff" }
+  ],
+  "watch": [
+    "Fed dot plot and hike path",
+    "US CPI Thursday",
+    "Broadcom, Adobe, Costco, Synopsys earnings",
+    "Nvidia and AI-capex sentiment",
+    "Bitcoin support after 2-year low",
+    "US funding deadline Friday"
+  ],
+  "sources": [
+    { "title": "How major US stock indexes fared Friday 12/4/2026", "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-1242026-nid04122026/" },
+    { "title": "Saxo Commodities Weekly 4 Dec 2026", "url": "https://www.home.saxo/en-gb/content/articles/commodities/commodities-weekly-mounting-headwinds-test-resilience-as-year-end-approaches-04122026" },
+    { "title": "Newsquawk Week in Focus Dec 7-11 2026", "url": "https://www.newsquawk.com/headlines/week-in-focus-december-7-11th-2026---highlights-include-fomc-us-cpi-rba-rbnz-snb-boc-and-uk-gdp" },
+    { "title": "Trading Economics Week Ahead Dec 7", "url": "https://tradingeconomics.com/articles/12042026175734.htm" },
+    { "title": "FXStreet December Fed gauntlet", "url": "https://www.fxstreet.com/analysis/gold-bitcoin-and-oil-navigating-the-december-fed-gauntlet-after-a-bruising-november-202612010924" }
+  ]
+}
