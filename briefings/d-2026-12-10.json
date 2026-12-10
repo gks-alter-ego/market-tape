@@ -1,0 +1,35 @@
+{
+  "kind": "daily",
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T05:00:00Z",
+  "mood": "risk-off",
+  "headline": "AI-tech jitters and crypto stress meet Fed hike aftermath, US CPI",
+  "summary": "Wall Street's latest confirmed close was sharply lower on Nvidia filing-delay fears, with crypto and long yields also under pressure. Today's US CPI and SNB decision follow the Fed's expected 25bp hike; the actual Fed outcome and Dec 9 closes could not be confirmed, so only the latest confirmed index levels are shown.",
+  "tiles": [
+    { "label": "S&P 500 (Dec 7 close)", "value": "7,209.54", "change": -1.2 },
+    { "label": "Nasdaq Comp (Dec 7 close)", "value": "23,777.27", "change": -1.69 },
+    { "label": "Dow (Dec 7 close)", "value": "50,378.31", "change": -0.75 }
+  ],
+  "top": [
+    { "title": "Nvidia delays 10-Q citing control weaknesses", "why": "Nvidia said its quarterly filing would be late after a board investigation found internal-control weaknesses, hitting chip and AI names. Further AI-sector doubts can keep Nasdaq pressured.", "cls": "stocks", "impact": "high", "assets": ["NVDA", "SOX", "Nasdaq"] },
+    { "title": "Fed meeting under Chair Warsh: 25bp hike was expected", "why": "Markets fully priced a 25bp hike to 4.00-4.25% on Dec 9 with new projections; the actual outcome was not confirmed in this run. A hawkish dot plot would pressure equities, crypto and gold.", "cls": "macro", "impact": "high", "assets": ["USD", "UST", "SPX", "Gold"] },
+    { "title": "US November CPI due today", "why": "First big data print after the Fed blackout lifts; a hot reading would reinforce further-hike pricing and lift yields. A soft print could ease pressure on tech.", "cls": "macro", "impact": "high", "assets": ["UST 10y", "DXY", "SPX"] },
+    { "title": "Crypto stress over cryptography-security fears", "why": "Crypto sold off in early December on worries about AI-found weaknesses in cryptography; AI labs said no immediate threat and BTC recovered over the weekend. Spot bitcoin ETF outflows remain a headwind.", "cls": "crypto", "impact": "med", "assets": ["BTC", "ETH", "MSTR", "COIN"] },
+    { "title": "Oil rebounds on Middle East risk; metals pause", "why": "Oil bounced on Middle East risks while metals consolidated ahead of the Fed. A hawkish Fed could cap gold, while supply risk supports crude and energy stocks.", "cls": "commodities", "impact": "med", "assets": ["WTI", "Brent", "Gold"] },
+    { "title": "Global yields stay high; ECB hike debate", "why": "The US 10y was above 5% earlier this month and ECB officials have flagged a possible Dec 17 hike. Elevated yields weigh on long-duration equities and the euro-dollar outlook.", "cls": "fx", "impact": "med", "assets": ["UST 10y", "Bund", "EURUSD"] }
+  ],
+  "calendar": [
+    { "time": "10:30", "event": "SNB policy announcement", "importance": 2 },
+    { "time": "13:00", "event": "CBRT policy announcement", "importance": 1, "note": "Time approximate" },
+    { "time": "15:30", "event": "US CPI (Nov) and weekly jobless claims", "importance": 3 },
+    { "time": "23:15", "event": "Costco earnings", "importance": 1, "note": "After US close, approximate" }
+  ],
+  "watch": ["Fed hike outcome and Warsh tone", "US CPI vs consensus", "Nvidia filing and AI sentiment", "Bitcoin ETF flows", "US 10y near 5%"],
+  "sources": [
+    { "title": "Anadolu: US stocks close lower on Nvidia delay", "url": "https://aa.com.tr/en/economy/us-stocks-close-lower-on-tesla-spacex-fallout-nvidia-delay/4151203" },
+    { "title": "Saxo Market Quick Take 7 Dec 2026", "url": "https://www.home.saxo/content/articles/macro/market-quick-take--markets-begin-week-on-the-defensive--7-december-2026-07122026" },
+    { "title": "Newsquawk Weekly Economic Release 7-11 Dec 2026", "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-7th-11th-december-2026" },
+    { "title": "Thrive in Markets calendar", "url": "https://thriveinmarkets.com/de/calendar/" },
+    { "title": "Morningstar: Stock futures lower, tech jitters", "url": "https://www.morningstar.com/news/dow-jones/202612043365/stock-futures-mostly-lower-as-tech-jitters-return-update" }
+  ]
+}
