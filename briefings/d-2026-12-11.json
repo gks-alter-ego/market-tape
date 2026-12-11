@@ -1,0 +1,31 @@
+{
+  "kind": "daily",
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T06:00:00Z",
+  "mood": "mixed",
+  "headline": "Hawkish Fed keeps hike odds alive; Fed speakers and funding deadline today",
+  "summary": "The Fed's hawkish tone lifted January hike odds to 76% while chip stocks rallied late to a high and 10-year yields slipped back below 5%. Today brings three Fed speakers, UK GDP, the IEA oil report and a US government funding deadline. Only these yield and odds levels could be confirmed from sources dated within 2 days, so index, dollar, gold, oil and bitcoin tiles are omitted.",
+  "tiles": [
+    { "label": "US 10Y yield", "value": "4.955%", "change": null },
+    { "label": "US 2Y yield", "value": "4.803%", "change": null },
+    { "label": "Jan Fed hike odds (CME)", "value": "76%", "change": null }
+  ],
+  "top": [
+    { "title": "Hawkish Fed, January hike odds rise to 76%", "why": "The Fed's decision and tone pushed CME-implied odds of a January hike up from 71% to 76%. Higher-for-longer rates can pressure long-duration tech, crypto and gold while supporting the dollar.", "cls": "macro", "impact": "high", "assets": ["Fed", "USD", "NDX", "BTC", "Gold"] },
+    { "title": "10-year yield falls back below 5%", "why": "The 10Y dropped about 6.7bp to 4.955% and the 2Y eased to 4.803% after an initial jump on the decision. A sustained move under 5% eases pressure on equity valuations, but a reversal would hit stocks.", "cls": "macro", "impact": "med", "assets": ["UST 10Y", "UST 2Y"] },
+    { "title": "Chip stocks rally late, SOX closes at its high", "why": "The SOX rallied about 4% late to close at its high, and the S&P 500 bounced off its lowest level since Nov 25 to finish flat. Semiconductor strength is holding up the index, so a reversal there is the main equity risk.", "cls": "stocks", "impact": "med", "assets": ["SOX", "SPX"] }
+  ],
+  "calendar": [
+    { "time": "09:00", "event": "UK GDP (Oct)", "importance": 2 },
+    { "time": "11:00", "event": "IEA Oil Market Report", "importance": 2, "note": "Release time unconfirmed" },
+    { "time": "16:40", "event": "Fed's Goolsbee speaks (moderated Q&A)", "importance": 2 },
+    { "time": "21:00", "event": "Fed's Cook and Waller speak", "importance": 3, "note": "Waller gives keynote remarks" },
+    { "time": "23:59", "event": "US government funding deadline", "importance": 2, "note": "Exact time unconfirmed" }
+  ],
+  "watch": ["Fed speakers for hike signals", "10Y yield vs 5% level", "Semiconductor follow-through", "US funding deadline outcome", "IEA oil demand outlook"],
+  "sources": [
+    { "title": "TheStreet: Wednesday's Charts", "url": "https://pro.thestreet.com/market-commentary/wednesdays-charts-the-sox-closes-at-its-high-after-a-late-4-rally-and-the-10-year-falls-back-below-5" },
+    { "title": "Newsquawk Weekly Economic Release 7th-11th December 2026", "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-7th-11th-december-2026" },
+    { "title": "TD Economics: Upcoming releases Dec 7-11, 2026", "url": "https://economics.td.com/domains/economics.td.com/documents/reports/bottom-line/tables/2026-12-04/upcoming.htm" }
+  ]
+}
