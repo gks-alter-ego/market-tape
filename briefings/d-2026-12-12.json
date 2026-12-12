@@ -1,0 +1,110 @@
+{
+  "kind": "daily",
+  "edition": "crypto",
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T07:56:00Z",
+  "mood": "risk-off",
+  "headline": "Bitcoin slips back under $48K into the weekend; ETF demand split",
+  "summary": "No weekend prices could be confirmed yet; the latest confirmed levels are from Thursday 10 Dec, when bitcoin had given back its Fed-day bounce. Weekend liquidity is thin, so moves can be sharper than usual.",
+  "tilesNote": "Latest confirmed levels (Thursday 10 Dec). No confirmed XRP level.",
+  "tiles": [
+    {
+      "label": "Bitcoin (10 Dec)",
+      "value": "$47,600",
+      "change": null
+    },
+    {
+      "label": "Ether (10 Dec)",
+      "value": "$1,455",
+      "change": null
+    },
+    {
+      "label": "Solana (10 Dec)",
+      "value": "$59.69",
+      "change": null
+    }
+  ],
+  "top": [
+    {
+      "title": "Bitcoin gives back its Fed-day bounce",
+      "why": "Bitcoin traded near $47,600 on Thursday afternoon, down 9.8% on the week, with ether at $1,455, down 7.3%. A drop toward last week's sub-$42,000 low is the downside risk; reclaiming $50,000 would ease pressure.",
+      "cls": "crypto",
+      "impact": "high",
+      "assets": [
+        "BTC",
+        "ETH"
+      ]
+    },
+    {
+      "title": "Cryptography-security fears still hang over crypto",
+      "why": "Bitcoin fell below $42,000 last week on worries about AI advances and the security of existing cryptography. Any new headline on that theme can trigger fast selling on thin weekend volume.",
+      "cls": "crypto",
+      "impact": "high",
+      "assets": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP"
+      ]
+    },
+    {
+      "title": "ETF demand split: bitcoin in, ether out",
+      "why": "Spot bitcoin ETFs took in $418M on 8 Dec, their biggest day in over a month, while spot ether ETFs saw $10.4M of outflows. Monday's flow data will show whether institutions keep buying the dip.",
+      "cls": "crypto",
+      "impact": "med",
+      "assets": [
+        "BTC",
+        "ETH"
+      ]
+    },
+    {
+      "title": "Solana down 15% in a week as funds keep selling",
+      "why": "SOL traded near $59.70 on 10 Dec, down about 15% over seven days, after US spot Solana funds lost $134.8M between late October and 7 Dec. A quantum-security initiative lifted SOL 4% on 9 Dec, but outflows remain the headwind.",
+      "cls": "crypto",
+      "impact": "med",
+      "assets": [
+        "SOL"
+      ]
+    },
+    {
+      "title": "XRP funds overtake Solana funds in assets",
+      "why": "XRP funds now hold $871.6M in net assets, edging past Solana funds at $841.7M, after much smaller outflows. XRP itself was down about 17% since late November as of 8 Dec, in line with the wider market.",
+      "cls": "crypto",
+      "impact": "low",
+      "assets": [
+        "XRP",
+        "SOL"
+      ]
+    }
+  ],
+  "calendar": [],
+  "watch": [
+    "Bitcoin: $50K reclaim vs last week's $42K low",
+    "Monday's spot ETF flows",
+    "Solana fund outflows",
+    "XRP vs SOL fund race",
+    "Cryptography-security headlines"
+  ],
+  "sources": [
+    {
+      "title": "CoinStats: Bitcoin slips, ether holds its ratio (10 Dec)",
+      "url": "https://coinstats.app/news/ccc73231d631789b3cce4625f18c5d6adbd82b3e61ccc7cb7f99b588cda7d762_Best-Crypto-to-Buy-Now-Bitcoin-Slips-Ether-Holds-Its-Ratio/"
+    },
+    {
+      "title": "The Block: Spot bitcoin ETFs scoop up $418 million",
+      "url": "https://theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566"
+    },
+    {
+      "title": "TradingNews: Solana holds $59.75 after 14% rebound",
+      "url": "https://www.tradingnews.com/news/solana-sol-usd-holds-59-75-after-14-percent-rebound-from-52-10-quantum-roadmap-and-63-break-put-65-usd-in-play"
+    },
+    {
+      "title": "CryptoDaily: SOL bounces to $62 as fund outflows hit $135M",
+      "url": "https://cryptodaily.co.uk/2026/12/solana-price-prediction-sol-bounces-to-62-off-the-57-low-as-fund-outflows-hit-135m"
+    },
+    {
+      "title": "Kalkine: Why are XRP and Solana down since November",
+      "url": "https://kalkine.com.au/news/financial/why-are-xrp-and-solana-down-17-and-19-since-november-yet-stellar-is-unchanged"
+    }
+  ]
+}
