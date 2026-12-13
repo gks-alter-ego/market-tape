@@ -1,0 +1,622 @@
+{
+  "calendar": [
+    {
+      "date": "2026-12-14",
+      "day": "Mon",
+      "event": "G20 leaders' summit, Miami (Mon-Tue)",
+      "importance": 2,
+      "note": "Trade, AI and chips on the agenda; a Trump-Xi meeting is expected.",
+      "time": ""
+    },
+    {
+      "date": "2026-12-14",
+      "day": "Mon",
+      "event": "Oracle earnings (after US close)",
+      "importance": 3,
+      "note": "AI-funding sentiment gauge.",
+      "time": ""
+    },
+    {
+      "date": "2026-12-16",
+      "day": "Wed",
+      "event": "FedEx, Lennar (after close), Jabil (before open) earnings",
+      "importance": 2,
+      "time": ""
+    },
+    {
+      "date": "2026-12-17",
+      "day": "Thu",
+      "event": "Bank of England rate decision",
+      "importance": 3,
+      "note": "A hike is expected; it hiked in November.",
+      "time": "14:00"
+    },
+    {
+      "date": "2026-12-17",
+      "day": "Thu",
+      "event": "ECB rate decision",
+      "importance": 3,
+      "note": "A third 2026 hike is expected; one more is priced by mid-2027.",
+      "time": "15:15"
+    },
+    {
+      "date": "2026-12-17",
+      "day": "Thu",
+      "event": "Norges Bank and Riksbank decisions",
+      "importance": 2,
+      "note": "Norway hold expected; Sweden hold expected, with a hike possible.",
+      "time": ""
+    },
+    {
+      "date": "2026-12-17",
+      "day": "Thu",
+      "event": "Lutnick testifies to Senate Banking Committee",
+      "importance": 2,
+      "note": "Nvidia China chip exports likely to come up.",
+      "time": ""
+    },
+    {
+      "date": "2026-12-17",
+      "day": "Thu",
+      "event": "Micron and Nike earnings (after US close); Accenture, FactSet, Cintas (before open)",
+      "importance": 3,
+      "time": ""
+    },
+    {
+      "date": "2026-12-18",
+      "day": "Fri",
+      "event": "Bank of Japan decision",
+      "importance": 3,
+      "note": "A 25 bp hike is seen as near-certain; yen near 161.",
+      "time": ""
+    },
+    {
+      "date": "2026-12-18",
+      "day": "Fri",
+      "event": "Carnival, Darden earnings (before open)",
+      "importance": 1,
+      "time": ""
+    }
+  ],
+  "date": "2026-12-13",
+  "earnings": [
+    {
+      "company": "Broadcom",
+      "date": "2026-12-09",
+      "epsActual": "$3.91",
+      "epsEst": "$3.81",
+      "move": 3,
+      "note": "Raised FY27 AI chip revenue target to $125B (from $115B) and guided Q1 revenue to about $38.7B.",
+      "result": "beat",
+      "revActual": "$35.44B",
+      "revEst": "$34.88B",
+      "ticker": "AVGO",
+      "time": "AMC"
+    },
+    {
+      "company": "Adobe",
+      "date": "2026-12-09",
+      "epsActual": "$6.38",
+      "epsEst": "$6.33",
+      "move": -6,
+      "note": "FY27 revenue guide of $27.9-28.1B fell short of consensus; move is the after-hours reaction.",
+      "result": "beat",
+      "revActual": "$6.87B",
+      "revEst": "$6.83B",
+      "ticker": "ADBE",
+      "time": "AMC"
+    },
+    {
+      "company": "Oracle",
+      "date": "2026-12-14",
+      "epsActual": "",
+      "epsEst": "$1.88",
+      "move": null,
+      "note": "Aggregators show the EPS estimate between $1.88 and $1.93; watch RPO conversion and capex.",
+      "result": "",
+      "revActual": "",
+      "revEst": "$21.31B",
+      "ticker": "ORCL",
+      "time": "AMC"
+    },
+    {
+      "company": "General Mills",
+      "date": "2026-12-15",
+      "epsActual": "",
+      "epsEst": "$0.95",
+      "move": null,
+      "note": "",
+      "result": "",
+      "revActual": "",
+      "revEst": "",
+      "ticker": "GIS",
+      "time": ""
+    },
+    {
+      "company": "FedEx",
+      "date": "2026-12-16",
+      "epsActual": "",
+      "epsEst": "$5.27",
+      "move": null,
+      "note": "",
+      "result": "",
+      "revActual": "",
+      "revEst": "",
+      "ticker": "FDX",
+      "time": ""
+    },
+    {
+      "company": "Lennar",
+      "date": "2026-12-16",
+      "epsActual": "",
+      "epsEst": "$1.50",
+      "move": null,
+      "note": "Read-through on housing under higher rates.",
+      "result": "",
+      "revActual": "",
+      "revEst": "",
+      "ticker": "LEN",
+      "time": "AMC"
+    },
+    {
+      "company": "Jabil",
+      "date": "2026-12-16",
+      "epsActual": "",
+      "epsEst": "$4.09",
+      "move": null,
+      "note": "",
+      "result": "",
+      "revActual": "",
+      "revEst": "",
+      "ticker": "JBL",
+      "time": "BMO"
+    },
+    {
+      "company": "Micron Technology",
+      "date": "2026-12-17",
+      "epsActual": "",
+      "epsEst": "",
+      "move": null,
+      "note": "Memory-chip demand check after the Kospi rout; consensus not confirmed.",
+      "result": "",
+      "revActual": "",
+      "revEst": "",
+      "ticker": "MU",
+      "time": "AMC"
+    },
+    {
+      "company": "Nike",
+      "date": "2026-12-17",
+      "epsActual": "",
+      "epsEst": "$0.38",
+      "move": null,
+      "note": "One calendar lists Nike on Dec 16; a second says Dec 17 after close.",
+      "result": "",
+      "revActual": "",
+      "revEst": "",
+      "ticker": "NKE",
+      "time": "AMC"
+    },
+    {
+      "company": "Accenture",
+      "date": "2026-12-17",
+      "epsActual": "",
+      "epsEst": "$3.99",
+      "move": null,
+      "note": "",
+      "result": "",
+      "revActual": "",
+      "revEst": "",
+      "ticker": "ACN",
+      "time": "BMO"
+    },
+    {
+      "company": "Cintas",
+      "date": "2026-12-17",
+      "epsActual": "",
+      "epsEst": "$1.39",
+      "move": null,
+      "note": "",
+      "result": "",
+      "revActual": "",
+      "revEst": "",
+      "ticker": "CTAS",
+      "time": "BMO"
+    },
+    {
+      "company": "FactSet",
+      "date": "2026-12-17",
+      "epsActual": "",
+      "epsEst": "$5.04",
+      "move": null,
+      "note": "",
+      "result": "",
+      "revActual": "",
+      "revEst": "",
+      "ticker": "FDS",
+      "time": "BMO"
+    },
+    {
+      "company": "CarMax",
+      "date": "2026-12-17",
+      "epsActual": "",
+      "epsEst": "$0.47",
+      "move": null,
+      "note": "",
+      "result": "",
+      "revActual": "",
+      "revEst": "",
+      "ticker": "KMX",
+      "time": "BMO"
+    },
+    {
+      "company": "Carnival",
+      "date": "2026-12-18",
+      "epsActual": "",
+      "epsEst": "$0.22",
+      "move": null,
+      "note": "",
+      "result": "",
+      "revActual": "",
+      "revEst": "",
+      "ticker": "CCL",
+      "time": "BMO"
+    },
+    {
+      "company": "Darden Restaurants",
+      "date": "2026-12-18",
+      "epsActual": "",
+      "epsEst": "$2.28",
+      "move": null,
+      "note": "",
+      "result": "",
+      "revActual": "",
+      "revEst": "",
+      "ticker": "DRI",
+      "time": "BMO"
+    }
+  ],
+  "generatedAt": "2026-12-13T15:50:00Z",
+  "headline": "Hawkish Fed hike and AI-funding scare hit stocks, crypto",
+  "kind": "weekly",
+  "mood": "risk-off",
+  "recap": [
+    {
+      "date": "2026-12-09",
+      "event": "Fed decision",
+      "outcome": "Hiked 25 bp to 4.00-4.25% (12-0); dots show 2-3 more hikes in 2027; stocks fell after the press conference."
+    },
+    {
+      "date": "2026-12-09",
+      "event": "Bank of Canada decision",
+      "outcome": "Hiked 25 bp, as expected."
+    },
+    {
+      "date": "2026-12-09",
+      "event": "US Nov existing home sales",
+      "outcome": "3.49m vs 3.65m expected; Atlanta Fed GDPNow fell to 1.6% from 3.1%."
+    },
+    {
+      "date": "2026-12-10",
+      "event": "US Nov CPI",
+      "outcome": "Headline -0.1% m/m (3.7% y/y); core +0.2% m/m (2.9% y/y vs 2.8% exp.); 10Y yield about 4.96%."
+    },
+    {
+      "date": "2026-12-10",
+      "event": "US jobless claims",
+      "outcome": "193k vs 191k expected."
+    },
+    {
+      "date": "2026-12-10",
+      "event": "HKMA decision",
+      "outcome": "Hiked base rate 25 bp to 4.50%, in step with the Fed."
+    },
+    {
+      "date": "2026-12-10",
+      "event": "Japan Nov wholesale prices",
+      "outcome": "+7.7% y/y, above forecasts, backing a BoJ hike next week."
+    }
+  ],
+  "sectors": [
+    {
+      "change": null,
+      "name": "Semiconductors",
+      "note": "Thu -4.7%; Broadcom lone gainer"
+    },
+    {
+      "change": null,
+      "name": "Technology",
+      "note": "Thu -3.8%, AI funding fears"
+    },
+    {
+      "change": null,
+      "name": "Materials",
+      "note": "Thu -3.9%"
+    },
+    {
+      "change": null,
+      "name": "Industrials",
+      "note": "Thu -3.6%; Caterpillar -7.8%"
+    },
+    {
+      "change": null,
+      "name": "Big banks",
+      "note": "Reported in bear market after hike"
+    },
+    {
+      "change": -4.6,
+      "name": "Small caps (Russell 2000)",
+      "note": "Worst of the main US indexes"
+    },
+    {
+      "change": null,
+      "name": "Energy / oil",
+      "note": "Brent below $85, August lows"
+    },
+    {
+      "change": null,
+      "name": "European autos/industrials",
+      "note": "DAX -2.5% on the week"
+    }
+  ],
+  "sources": [
+    {
+      "title": "How major US stock indexes fared Friday 12/11/2026 (AP via La Nacion)",
+      "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/"
+    },
+    {
+      "title": "Tech Helps S&P 500, Nasdaq Finish the Week Strong (Finviz)",
+      "url": "https://finviz.com/news/432865/tech-helps-sp-500-nasdaq-finish-the-week-strong"
+    },
+    {
+      "title": "Wall St tumbles as AI fears jolt tech, more rate hikes seen (Reuters via GV Wire)",
+      "url": "https://gvwire.com/2026/12/10/wall-street-tumbles-almost-3-as-ai-fears-jolt-tech-more-rate-hikes-seen/"
+    },
+    {
+      "title": "Wall Street's AI trade faces reality check (Business Today)",
+      "url": "https://www.businesstoday.com.my/2026/12/11/wall-streets-ai-trade-faces-reality-check-as-stocks-fall-3/"
+    },
+    {
+      "title": "investingLive Asia-Pacific: Asia catches Wall Street's perfect storm",
+      "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-catches-wall-street-s-perfect-storm/"
+    },
+    {
+      "title": "investingLive Asia-Pacific: AI funding strains build",
+      "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-ai-funding-strains-build/"
+    },
+    {
+      "title": "European stocks close lower as DAX leads weekly declines (investingLive)",
+      "url": "https://investinglive.com/stocks/european-stocks-close-lower-across-the-board-as-the-dax-leads-the-weekly-declines"
+    },
+    {
+      "title": "Gold rises on softer oil and yields, set for weekly loss (Reuters via Kitco)",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-12-11/gold-rises-softer-oil-and-yields-set-weekly-loss-fed-rate-hike-bets"
+    },
+    {
+      "title": "Commodities Weekly: Hawkish Fed, thinning liquidity (Saxo)",
+      "url": "https://www.home.saxo/en-gb/content/articles/commodities/commodities-weekly-hawkish-fed-thinning-liquidity-and-the-search-for-peak-dollar-11122026"
+    },
+    {
+      "title": "Bitcoin ends Fed-hike week one close from record 10th red candle (Coinotag)",
+      "url": "https://en.coinotag.com/bitcoin-btc-ends-fed-hike-week-record-10th-red-candle"
+    },
+    {
+      "title": "Crypto market December 11, 2026 (Cryptoticker)",
+      "url": "https://cryptoticker.io/en/crypto-market-december-11-2026/"
+    },
+    {
+      "title": "Bitcoin, ether walk back gains as Fed raises rates (The Block)",
+      "url": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-for-cuts-452807"
+    },
+    {
+      "title": "investingLive Americas FX wrap 9 Dec: Fed hikes",
+      "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-9-dec-fed-hikes-yields-fall-and-stocks-recover-late/"
+    },
+    {
+      "title": "Fed unanimously hikes rates, projects more hikes in 2027 (Stocktwits)",
+      "url": "https://stocktwits.com/news-articles/markets/equity/fed-unanimously-hikes-rates-as-elevated-inflation-leads-to-projections-of-additional-hikes-in-2027/cN5k3JBR9DP"
+    },
+    {
+      "title": "US November core CPI +0.2% vs +0.2% expected (investingLive)",
+      "url": "https://investinglive.com/news/us-november-core-cpi-vs-0-2-expected/"
+    },
+    {
+      "title": "US CPI November 2026: prices fall as inflation holds at 3.7% (Benzinga)",
+      "url": "https://www.benzinga.com/node/64028873"
+    },
+    {
+      "title": "Broadcom Q4 FY2026 earnings beat (StockAnalysis)",
+      "url": "https://stockanalysis.com/news/avgo-q4-fy2026-earnings-beat/"
+    },
+    {
+      "title": "Broadcom AI chip sales jump 245% as Adobe stock slides",
+      "url": "https://journalarta.com/en/2026/12/11/broadcom-ai-chip-revenue-245-percent-adobe-stock/"
+    },
+    {
+      "title": "GRAPHIC-Take Five: 2026's last act (Reuters via Devdiscourse)",
+      "url": "https://www.devdiscourse.com/article/international/4019912-graphic-take-five-2026s-last-act"
+    },
+    {
+      "title": "Economic calendar, week of Dec 14 2026 (Thrive in Markets)",
+      "url": "https://thriveinmarkets.com/calendar/2026-12-14/"
+    },
+    {
+      "title": "Earnings calendar Dec 14-18 2026 (Stockti)",
+      "url": "https://stockti.com/earnings-calendar/dec-14-18-2026"
+    }
+  ],
+  "summary": "The Fed hiked 25 bp to 4.00-4.25% and projected more hikes in 2027, then a Thursday AI data-center financing scare knocked the S&P 500 down 2.9% in one day. US stocks ended the week down 2.5-4.6%, Asian chip stocks sold off hard on Friday, bitcoin fell about 12%, and oil dropped to August lows. Next week brings ECB, BoE and BoJ decisions, all with hikes expected, plus Oracle and Micron earnings.",
+  "tiles": [
+    {
+      "change": -3.2,
+      "label": "S&P 500",
+      "value": "7,066.17"
+    },
+    {
+      "change": -3.5,
+      "label": "Dow",
+      "value": "48,993.88"
+    },
+    {
+      "change": -2.5,
+      "label": "Nasdaq Comp.",
+      "value": "23,587.96"
+    },
+    {
+      "change": -4.6,
+      "label": "Russell 2000",
+      "value": "2,646.16"
+    },
+    {
+      "change": -2.5,
+      "label": "DAX",
+      "value": "n/a"
+    },
+    {
+      "change": null,
+      "label": "Nikkei 225 (Fri)",
+      "value": "~57,950"
+    },
+    {
+      "change": -1.4,
+      "label": "Gold (spot, Fri)",
+      "value": "$3,738"
+    },
+    {
+      "change": null,
+      "label": "Brent",
+      "value": "<$85"
+    },
+    {
+      "change": -11.9,
+      "label": "Bitcoin",
+      "value": "$46,173"
+    },
+    {
+      "change": -10.5,
+      "label": "Ether",
+      "value": "$1,427"
+    },
+    {
+      "change": null,
+      "label": "US 10Y (Dec 10)",
+      "value": "4.96%"
+    },
+    {
+      "change": null,
+      "label": "Fed funds",
+      "value": "4.00-4.25%"
+    }
+  ],
+  "tilesNote": "Not confirmed and left out: weekly % for Nikkei, Brent, STOXX 600 and Treasury yields, and weekly sector returns. Nikkei is the Friday close; gold is the Friday midday spot price; the 10Y yield is from Dec 10. Dates for US retail sales, PPI and flash PMIs were not confirmed. Earnings estimates are EPS only and come from aggregators, so treat them as approximate.",
+  "top": [
+    {
+      "assets": [
+        "USD",
+        "UST",
+        "SPX",
+        "Gold"
+      ],
+      "cls": "macro",
+      "impact": "high",
+      "title": "Fed hikes to 4.00-4.25% and signals more in 2027",
+      "why": "The vote was unanimous (12-0). Nine officials project two hikes in 2027, eight project three and one projects cuts, so markets priced a tighter path."
+    },
+    {
+      "assets": [
+        "NVDA",
+        "SOXX",
+        "CAT",
+        "Nasdaq"
+      ],
+      "cls": "stocks",
+      "impact": "high",
+      "title": "AI financing scare triggers broad selloff",
+      "why": "Nvidia-backed Nscale paused work on a West Virginia data center while seeking funding. On Thursday the S&P 500 fell about 2.9%, tech dropped 3.8% and semiconductors 4.7%, and all 11 sectors fell."
+    },
+    {
+      "assets": [
+        "Kospi",
+        "Nikkei",
+        "SK Hynix"
+      ],
+      "cls": "stocks",
+      "impact": "high",
+      "title": "Asia chip rout on Friday",
+      "why": "The Kospi fell about 4.4% (sidecar triggered), led by SK Hynix and Samsung. The Nikkei lost about 3.1% and the Hang Seng and Shanghai fell about 1%."
+    },
+    {
+      "assets": [
+        "UST",
+        "USD",
+        "SPX"
+      ],
+      "cls": "macro",
+      "impact": "med",
+      "title": "US CPI as expected, but breadth widens",
+      "why": "Headline CPI fell 0.1% m/m (3.7% y/y) on cheaper gasoline, and core rose 0.2% m/m (2.9% y/y). Markets still priced more hikes."
+    },
+    {
+      "assets": [
+        "Brent",
+        "WTI",
+        "Gasoil",
+        "TTF"
+      ],
+      "cls": "commodities",
+      "impact": "high",
+      "title": "Oil slides to August lows",
+      "why": "Brent fell below $85 on Friday as energy disinflation builds and banks and the IEA flag a possible 2027 surplus. London gasoil hit a five-month low and European gas is down about 12% in December."
+    },
+    {
+      "assets": [
+        "Gold",
+        "Silver"
+      ],
+      "cls": "commodities",
+      "impact": "med",
+      "title": "Gold dips on hike bets, then rebounds",
+      "why": "Spot gold hit $3,640.99 (lowest since Dec 4) before recovering to about $3,738. It is on track for a 1.4% weekly loss as rate-hike bets weigh on it, while LBMA vault holdings are at a decade high."
+    },
+    {
+      "assets": [
+        "BTC",
+        "ETH",
+        "XRP"
+      ],
+      "cls": "crypto",
+      "impact": "high",
+      "title": "Crypto bleeds again: bitcoin -11.9% on the week",
+      "why": "Bitcoin fell from above $51k to about $46.2k after the Fed, and sits one Sunday close from a record 10th straight red weekly candle. Ether lost 10.5% and XRP 7.6%. A post-quantum security scare and ETF outflows have weighed all month."
+    },
+    {
+      "assets": [
+        "DXY",
+        "USDJPY",
+        "EURUSD"
+      ],
+      "cls": "fx",
+      "impact": "high",
+      "title": "Dollar firm, yen under pressure",
+      "why": "The Bloomberg dollar index hit a 20-month high and USD/JPY is near 161. Japan's warnings about the yen are stepping up, and a BoJ hike is expected next week."
+    },
+    {
+      "assets": [
+        "AVGO",
+        "ADBE"
+      ],
+      "cls": "stocks",
+      "impact": "med",
+      "title": "Broadcom beats and raises, Adobe disappoints",
+      "why": "Broadcom's AI chip revenue rose 245% and it lifted its FY27 AI target to $125B, and the stock rose about 3% Thursday as the only tech gainer. Adobe beat but guided FY27 revenue below consensus and fell about 6% after hours."
+    }
+  ],
+  "watch": [
+    "AI data-center financing headlines (Nscale, Nvidia) and Oracle/Micron prints",
+    "ECB, BoE and BoJ hikes on Thu-Fri and how they affect the dollar and yen",
+    "USD/JPY near 161-165 and Japan's intervention line",
+    "Bitcoin's Sunday weekly close vs about $46.4k (record 10th red week)",
+    "Brent below $85 and the 2027 oil surplus debate",
+    "Thin year-end liquidity amplifying moves"
+  ]
+}
