@@ -1,0 +1,109 @@
+{
+  "calendar": [
+    {
+      "event": "CFTC comment period on retail crypto transaction rules closes",
+      "importance": 2,
+      "note": "Due 14 Dec; exact time not confirmed",
+      "time": "00:00"
+    },
+    {
+      "event": "Kraken ends USDC.e withdrawals on Arbitrum, Optimism, Polygon",
+      "importance": 1,
+      "note": "After 14 Dec; native USDC unaffected; time not confirmed",
+      "time": "00:00"
+    }
+  ],
+  "date": "2026-12-13",
+  "edition": "crypto",
+  "generatedAt": "2026-12-13T07:30:00Z",
+  "headline": "Crypto stays pinned near multi-year lows after Fed hike",
+  "kind": "daily",
+  "mood": "risk-off",
+  "sources": [
+    {
+      "title": "Solana Breaks $60 as Fed Rate Hike Pressures Crypto (CoinAlertNews, 11 Dec 2026)",
+      "url": "https://coinalertnews.com/news/2026/12/11/solana-breaks-60-fed-pressure"
+    },
+    {
+      "title": "2026 crypto review: a difficult year for cryptocurrencies (IG, 10 Dec 2026)",
+      "url": "https://www.ig.com/uk/news/2026-crypto-review-a-difficult-year-for-cryptocurrencies-as-they-face-a-changing-market-environment-261210"
+    }
+  ],
+  "summary": "Bitcoin trades below $50K after the Fed's 25 bp hike on 9 Dec deepened a near-30% December sell-off and a ninth straight weekly loss. Solana has lost $60 support and XRP sits near $0.80, with spot ETF outflows adding pressure.",
+  "tiles": [
+    {
+      "change": null,
+      "label": "Bitcoin (10 Dec)",
+      "value": "$47,830"
+    },
+    {
+      "change": -5.08,
+      "label": "Solana (11 Dec)",
+      "value": "$57.77"
+    },
+    {
+      "change": null,
+      "label": "XRP (11 Dec)",
+      "value": "~$0.80"
+    }
+  ],
+  "tilesNote": "No weekend levels confirmed; latest confirmed levels from 10-11 Dec shown. Ether omitted: no recent spot level confirmed.",
+  "top": [
+    {
+      "assets": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP"
+      ],
+      "cls": "crypto",
+      "impact": "high",
+      "title": "Fed hikes 25 bp to 4.00-4.25%, crypto slides",
+      "why": "The 9 Dec rate hike pushed Bitcoin back below $47K after a bounce to $51K. Tighter policy keeps pressure on all risk assets, crypto included."
+    },
+    {
+      "assets": [
+        "BTC"
+      ],
+      "cls": "crypto",
+      "impact": "high",
+      "title": "Bitcoin on ninth straight weekly decline, RSI deeply oversold",
+      "why": "BTC fell nearly 30% in early December, hitting $40,869 on 5 Dec, a near-three-year low, with weekly RSI near 21. Oversold readings raise relief-bounce odds, but the trend stays down while price is far below the 200-day average (~$70K)."
+    },
+    {
+      "assets": [
+        "SOL"
+      ],
+      "cls": "crypto",
+      "impact": "med",
+      "title": "Solana loses $60 June-low support",
+      "why": "SOL closed 10 Dec at $57.88 (-7.2%), with support cited at $56.50 and a possible retest of $52. Standard Chartered cut its end-2026 target to $250 from $310."
+    },
+    {
+      "assets": [
+        "XRP"
+      ],
+      "cls": "crypto",
+      "impact": "med",
+      "title": "XRP holds near $0.80 as ETF inflows stay positive for 2026",
+      "why": "XRP trades around $0.80 (~$51B market cap); US XRP ETFs took in $886M net in 2026 through November, per 21Shares. Steady ETF demand is a cushion, but XRP is tracking broad market weakness."
+    },
+    {
+      "assets": [
+        "BTC",
+        "ETH"
+      ],
+      "cls": "crypto",
+      "impact": "med",
+      "title": "Spot ETF outflows and slow US regulation weigh on sentiment",
+      "why": "Spot ETF outflows amplified December selling, and US regulatory progress has been slower than expected. Ether hit $1,242 on 5 Dec, with resistance around $1,800-1,865."
+    }
+  ],
+  "watch": [
+    "BTC $47K / $40.9K lows vs $51K bounce high",
+    "SOL $56.50 support, then $52",
+    "XRP $0.80 hold",
+    "ETH $1,242 low vs $1,800 resistance",
+    "Monday ETF flows after Fed hike"
+  ]
+}
