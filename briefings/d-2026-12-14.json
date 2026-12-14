@@ -1,0 +1,371 @@
+{
+  "calendar": [
+    {
+      "event": "G20 summit, Florida (day 1): Trump-Xi meeting expected",
+      "importance": 2,
+      "note": "Trade and AI on agenda; exact timing unconfirmed",
+      "time": ""
+    },
+    {
+      "event": "Oracle FQ2 earnings (after close)",
+      "importance": 3,
+      "note": "Est. EPS ~$1.89, revenue ~$21.3B; call 4pm CT",
+      "time": "23:05"
+    }
+  ],
+  "date": "2026-12-14",
+  "earnings": [
+    {
+      "company": "Oracle",
+      "date": "2026-12-14",
+      "epsActual": "",
+      "epsEst": "$1.89",
+      "move": null,
+      "note": "Focus on capex, free cash flow and OCI backlog; stock down about 50% in 2026.",
+      "result": "",
+      "revActual": "",
+      "revEst": "$21.3B",
+      "ticker": "ORCL",
+      "time": "AMC"
+    },
+    {
+      "company": "Costco",
+      "date": "2026-12-10",
+      "epsActual": "$5.66",
+      "epsEst": "$4.96",
+      "move": null,
+      "note": "Sales up 12.7%, but beat leaned on about $0.73 of one-offs; shares slipped Friday.",
+      "result": "beat",
+      "revActual": "",
+      "revEst": "",
+      "ticker": "COST",
+      "time": "AMC"
+    },
+    {
+      "company": "Adobe",
+      "date": "2026-12-09",
+      "epsActual": "",
+      "epsEst": "$6.33",
+      "move": null,
+      "note": "Annual sales forecast came in weaker than expected, pulling software stocks lower.",
+      "result": "",
+      "revActual": "",
+      "revEst": "$6.83B",
+      "ticker": "ADBE",
+      "time": "AMC"
+    },
+    {
+      "company": "Broadcom",
+      "date": "2026-12-09",
+      "epsActual": "",
+      "epsEst": "$3.83",
+      "move": null,
+      "note": "Lifted the S&P 500 briefly early Thursday before the broad selloff; actuals not confirmed.",
+      "result": "",
+      "revActual": "",
+      "revEst": "$34.88B",
+      "ticker": "AVGO",
+      "time": "AMC"
+    },
+    {
+      "company": "RH",
+      "date": "2026-12-10",
+      "epsActual": "",
+      "epsEst": "",
+      "move": -11.5,
+      "note": "Shares fell about 11.5% after hours, a weak read on high-end consumers.",
+      "result": "",
+      "revActual": "",
+      "revEst": "",
+      "ticker": "RH",
+      "time": "AMC"
+    }
+  ],
+  "generatedAt": "2026-12-14T05:30:00Z",
+  "headline": "Hawkish Fed and AI-funding fears leave stocks near correction",
+  "kind": "daily",
+  "mood": "risk-off",
+  "recap": [
+    {
+      "date": "2026-12-09",
+      "event": "Fed decision",
+      "outcome": "25bp hike with hawkish forecasts; more hikes seen in 2027"
+    },
+    {
+      "date": "2026-12-10",
+      "event": "US November CPI",
+      "outcome": "3.7% y/y headline, core 2.9% y/y; in line but enough to sink S&P 500 2.9%"
+    },
+    {
+      "date": "2026-12-10",
+      "event": "Wall Street close",
+      "outcome": "S&P 7,046.57 (-2.9%), Dow -3.1%, Nasdaq -3.0%; 95% of S&P stocks fell"
+    },
+    {
+      "date": "2026-12-11",
+      "event": "Wall Street close",
+      "outcome": "S&P +0.3% to 7,066.17, Nasdaq +1.1%, Dow -0.3%; S&P -3.2% on the week"
+    },
+    {
+      "date": "2026-12-11",
+      "event": "Crude oil",
+      "outcome": "WTI -5.8% to $81.58, lowest close since August"
+    },
+    {
+      "date": "2026-12-10",
+      "event": "Israel Knesset vote",
+      "outcome": "Netanyahu ousted 58-50; Eisenkot coalition installed"
+    }
+  ],
+  "sources": [
+    {
+      "title": "How major US stock indexes fared Friday 12/11/2026",
+      "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/"
+    },
+    {
+      "title": "How major US stock indexes fared Thursday 12/10/2026",
+      "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-12102026-nid10122026/"
+    },
+    {
+      "title": "Finviz: Tech helps S&P 500, Nasdaq finish the week strong",
+      "url": "https://finviz.com/news/432865/tech-helps-sp-500-nasdaq-finish-the-week-strong"
+    },
+    {
+      "title": "Saxo Asia Market Quick Take 11 Dec 2026",
+      "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--11-december-2026-11122026"
+    },
+    {
+      "title": "investingLive: 5 reasons Wall Street tumbled 3%",
+      "url": "https://investinglive.com/stock-market-update/5-reasons-wall-street-tumbled-3-on-thursday-what-asia-traders-need-to-know/"
+    },
+    {
+      "title": "investingLive Americas market news wrap",
+      "url": "https://investinglive.com/news/investinglive-americas-market-news-wrap-a-rout-in-stock-markets/"
+    },
+    {
+      "title": "TheStreet: No Fed put and no relief from CPI",
+      "url": "https://pro.thestreet.com/market-commentary/no-fed-put-and-no-relief-from-cpi-sink-stocks-as-ai-worries-mount"
+    },
+    {
+      "title": "Meta Trading Club: Close recap Dec 10 2026",
+      "url": "https://www.metatradingclub.com/close-recap-dec-10-2026-stock-market-selloff-dow-drops/"
+    },
+    {
+      "title": "Reuters via Devdiscourse: Take Five, 2026's last act",
+      "url": "https://www.devdiscourse.com/article/international/4019912-graphic-take-five-2026s-last-act"
+    },
+    {
+      "title": "Oracle Investor Relations: Q2 FY2027 earnings date",
+      "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx"
+    },
+    {
+      "title": "Earnings Whispers via Finviz: Oracle preview",
+      "url": "https://finviz.com/news/431409/oracles-cloud-surge-faces-cash-flow-test-after-stocks-42-plunge-since-last-report"
+    },
+    {
+      "title": "Newsquawk weekly US earnings estimates Dec 7-11 2026",
+      "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-us-earnings-estimates-7-11th-december-2026-snps-adbe-avgo-the-highlights"
+    },
+    {
+      "title": "Kitco: Bitcoin drops 7% as Ether holds up better",
+      "url": "https://www.kitco.com/opinion/2026-12-11/bitcoin-drops-7-ether-holds-better-thursdays-selloff"
+    },
+    {
+      "title": "CryptoTicker: Crypto market December 11, 2026",
+      "url": "https://cryptoticker.io/en/crypto-market-december-11-2026/"
+    },
+    {
+      "title": "Capital Street FX: Daily commodity report 09 Dec 2026",
+      "url": "https://www.capitalstreetfx.com/market-analysis/daily-commodity-report-09-dec-2026/"
+    }
+  ],
+  "summary": "Wall Street ended a second losing week after Thursday's 2.9% S&P 500 rout (hot CPI, a hiking Fed, AI financing worries), with Friday only a partial tech-led bounce. Oil, gold and crypto all slid, and the dollar jumped. This week brings Oracle earnings tonight, the G20 with a Trump-Xi meeting, and ECB, BoE and BoJ hikes.",
+  "tiles": [
+    {
+      "change": 0.3,
+      "label": "S&P 500 (Dec 11)",
+      "value": "7,066.17"
+    },
+    {
+      "change": 1.1,
+      "label": "Nasdaq (Dec 11)",
+      "value": "23,587.96"
+    },
+    {
+      "change": -0.3,
+      "label": "Dow (Dec 11)",
+      "value": "48,993.88"
+    },
+    {
+      "change": -0.3,
+      "label": "Russell 2000 (Dec 11)",
+      "value": "2,646.16"
+    },
+    {
+      "change": null,
+      "label": "US 10y yield (Dec 10)",
+      "value": "4.93%"
+    },
+    {
+      "change": -1.1,
+      "label": "EUR/USD (Dec 10)",
+      "value": "1.0766"
+    },
+    {
+      "change": 0.1,
+      "label": "Gold fut. (Dec 11)",
+      "value": "$3,722"
+    },
+    {
+      "change": -5.8,
+      "label": "WTI (Dec 11)",
+      "value": "$81.58"
+    },
+    {
+      "change": null,
+      "label": "Bitcoin (Dec 11)",
+      "value": "~$46,700"
+    },
+    {
+      "change": -4,
+      "label": "Ether (Dec 10)",
+      "value": "$1,449"
+    },
+    {
+      "change": -4.1,
+      "label": "Kospi (Dec 11)",
+      "value": "5,129"
+    }
+  ],
+  "tilesNote": "Levels are the latest confirmed closes (Dec 10-11, labelled). Monday Asia/Europe moves, US futures, Brent, dollar index and fresh crypto prints could not be confirmed and are omitted.",
+  "top": [
+    {
+      "assets": [
+        "SPX",
+        "US10Y",
+        "DXY"
+      ],
+      "cls": "macro",
+      "impact": "high",
+      "title": "Hawkish Fed plus sticky CPI crush stocks",
+      "why": "The Fed hiked 25bp on Dec 9 with forecasts pointing to more hikes in 2027, then November CPI (3.7% y/y, core 2.9%) gave it no reason to pause. S&P 500 fell 2.9% Thursday to 7,046 and sits about 10% below its record; higher-for-longer rates keep pressure on equity multiples."
+    },
+    {
+      "assets": [
+        "NVDA",
+        "ORCL",
+        "QQQ"
+      ],
+      "cls": "stocks",
+      "impact": "high",
+      "title": "AI financing worries hit tech; Oracle reports tonight",
+      "why": "Nscale's funding pause and Nvidia filing worries drove a tech rout (Nvidia -5.5%, sector -4%) before Friday's partial rebound led by Micron, Meta and Amazon. Oracle's results after the close are the next test of AI capex funding and could swing the whole AI complex."
+    },
+    {
+      "assets": [
+        "XAU",
+        "DXY",
+        "EURUSD"
+      ],
+      "cls": "fx",
+      "impact": "high",
+      "title": "Dollar surges, gold suffers biggest drop since September",
+      "why": "The dollar index jumped 0.9% Thursday, its biggest gain since March, and spot gold fell about 4% to roughly $3,684 before steadying near $3,670-3,720. Further hike pricing is a headwind for bullion; a softer dollar would help it."
+    },
+    {
+      "assets": [
+        "WTI",
+        "Brent",
+        "XLE"
+      ],
+      "cls": "commodities",
+      "impact": "med",
+      "title": "Oil slides to lowest close since August",
+      "why": "WTI fell 5.8% Friday to $81.58 and 8% on the week as the IEA sees a surplus and OPEC+ holds quotas into 2027. Houthi and Hormuz shipping risks still provide a floor, but lower crude eases inflation worries."
+    },
+    {
+      "assets": [
+        "BTC",
+        "ETH"
+      ],
+      "cls": "crypto",
+      "impact": "high",
+      "title": "Crypto weak after Fed-day selloff",
+      "why": "Bitcoin dropped about 7% Thursday and trades near $46,700, with ether near $1,450 and about 1.4M ETH queued to exit staking. Tighter liquidity and risk-off equities keep the bias lower, though thin year-end trading can exaggerate moves."
+    },
+    {
+      "assets": [
+        "EUR",
+        "GBP",
+        "JPY",
+        "Bunds"
+      ],
+      "cls": "fx",
+      "impact": "high",
+      "title": "Three central-bank hikes due this week",
+      "why": "The ECB (third hike this year) and BoE are expected to raise rates Thursday, and the BoJ a quarter point Friday with USD/JPY near 161. Hawkish surprises would pressure bonds and equities further; any dovish signal could spark a relief rally."
+    },
+    {
+      "assets": [
+        "KOSPI",
+        "NKY",
+        "HSI"
+      ],
+      "cls": "macro",
+      "impact": "med",
+      "title": "Asia hit hard; G20 and Israel politics in focus",
+      "why": "Korea's Kospi fell 4.1% Friday on chip weakness and Nikkei futures pointed about 3% lower. The G20 in Florida (Dec 14-15) may bring a fourth Trump-Xi meeting on trade and AI, while Netanyahu's ouster adds Middle East uncertainty."
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2026-12-15",
+      "event": "G20 summit day 2",
+      "importance": 2,
+      "time": ""
+    },
+    {
+      "date": "2026-12-17",
+      "event": "Bank of England rate decision",
+      "importance": 3,
+      "note": "Hike expected; 12:00 UTC",
+      "time": "14:00"
+    },
+    {
+      "date": "2026-12-17",
+      "event": "ECB rate decision",
+      "importance": 3,
+      "note": "Third hike of 2026 widely expected; new projections",
+      "time": ""
+    },
+    {
+      "date": "2026-12-17",
+      "event": "Lutnick Senate Banking testimony",
+      "importance": 2,
+      "note": "Export controls, Nvidia China sales",
+      "time": ""
+    },
+    {
+      "date": "2026-12-18",
+      "event": "Bank of Japan rate decision",
+      "importance": 3,
+      "note": "Quarter-point hike seen as near-certain; yen ~161/USD",
+      "time": ""
+    },
+    {
+      "date": "2026-12-17",
+      "event": "Norges Bank and Riksbank decisions",
+      "importance": 1,
+      "note": "Both expected on hold; exact date unconfirmed",
+      "time": ""
+    }
+  ],
+  "watch": [
+    "Oracle capex and cash-flow commentary",
+    "Trump-Xi talks at the G20",
+    "ECB and BoE hikes on Dec 17, BoJ Dec 18",
+    "Micron earnings this week (date unconfirmed)",
+    "US retail sales and PPI prints this week",
+    "Whether S&P 500 holds the ~7,000 area"
+  ]
+}

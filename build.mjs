@@ -115,11 +115,14 @@ for (const b of [...all].reverse()) {
     const ticker = str(r.ticker, 12).toUpperCase().replace(/[^A-Z0-9.\-]/g, '');
     const key = (ticker || str(r.company).toLowerCase()) + '|' + r.date;
     const prev = reports.get(key) || {};
-    const next = { ...prev, date: r.date, company: str(r.company, 80), ticker, src: b.id };
-    for (const k of ['time', 'epsEst', 'revEst', 'epsActual', 'revActual', 'note']) if (str(r[k])) next[k] = str(r[k], k === 'note' ? 240 : 24);
+    const done = (x) => !!(str(x.epsActual) || str(x.revActual) || ['beat', 'miss', 'inline'].includes(str(x.result).toLowerCase()));
+    // A newer briefing normally wins, but one without results only fills gaps in an entry that already has results.
+    const fillOnly = done(prev) && !done(r);
+    const next = { ...prev, date: r.date, company: prev.company && fillOnly ? prev.company : str(r.company, 80), ticker: prev.ticker && fillOnly ? prev.ticker : ticker, src: fillOnly && prev.src ? prev.src : b.id };
+    for (const k of ['time', 'epsEst', 'revEst', 'epsActual', 'revActual', 'note']) if (str(r[k]) && !(fillOnly && next[k])) next[k] = str(r[k], k === 'note' ? 240 : 24);
     const result = str(r.result, 10).toLowerCase();
     if (['beat', 'miss', 'inline'].includes(result)) next.result = result;
-    if (num(r.move) !== null) next.move = num(r.move);
+    if (num(r.move) !== null && !(fillOnly && typeof next.move === 'number')) next.move = num(r.move);
     reports.set(key, next);
   }
 }
