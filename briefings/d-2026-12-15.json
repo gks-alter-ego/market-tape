@@ -1,0 +1,353 @@
+{
+  "calendar": [
+    {
+      "event": "China November industrial production and retail sales",
+      "importance": 2,
+      "note": "Forecasts: IP +5.0% y/y, retail sales +0.7% y/y",
+      "time": "04:00"
+    },
+    {
+      "event": "UK unemployment rate",
+      "importance": 2,
+      "note": "Forecast 4.6%",
+      "time": "09:00"
+    },
+    {
+      "event": "Germany ZEW sentiment (Dec)",
+      "importance": 2,
+      "note": "Forecast 31",
+      "time": "12:00"
+    },
+    {
+      "event": "US November PPI",
+      "importance": 3,
+      "note": "Forecast headline -0.1% to -0.2% m/m, core +0.2%",
+      "time": "15:30"
+    },
+    {
+      "event": "Trump-Xi dinner at the G20 (Tue evening ET)",
+      "importance": 2,
+      "note": "AI and chip export rules may come up; exact timing unconfirmed",
+      "time": "22:00"
+    }
+  ],
+  "date": "2026-12-15",
+  "earnings": [
+    {
+      "company": "Oracle",
+      "date": "2026-12-14",
+      "epsActual": "",
+      "epsEst": "$1.89",
+      "move": null,
+      "note": "Results not confirmed at time of writing; estimates from an older consensus page.",
+      "result": "",
+      "revActual": "",
+      "revEst": "$21.3B",
+      "ticker": "ORCL",
+      "time": "AMC"
+    },
+    {
+      "company": "Lennar",
+      "date": "2026-12-16",
+      "epsActual": "",
+      "epsEst": "$1.45",
+      "move": null,
+      "note": "Homebuilder read on housing demand and margins.",
+      "result": "",
+      "revActual": "",
+      "revEst": "$8.74B",
+      "ticker": "LEN",
+      "time": ""
+    },
+    {
+      "company": "Accenture",
+      "date": "2026-12-17",
+      "epsActual": "",
+      "epsEst": "$3.94",
+      "move": null,
+      "note": "Watch AI-services bookings.",
+      "result": "",
+      "revActual": "",
+      "revEst": "$19.35B",
+      "ticker": "ACN",
+      "time": "BMO"
+    },
+    {
+      "company": "Micron",
+      "date": "2026-12-17",
+      "epsActual": "",
+      "epsEst": "",
+      "move": null,
+      "note": "Memory demand from AI data centers is the focus.",
+      "result": "",
+      "revActual": "",
+      "revEst": "",
+      "ticker": "MU",
+      "time": "AMC"
+    },
+    {
+      "company": "Nike",
+      "date": "2026-12-17",
+      "epsActual": "",
+      "epsEst": "",
+      "move": null,
+      "note": "Turnaround progress and China are the focus.",
+      "result": "",
+      "revActual": "",
+      "revEst": "",
+      "ticker": "NKE",
+      "time": "AMC"
+    }
+  ],
+  "generatedAt": "2026-12-15T05:30:00Z",
+  "headline": "Stocks, gold, bitcoin slide as dollar rises on Fed hike bets",
+  "kind": "daily",
+  "mood": "risk-off",
+  "recap": [
+    {
+      "date": "2026-12-14",
+      "event": "Canada November CPI",
+      "outcome": "2.4% y/y vs 2.6% expected; loonie fell"
+    },
+    {
+      "date": "2026-12-14",
+      "event": "Japan Tankan large manufacturers",
+      "outcome": "27 vs 26 expected"
+    },
+    {
+      "date": "2026-12-14",
+      "event": "Fed's Musalem",
+      "outcome": "Sees a few more rate increases needed; dollar firmer"
+    },
+    {
+      "date": "2026-12-14",
+      "event": "US stocks and bonds",
+      "outcome": "S&P 500 about -1.5%; 10y yield 4.85%, down 4.6bp"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Babypips daily market recap, Dec 14 2026",
+      "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-14"
+    },
+    {
+      "title": "Babypips daily market recap, Dec 10 2026",
+      "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-10"
+    },
+    {
+      "title": "investingLive: week ahead, retail sales and central banks",
+      "url": "https://investinglive.com/news/what-s-on-tap-next-week-us-retail-sales-and-three-big-central-bank-decisions/"
+    },
+    {
+      "title": "Finviz: week ahead, inflation data and triple witching",
+      "url": "https://finviz.com/news/432447/the-week-ahead-inflation-data-final-triple-witching-of-2026"
+    },
+    {
+      "title": "Finviz: tech helps S&P 500, Nasdaq finish the week strong",
+      "url": "https://finviz.com/news/432865/tech-helps-sp-500-nasdaq-finish-the-week-strong"
+    },
+    {
+      "title": "Newsquawk weekly US earnings estimates, Dec 14-18",
+      "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-us-earnings-estimates-14-18th-december-2026-earnings-highlights-for-the-week-include-orcl-mu-nke"
+    },
+    {
+      "title": "TheStreet earnings calendar, week of Dec 14",
+      "url": "https://pro.thestreet.com/earnings/week/2026-12-14"
+    },
+    {
+      "title": "RTTNews commodities",
+      "url": "https://www.rttnews.com/list/commodities.aspx?Id=1547450&SM=1"
+    },
+    {
+      "title": "Upstox: crude oil tanks 7% over the week",
+      "url": "https://upstox.com/news/market-news/commodities/crude-oil-tanks-7-over-the-week-gold-silver-prices-tumble-key-factors-to-know/article-204939/"
+    },
+    {
+      "title": "CoinStats: crypto market Dec 11 2026",
+      "url": "https://coinstats.app/news/395a74deb6e84eb309803badba34457aa16510b350fba75953eec45cbd2574e7_Crypto-market-December-11-2026-Bitcoin-at-46700-after-Fed-hike-Ether-exit-queue-swells/"
+    },
+    {
+      "title": "Forex.com weekly equities outlook: Oracle, Micron, Nike",
+      "url": "https://www.forex.com/en-uk/news-and-analysis/weekly-equities-outlook-oracle-micron-technology-and-nike/"
+    },
+    {
+      "title": "Anadolu Agency: US stocks close lower, Dec 8 2026",
+      "url": "https://aa.com.tr/en/economy/us-stocks-close-lower-on-tesla-spacex-fallout-nvidia-delay/4151203"
+    }
+  ],
+  "summary": "The S&P 500 fell about 1.5% on Monday on AI-funding doubts and a chip slide, while a stronger dollar hit gold and bitcoin. St. Louis Fed's Musalem said a few more hikes are needed, keeping rate fears alive. US PPI today and a heavy central-bank week (BoE, ECB, BoJ) loom.",
+  "tiles": [
+    {
+      "change": -1.47,
+      "label": "S&P 500",
+      "value": "~6,988"
+    },
+    {
+      "change": null,
+      "label": "US 10y yield",
+      "value": "4.851%"
+    },
+    {
+      "change": 0.43,
+      "label": "Dollar index",
+      "value": "105.92"
+    },
+    {
+      "change": -0.42,
+      "label": "EUR/USD",
+      "value": "1.0745"
+    },
+    {
+      "change": -1.83,
+      "label": "Gold",
+      "value": "$3,661"
+    },
+    {
+      "change": 0.47,
+      "label": "WTI",
+      "value": "$77.77"
+    },
+    {
+      "change": -3.37,
+      "label": "Bitcoin",
+      "value": "$46,258"
+    }
+  ],
+  "tilesNote": "Nasdaq, Dow, Brent, ether and today's Asia/Europe/futures levels could not be confirmed from dated sources, so those tiles are omitted. Levels are approximate closes (6pm ET Sun to 4pm ET Mon).",
+  "top": [
+    {
+      "assets": [
+        "SPX",
+        "SOX",
+        "NVDA"
+      ],
+      "cls": "stocks",
+      "impact": "high",
+      "title": "AI-funding doubts and chip slide hit Wall Street",
+      "why": "The S&P 500 fell about 1.5% as doubts over AI spending, Nvidia export controls and a paused data-center project pushed the chip index down roughly 1.2%. Tech weakness remains the main downside risk for equities."
+    },
+    {
+      "assets": [
+        "DXY",
+        "UST10Y",
+        "SPX"
+      ],
+      "cls": "macro",
+      "impact": "high",
+      "title": "Fed's Musalem sees 'a few more' rate hikes",
+      "why": "The hawkish comment lifted the dollar index to about 105.9 even as the 10y yield eased to 4.85% on safe-haven buying. More hike pricing is a headwind for equities, gold and crypto."
+    },
+    {
+      "assets": [
+        "XAU",
+        "DXY"
+      ],
+      "cls": "commodities",
+      "impact": "high",
+      "title": "Gold drops almost 2% on strong dollar",
+      "why": "Gold fell to about $3,661 as the dollar rallied on Fed hike bets, extending last week's slide after the Fed's Dec 9 hike. A softer dollar or weak data is needed for a rebound."
+    },
+    {
+      "assets": [
+        "BTC",
+        "ETH"
+      ],
+      "cls": "crypto",
+      "impact": "high",
+      "title": "Bitcoin falls to about $46,300",
+      "why": "Bitcoin lost about 3.4% on dollar strength and risk-off flows, staying near December lows after the early-December crash toward $41k. A break below about $46,158 would open further downside."
+    },
+    {
+      "assets": [
+        "ORCL",
+        "AI"
+      ],
+      "cls": "stocks",
+      "impact": "med",
+      "title": "Oracle reports after the close Monday",
+      "why": "Oracle's fiscal Q2 report is the next AI-capex test; results were not confirmed at the time of writing. Its reaction can set the tone for AI stocks today."
+    },
+    {
+      "assets": [
+        "WTI",
+        "Brent"
+      ],
+      "cls": "commodities",
+      "impact": "med",
+      "title": "Oil steadier near $78 WTI after last week's slump",
+      "why": "WTI edged up about 0.5% to roughly $77.77 after Brent fell about 7% last week on surplus fears and Middle East truce hopes. Gulf shipping risks are the upside risk."
+    },
+    {
+      "assets": [
+        "EURUSD",
+        "GBPUSD"
+      ],
+      "cls": "fx",
+      "impact": "med",
+      "title": "Euro slips to 1.0745 before ECB and BoE",
+      "why": "EUR/USD fell about 0.4% on broad dollar strength ahead of Thursday's ECB and BoE decisions, both expected to hike. A hawkish surprise could reverse the dollar's gains."
+    },
+    {
+      "assets": [
+        "CAD",
+        "JPY"
+      ],
+      "cls": "macro",
+      "impact": "low",
+      "title": "Canada CPI soft, Japan Tankan firm",
+      "why": "Canada's November CPI came in at 2.4% y/y versus 2.6% expected, while Japan's Tankan large-manufacturer index rose to 27 versus 26 expected, supporting BoJ hike bets. The loonie fell, yen reaction depends on Friday's BoJ."
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2026-12-16",
+      "event": "UK November CPI",
+      "importance": 3,
+      "note": "Forecast 3.7% y/y vs 3.6%",
+      "time": "09:00"
+    },
+    {
+      "date": "2026-12-16",
+      "event": "US November retail sales",
+      "importance": 3,
+      "note": "Forecast 0.0% m/m; ex-autos -0.1%",
+      "time": "15:30"
+    },
+    {
+      "date": "2026-12-17",
+      "event": "Bank of England decision",
+      "importance": 3,
+      "note": "Expected hike to 4.25% from 4.00%, vote 8-0-1",
+      "time": "14:00"
+    },
+    {
+      "date": "2026-12-17",
+      "event": "ECB decision (Lagarde press conference follows)",
+      "importance": 3,
+      "note": "Expected hike to 2.90% from 2.65%",
+      "time": "15:15"
+    },
+    {
+      "date": "2026-12-17",
+      "event": "Bank of Japan decision (overnight into Friday)",
+      "importance": 3,
+      "note": "Expected hike to 1.50% from 1.25%; timing tentative",
+      "time": ""
+    },
+    {
+      "date": "2026-12-18",
+      "event": "BoJ press conference (Ueda) and quarterly triple witching",
+      "importance": 2,
+      "note": "Options expiry can add volatility",
+      "time": ""
+    }
+  ],
+  "watch": [
+    "US PPI at 15:30 Athens",
+    "Oracle reaction and AI stocks",
+    "Trump-Xi talks on chip export rules",
+    "UK CPI and US retail sales Wednesday",
+    "BoE, ECB, BoJ hikes Thu-Fri",
+    "Bitcoin support near $46,158"
+  ]
+}
