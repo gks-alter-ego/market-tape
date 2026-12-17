@@ -1,0 +1,300 @@
+{
+  "calendar": [
+    {
+      "event": "Bank of England rate decision",
+      "importance": 3,
+      "note": "Hike to 4.25% expected; vote split matters",
+      "time": "14:00"
+    },
+    {
+      "event": "ECB rate decision (deposit rate)",
+      "importance": 3,
+      "note": "+25bp to 2.75% expected; Lagarde press conference follows",
+      "time": "15:15"
+    },
+    {
+      "event": "US jobless claims and Philadelphia Fed survey",
+      "importance": 2,
+      "time": "15:30"
+    },
+    {
+      "event": "US housing starts",
+      "importance": 1,
+      "time": "15:30"
+    },
+    {
+      "event": "Lutnick Senate testimony on Nvidia chip export controls",
+      "importance": 2,
+      "time": ""
+    },
+    {
+      "event": "Micron and Nike earnings",
+      "importance": 3,
+      "note": "Micron call at 23:30 Athens",
+      "time": "AMC"
+    }
+  ],
+  "date": "2026-12-17",
+  "earnings": [
+    {
+      "company": "Micron Technology",
+      "date": "2026-12-17",
+      "epsActual": "",
+      "epsEst": "$38.50",
+      "move": 7.9,
+      "note": "Stock rose 7.9% yesterday on the Apple deal; guidance for FQ2 is the focus.",
+      "result": "",
+      "revActual": "",
+      "revEst": "$62.28B",
+      "ticker": "MU",
+      "time": "AMC"
+    },
+    {
+      "company": "Nike",
+      "date": "2026-12-17",
+      "epsActual": "",
+      "epsEst": "$0.39",
+      "move": null,
+      "note": "Watch guidance and demand.",
+      "result": "",
+      "revActual": "",
+      "revEst": "$11.11B",
+      "ticker": "NKE",
+      "time": "AMC"
+    }
+  ],
+  "generatedAt": "2026-12-17T05:30:00Z",
+  "headline": "Chips rebound lifts Wall Street ahead of ECB, BoE hikes",
+  "kind": "daily",
+  "mood": "mixed",
+  "recap": [
+    {
+      "date": "2026-12-16",
+      "event": "US retail sales (Nov)",
+      "outcome": "Flat, in line; core ex-gasoline broadly firmer"
+    },
+    {
+      "date": "2026-12-16",
+      "event": "EIA crude inventories",
+      "outcome": "Draw of 2.1M barrels to 422.5M, versus a build expected"
+    },
+    {
+      "date": "2026-12-16",
+      "event": "US stock close",
+      "outcome": "S&P 500 +1.2% to 6,974, Nasdaq +1.5%, Dow +0.4%; 10y yield 4.90%"
+    },
+    {
+      "date": "2026-12-17",
+      "event": "Australia jobs (Nov)",
+      "outcome": "Modest job growth; unemployment rate eased off five-year high"
+    },
+    {
+      "date": "2026-12-09",
+      "event": "Fed decision",
+      "outcome": "Hiked to 4.00-4.25%; Nov CPI later showed 3.7% y/y"
+    }
+  ],
+  "sources": [
+    {
+      "title": "How major US stock indexes fared Wednesday 12/16/2026 (La Nacion/AP)",
+      "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-wednesday-12162026-nid16122026/"
+    },
+    {
+      "title": "Stock Market at Close, December 16, 2026 (Eurasia Business News)",
+      "url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/"
+    },
+    {
+      "title": "Stocks rally ahead on cues from Wall Street, central banks loom (Reuters via Investing.com)",
+      "url": "https://www.investing.com/news/economy-news/stocks-rally-ahead-on-cues-from-wall-street-central-banks-loom-5091426"
+    },
+    {
+      "title": "This Time the Rally Holds (TheStreet)",
+      "url": "https://pro.thestreet.com/market-commentary/this-time-the-rally-holds-as-tech-leads-the-sp-500-to-its-best-day-in-nearly-three-weeks"
+    },
+    {
+      "title": "What to watch Thursday, Dec. 17 (MLQ.ai)",
+      "url": "https://mlq.ai/news/what-to-watch-thursday-dec-17-boe-and-ecb-decisions-micron-nike/"
+    },
+    {
+      "title": "Morning Wrap (Market Index)",
+      "url": "https://www.marketindex.com.au/news/morning-wrap-asx-200-futures-flat-chipmakers-lift-s-and-p-500-woolies-outage"
+    },
+    {
+      "title": "Week ahead (Thrive in Markets)",
+      "url": "https://thriveinmarkets.com/market-insights/week-ahead-2026-12-14/"
+    },
+    {
+      "title": "What's on tap next week (InvestingLive)",
+      "url": "https://investinglive.com/news/what-s-on-tap-next-week-us-retail-sales-and-three-big-central-bank-decisions/"
+    },
+    {
+      "title": "Global stocks rise, euro near 21-month low (Kitco/Reuters)",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-12-14/global-stocks-rise-euro-stays-near-21-month-low-ahead-central-bank"
+    },
+    {
+      "title": "ECB, BoE, BoJ rate decisions this week (Political.org)",
+      "url": "https://political.org/2026/12/13/ecb-bank-of-england-and-bank-of-japan-set-to-decide-on-rate-hikes-this-week-as-nvidia-slump-and-lutnick-hearing-test-markets/"
+    }
+  ],
+  "summary": "US stocks had their best day in nearly three weeks on a chip rally after Micron's $8.5B Apple deal, but yields and the dollar rose too. ECB and BoE are expected to hike 25bp today, with BoJ following Friday. Micron and Nike report after the close.",
+  "tiles": [
+    {
+      "change": 1.17,
+      "label": "S&P 500",
+      "value": "6,974.08"
+    },
+    {
+      "change": 1.48,
+      "label": "Nasdaq",
+      "value": "23,448.50"
+    },
+    {
+      "change": 0.43,
+      "label": "Dow",
+      "value": "47,916.42"
+    },
+    {
+      "change": null,
+      "label": "US 10y yield",
+      "value": "4.90%"
+    },
+    {
+      "change": 0.7,
+      "label": "Dollar index",
+      "value": "~106.5"
+    },
+    {
+      "change": 0,
+      "label": "EUR/USD",
+      "value": "1.0670"
+    },
+    {
+      "change": 2.97,
+      "label": "WTI",
+      "value": "$78.34"
+    },
+    {
+      "change": 3.62,
+      "label": "Brent",
+      "value": "$86.18"
+    },
+    {
+      "change": null,
+      "label": "Bitcoin",
+      "value": "~$43,900"
+    },
+    {
+      "change": 0.5,
+      "label": "Ether",
+      "value": "~$1,355"
+    }
+  ],
+  "tilesNote": "Gold omitted: sources gave conflicting levels (about $3,660-3,700). Dollar index approximate, from a Reuters report.",
+  "top": [
+    {
+      "assets": [
+        "MU",
+        "NVDA",
+        "AVGO",
+        "QQQ"
+      ],
+      "cls": "stocks",
+      "impact": "high",
+      "title": "Chip stocks lead biggest rally in weeks",
+      "why": "Micron jumped 7.9% on an $8.5B Apple memory-chip manufacturing deal, and China said Trump signalled more US chip exports. A durable AI-chip bid can keep the Nasdaq ahead, but Lutnick's export-control testimony today is a risk."
+    },
+    {
+      "assets": [
+        "EUR/USD",
+        "GBP/USD",
+        "Bunds",
+        "Gilts"
+      ],
+      "cls": "macro",
+      "impact": "high",
+      "title": "ECB and BoE expected to hike 25bp today",
+      "why": "ECB is seen lifting its deposit rate to 2.75% and BoE to 4.25% (a closer call after softer UK inflation). A hawkish vote split or guidance would lift yields and the euro and pressure equities."
+    },
+    {
+      "assets": [
+        "DXY",
+        "UST10Y",
+        "EUR/USD"
+      ],
+      "cls": "fx",
+      "impact": "high",
+      "title": "Dollar at 21-month high, yields climb",
+      "why": "The dollar index hit its highest level since March 2025 and the 10y yield rose to about 4.90% after last week's Fed hike to 4.00-4.25%. Strength in both tightens financial conditions for equities, gold and crypto."
+    },
+    {
+      "assets": [
+        "WTI",
+        "Brent",
+        "XLE"
+      ],
+      "cls": "commodities",
+      "impact": "med",
+      "title": "Oil rebounds about 3% after multi-month lows",
+      "why": "WTI settled near $78 and Brent near $86 after a US crude draw of 2.1M barrels and tanker-attack worries, rebounding from last week's Iran de-escalation sell-off. Higher oil adds to inflation worries and hurts airlines."
+    },
+    {
+      "assets": [
+        "BTC",
+        "ETH"
+      ],
+      "cls": "crypto",
+      "impact": "med",
+      "title": "Bitcoin stuck near $44,000, ether near $1,350",
+      "why": "Crypto has slid since the Fed hike, with a strong dollar and rising yields as headwinds. Today's central-bank decisions are the next catalyst."
+    },
+    {
+      "assets": [
+        "USD/JPY",
+        "Nikkei"
+      ],
+      "cls": "fx",
+      "impact": "med",
+      "title": "BoJ expected to hike to 1.5% on Friday",
+      "why": "A 25bp move would be a 31-year high after a strong Tankan. A hawkish signal could unwind yen carry trades and hit global risk assets."
+    },
+    {
+      "assets": [
+        "STOXX600",
+        "N225"
+      ],
+      "cls": "stocks",
+      "impact": "low",
+      "title": "Europe lags, Asia mixed",
+      "why": "STOXX 600 fell 0.9% yesterday while Asia opened higher today (Nikkei +1.6%, Taiwan +3.2%) on the Wall Street lead. European futures direction depends on the ECB."
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2026-12-17",
+      "event": "European Council summit (17-18 Dec)",
+      "importance": 1,
+      "time": ""
+    },
+    {
+      "date": "2026-12-18",
+      "event": "Bank of Japan decision; Ueda press conference",
+      "importance": 3,
+      "note": "+25bp to 1.50% expected",
+      "time": ""
+    },
+    {
+      "date": "2026-12-21",
+      "event": "Nasdaq-100 reshuffle takes effect (Anthropic, GM added)",
+      "importance": 1,
+      "time": ""
+    }
+  ],
+  "watch": [
+    "ECB and BoE vote splits and guidance",
+    "Micron FQ2 guidance after the close",
+    "Lutnick testimony on Nvidia export controls",
+    "Dollar index at 21-month highs",
+    "BoJ hike signal Friday",
+    "Oil: WTI near $78 after rebound"
+  ]
+}
