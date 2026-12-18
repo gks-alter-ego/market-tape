@@ -1,0 +1,242 @@
+{
+  "calendar": [
+    {
+      "event": "Bank of Japan rate decision (hike to 1.5% widely expected) and Ueda press conference",
+      "importance": 3,
+      "note": "Outcome not confirmed at time of writing; guidance on further hikes drives yen and JGBs",
+      "time": "05:00"
+    },
+    {
+      "event": "US UMich consumer sentiment (final) and Leading Economic Index",
+      "importance": 2,
+      "time": "17:00"
+    },
+    {
+      "event": "Triple-witching options and futures expiry in the US",
+      "importance": 2,
+      "note": "Can amplify moves and volume into the close",
+      "time": ""
+    }
+  ],
+  "date": "2026-12-18",
+  "earnings": [],
+  "generatedAt": "2026-12-18T05:40:00Z",
+  "headline": "Nvidia-led chip rally lifts S&P 3%; BoJ decision and triple witching today",
+  "kind": "daily",
+  "mood": "risk-on",
+  "recap": [
+    {
+      "date": "2026-12-17",
+      "event": "ECB policy decision",
+      "outcome": "Deposit rate raised 25bp to 2.75% as expected; inflation projections raised"
+    },
+    {
+      "date": "2026-12-17",
+      "event": "Bank of England decision",
+      "outcome": "Held at 4.00% (5-4 vote) versus an expected hike to 4.25%"
+    },
+    {
+      "date": "2026-12-17",
+      "event": "Fed speaker: Cleveland Fed's Hammack",
+      "outcome": "Sees more rate hikes ahead; capped gold's gains"
+    }
+  ],
+  "sources": [
+    {
+      "title": "BabyPips daily forex market recap, Dec 17 2026",
+      "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-17"
+    },
+    {
+      "title": "BabyPips daily forex market recap, Dec 14 2026",
+      "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-14"
+    },
+    {
+      "title": "BabyPips daily forex market recap, Dec 10 2026",
+      "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-10"
+    },
+    {
+      "title": "Newsquawk Daily European Opening News, 11 Dec 2026",
+      "url": "https://www.newsquawk.com/headlines/newsquawk-daily-european-opening-news---11th-december-2026"
+    },
+    {
+      "title": "Newsquawk Daily US Opening News, 15 Dec 2026",
+      "url": "https://www.newsquawk.com/headlines/newsquawk-daily-us-opening-news---15th-december-2026"
+    },
+    {
+      "title": "Stablecoininsider: Bank of Japan rate hike preview",
+      "url": "https://stablecoininsider.org/bank-of-japan-rate-hike/"
+    },
+    {
+      "title": "Thrive in Markets calendar, week of Dec 21 2026",
+      "url": "https://thriveinmarkets.com/calendar/2026-12-21/"
+    },
+    {
+      "title": "Finviz: The Week Ahead, final triple witching of 2026",
+      "url": "https://finviz.com/news/432447/the-week-ahead-inflation-data-final-triple-witching-of-2026"
+    },
+    {
+      "title": "La Nacion/AP: US indexes Tuesday 12/15/2026",
+      "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-tuesday-12152026-nid15122026/"
+    },
+    {
+      "title": "Upstox: Crude oil tanks 7% over the week",
+      "url": "https://upstox.com/news/market-news/commodities/crude-oil-tanks-7-over-the-week-gold-silver-prices-tumble-key-factors-to-know/article-204939/"
+    }
+  ],
+  "summary": "US stocks rebounded sharply on Thursday as Nvidia jumped nearly 12%, while the dollar eased and oil rose on tanker attacks near Hormuz. The ECB hiked and the BoE surprisingly held, keeping central banks hawkish. Today brings the Bank of Japan decision and the year's final triple-witching expiry.",
+  "tiles": [
+    {
+      "change": 3.05,
+      "label": "S&P 500",
+      "value": "7,198"
+    },
+    {
+      "change": null,
+      "label": "US 10y yield",
+      "value": "4.995%"
+    },
+    {
+      "change": -0.51,
+      "label": "Dollar index",
+      "value": "106.04"
+    },
+    {
+      "change": 0.55,
+      "label": "EUR/USD",
+      "value": "1.0730"
+    },
+    {
+      "change": 1.1,
+      "label": "Gold",
+      "value": "$3,702"
+    },
+    {
+      "change": 2.91,
+      "label": "WTI crude",
+      "value": "$81.48"
+    },
+    {
+      "change": 4.84,
+      "label": "Bitcoin",
+      "value": "$46,076"
+    },
+    {
+      "change": null,
+      "label": "ECB deposit rate",
+      "value": "2.75%"
+    },
+    {
+      "change": null,
+      "label": "BoE Bank Rate",
+      "value": "4.00%"
+    }
+  ],
+  "tilesNote": "Nasdaq, Dow, Brent, ether and today's Asia/Europe moves could not be confirmed from recent sources, so those tiles are omitted. Levels are approximate US closes for Dec 17.",
+  "top": [
+    {
+      "assets": [
+        "NVDA",
+        "SPX",
+        "SOXX"
+      ],
+      "cls": "stocks",
+      "impact": "high",
+      "title": "Nvidia surges ~12%, powering S&P 500 +3%",
+      "why": "Reports of a revenue-sharing model with cloud developers and a big Samsung Texas chip investment revived the AI trade after days of funding fears. Follow-through today depends on whether the rally holds into triple-witching flows."
+    },
+    {
+      "assets": [
+        "EUR",
+        "Bunds",
+        "SX5E"
+      ],
+      "cls": "macro",
+      "impact": "high",
+      "title": "ECB hikes 25bp to 2.75%, raises inflation forecasts",
+      "why": "The hike was expected but higher projections point to more tightening, supporting the euro. European yields and bank stocks stay sensitive to guidance."
+    },
+    {
+      "assets": [
+        "GBP",
+        "Gilts",
+        "FTSE"
+      ],
+      "cls": "fx",
+      "impact": "high",
+      "title": "BoE holds at 4.00% in a 5-4 vote, versus hike expected",
+      "why": "The surprise hold hit sterling, the weakest major on the day. A split vote keeps a January hike in play and gilts volatile."
+    },
+    {
+      "assets": [
+        "WTI",
+        "Brent",
+        "XLE"
+      ],
+      "cls": "commodities",
+      "impact": "high",
+      "title": "Tanker attacks in Persian Gulf and Hormuz lift crude",
+      "why": "At least five tankers were reportedly attacked, sending WTI up about 3% to roughly $81.5. Renewed supply risk adds to inflation worries and pressures bond yields higher."
+    },
+    {
+      "assets": [
+        "UST10Y",
+        "DXY",
+        "Gold"
+      ],
+      "cls": "macro",
+      "impact": "med",
+      "title": "Hawkish Fed talk: Hammack sees more hikes",
+      "why": "Her comments capped gold's rebound and kept the 10y yield near 5%. Further hike talk is a headwind for long-duration tech and crypto."
+    },
+    {
+      "assets": [
+        "XAU",
+        "DXY"
+      ],
+      "cls": "commodities",
+      "impact": "med",
+      "title": "Gold bounces 1.1% to ~$3,702 as the dollar slips",
+      "why": "Haven demand eased with the dollar down 0.5%, allowing short-covering in bullion. Rate-hike bets limit how far the rebound can run."
+    },
+    {
+      "assets": [
+        "BTC",
+        "ETH",
+        "COIN"
+      ],
+      "cls": "crypto",
+      "impact": "med",
+      "title": "Bitcoin rebounds ~4.8% to about $46,000",
+      "why": "Crypto followed the tech rally and softer dollar, but it remains deeply below recent levels. It stays highly sensitive to Fed hike pricing and Nasdaq direction."
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2026-12-22",
+      "event": "UK GDP Q3 2026 quarterly national accounts",
+      "importance": 2,
+      "time": "09:00"
+    },
+    {
+      "date": "2026-12-23",
+      "event": "US PCE inflation and Q3 GDP",
+      "importance": 3,
+      "note": "Exact release time not confirmed; US data usually 15:30 Athens",
+      "time": ""
+    },
+    {
+      "date": "2026-12-25",
+      "event": "US markets closed for Christmas Day",
+      "importance": 1,
+      "time": ""
+    }
+  ],
+  "watch": [
+    "BoJ decision and Ueda guidance on the next hike",
+    "Whether Nvidia-led rally holds into the triple-witching close",
+    "Hormuz tanker attacks and crude near $80",
+    "10y yield around 5%",
+    "Dollar index near 21-month high (~106)",
+    "US PCE and Q3 GDP on Dec 23"
+  ]
+}
