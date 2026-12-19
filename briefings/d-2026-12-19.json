@@ -1,0 +1,181 @@
+{
+  "calendar": [],
+  "date": "2026-12-19",
+  "edition": "crypto",
+  "generatedAt": "2026-12-19T08:05:00Z",
+  "headline": "Crypto bounces into the weekend: bitcoin above $47K, ether up 10%",
+  "kind": "daily",
+  "mood": "risk-on",
+  "recap": [
+    {
+      "date": "2026-12-18",
+      "event": "Bank of Japan policy decision",
+      "outcome": "Rates raised to a 31-year high; bitcoin dipped, then pulled off its lows as stocks rose"
+    }
+  ],
+  "sources": [
+    {
+      "title": "CoinDesk: latest crypto headlines and price ticker (18-19 Dec)",
+      "url": "https://www.coindesk.com/nl/webinars"
+    },
+    {
+      "title": "Crypto Daily Market Report, 17 Dec 2026 (KuCoin)",
+      "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-17-2026"
+    },
+    {
+      "title": "Crypto market daily report, 17 Dec (Phemex): ETF outflows, Fear & Greed",
+      "url": "https://phemex.com/news/article/phemex-crypto-market-daily-crypto-market-daily-report-market-analysis-insights-dec-17-106848"
+    },
+    {
+      "title": "Bitcoin's 50% Rout Stands Out Even in a Year of Global Turmoil (Bloomberg)",
+      "url": "https://news.bloombergtax.com/crypto/bitcoins-50-rout-in-2026-deals-blow-to-its-hedging-credentials"
+    },
+    {
+      "title": "BoJ rate hike preview and its impact on Bitcoin (FXStreet, 17 Dec)",
+      "url": "https://www.fxstreet.com/analysis/boj-rate-hike-preview-and-its-impact-on-bitcoin-202612170718"
+    },
+    {
+      "title": "Current price of Bitcoin for 17 Dec 2026 (Fortune)",
+      "url": "https://fortune.com/article/price-of-bitcoin-12-17-2026/"
+    },
+    {
+      "title": "XRP News Today: Ripple Custody link and whale data (CoinGabbar)",
+      "url": "https://www.coingabbar.com/en/xrp-news-today-ripple-custody-binance-whale-outflows"
+    },
+    {
+      "title": "Solana: ETF flows and monthly slide (Kalshi market digest)",
+      "url": "https://kalshi.com/markets/kxsolevent/solana-after-economic-events/kxsolevent-18dec260330"
+    },
+    {
+      "title": "Morfi opinion market launches on Solana, 18 Dec (RootData)",
+      "url": "https://www.rootdata.com/news/871966"
+    },
+    {
+      "title": "Cryptos dragged down by quantum fears, AI worries (RTTNews)",
+      "url": "https://www.rttnews.com/3722704/cryptos-dragged-down-by-quantum-fears-ai-worries.aspx"
+    }
+  ],
+  "summary": "Crypto rallied into the weekend: on Saturday morning bitcoin was back above $47,000 (+5.5% in 24 hours) and ether jumped 10% to about $1,575, with Solana up 8.6% and XRP up 5.1%. The bounce follows a week of central-bank tightening, capped by a Bank of Japan hike to a 31-year high on Friday, with fear gauges still in single digits and bitcoin down about half this year.",
+  "tiles": [
+    {
+      "change": 5.53,
+      "label": "Bitcoin",
+      "value": "$47,257"
+    },
+    {
+      "change": 10.15,
+      "label": "Ether",
+      "value": "$1,575"
+    },
+    {
+      "change": 8.57,
+      "label": "Solana",
+      "value": "$60.38"
+    },
+    {
+      "change": 5.11,
+      "label": "XRP",
+      "value": "$0.79"
+    },
+    {
+      "change": null,
+      "label": "BTC ETF flows, 10–15 Dec",
+      "value": "−$778M"
+    }
+  ],
+  "tilesNote": "Prices from CoinDesk's market ticker on Saturday morning, 19 Dec; change is over 24 hours. ETF flows are the latest confirmed figure (four sessions to 15 Dec, via Phemex).",
+  "top": [
+    {
+      "assets": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP"
+      ],
+      "cls": "crypto",
+      "impact": "high",
+      "title": "Crypto rebounds: ether +10%, bitcoin back above $47,000",
+      "why": "Bitcoin dipped below $43,000 midweek, then recovered with US stocks; by Saturday morning it was up 5.5% in 24 hours, with Solana (+8.6%) and XRP (+5.1%) also higher. Weekend trading is thin, so moves can be exaggerated in either direction."
+    },
+    {
+      "assets": [
+        "BTC",
+        "ETH"
+      ],
+      "cls": "crypto",
+      "impact": "high",
+      "title": "Bank of Japan lifts rates to a 31-year high",
+      "why": "Friday's hike adds Japan to December's tightening (the Fed earlier in the month, the ECB on 17 Dec). Cheap yen funding has long fed risk trades, so a sharp yen rally is the warning sign; bitcoin dipped on the day but pulled off its lows as stocks rose."
+    },
+    {
+      "assets": [
+        "BTC"
+      ],
+      "cls": "crypto",
+      "impact": "med",
+      "title": "Bitcoin heads for a roughly 50% loss in 2026",
+      "why": "Bloomberg says the slide stands out even in a turbulent year and dents bitcoin's billing as a hedge. US spot bitcoin ETFs lost about $778 million over four sessions to 15 Dec, so institutional demand is still weak."
+    },
+    {
+      "assets": [
+        "BTC",
+        "ETH"
+      ],
+      "cls": "crypto",
+      "impact": "med",
+      "title": "Quantum push: bitcoin developers pitch 'Waystone'; Base enlists Aave and Uniswap",
+      "why": "Bitcoin developers proposed 'Waystone' to guard against quantum computers, and Coinbase's Base lined up Aave, Uniswap and 31 others to prepare. Quantum fears have been one reason for crypto's slide this month, so visible progress could ease that pressure."
+    },
+    {
+      "assets": [
+        "XRP"
+      ],
+      "cls": "crypto",
+      "impact": "low",
+      "title": "XRP: Ripple Custody gets a DFNS link; Binance whale outflows at 2020 lows",
+      "why": "On 16 Dec wallet-infrastructure firm DFNS connected to Ripple Custody, and CryptoQuant data showed big holders' XRP outflows from Binance at their lowest since 2020, a sign of muted accumulation. XRP is still below $0.80 even after Saturday's 5% bounce."
+    },
+    {
+      "assets": [
+        "SOL"
+      ],
+      "cls": "crypto",
+      "impact": "low",
+      "title": "Solana: a rough month, but SOL jumps 8.6% and Morfi launches on the network",
+      "why": "SOL fell about 30% in a month on ETF outflows, quantum fears and the Fed hike; US spot Solana ETFs only saw their first net inflow since 1 Dec on 10 Dec ($6.8 million). The opinion market Morfi went live on Solana on 18 Dec."
+    },
+    {
+      "assets": [
+        "BTC",
+        "ETH"
+      ],
+      "cls": "crypto",
+      "impact": "low",
+      "title": "Industry: Block's $1B settlement, Coinbase reshuffle, UBS stablecoin fund",
+      "why": "Block (Cash App) will pay $1 billion to settle Bank Secrecy Act violations; Coinbase named ex-Deribit CEO Luuk Strijers to lead its exchange business; UBS launched a stablecoin-reserve fund and plans tokenized shares for 2027. The EU's latest Russia sanctions cut off Kyrgyzstan's entire crypto sector."
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2026-12-23",
+      "event": "US PCE inflation and Q3 GDP",
+      "importance": 3,
+      "note": "Test for the rate-hike bets that have weighed on crypto; exact time not confirmed",
+      "time": ""
+    },
+    {
+      "date": "2026-12-25",
+      "event": "Christmas: US stock markets closed",
+      "importance": 1,
+      "note": "Crypto keeps trading, usually in thin volume",
+      "time": ""
+    }
+  ],
+  "watch": [
+    "Whether bitcoin holds above $45,000 through thin weekend trading",
+    "The yen after the BoJ hike: a sharp yen rally would pressure risk trades",
+    "Monday's US spot bitcoin and ether ETF flows: do the outflows stop?",
+    "Oil and Gulf headlines after this week's tanker attacks near Hormuz",
+    "Christmas week: thinner trading, and US stock markets close on Fri 25 Dec"
+  ]
+}
