@@ -1,0 +1,162 @@
+{
+  "calendar": [],
+  "date": "2026-12-20",
+  "edition": "crypto",
+  "generatedAt": "2026-12-20T07:30:00Z",
+  "headline": "Crypto bounces in extreme fear as ETF outflows and rate hikes weigh",
+  "kind": "daily",
+  "mood": "mixed",
+  "recap": [
+    {
+      "date": "2026-12-18",
+      "event": "Bank of Japan rate decision",
+      "outcome": "Hiked to 1.5%; USD/JPY held near 161.4. Adds to global tightening pressure on risk assets."
+    },
+    {
+      "date": "2026-12-18",
+      "event": "XRP retest of support",
+      "outcome": "Reclaimed $0.76 after rejection near $0.79 and a record Bitwise XRP ETF outflow."
+    },
+    {
+      "date": "2026-12-19",
+      "event": "Weekend relief rally",
+      "outcome": "Total crypto cap up about 2-4% to $1.74-1.80T; SOL led majors with about +8%."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Crypto Briefing: Bitcoin and Ether ETFs log heavy outflows in 2026",
+      "url": "https://cryptobriefing.com/bitcoin-ether-etf-outflows-2026-recovery/"
+    },
+    {
+      "title": "CoinMarketCap: XRP latest updates",
+      "url": "https://coinmarketcap.com/cmc-ai/xrp/latest-updates"
+    },
+    {
+      "title": "Trading News: Solana holds $57.32 as issuance cut goes live",
+      "url": "https://www.tradingnews.com/news/solana-sol-usd-holds-5732-as-issuance-cut-goes-live-and-etfs-shed-14-8m-reclaiming-60-opens-65-usd"
+    },
+    {
+      "title": "Bloomberg: Bitcoin's 50% rout stands out in 2026",
+      "url": "https://news.bloombergtax.com/crypto/bitcoins-50-rout-in-2026-deals-blow-to-its-hedging-credentials"
+    },
+    {
+      "title": "Caleb & Brown: Weekly rollup, 15 Dec 2026",
+      "url": "https://calebandbrown.com/blog/weekly-rollup-december-15-2026/"
+    },
+    {
+      "title": "RTTNews: Cryptos dragged down by quantum fears, AI worries",
+      "url": "https://www.rttnews.com/3722704/cryptos-dragged-down-by-quantum-fears-ai-worries.aspx"
+    },
+    {
+      "title": "CoinStats: Bitcoin fell below $45,000 as ETF outflows mount",
+      "url": "https://coinstats.app/news/b47176d021884df0ecb352242d8ac01bf06ebe68932ec73c083d8c160dff14c9_Bitcoin-Fell-Below-45000-Three-ETF-Sessions-Have-Now-Taken-Out-527-Million/"
+    }
+  ],
+  "summary": "Coins rallied 2-8% into Saturday after a brutal fortnight, but sentiment stays in extreme fear with bitcoin down about 50% in 2026. Steady spot-ETF outflows and a run of central bank hikes (ECB, BoJ) keep the bounce fragile.",
+  "tiles": [
+    {
+      "change": 4.8,
+      "label": "Bitcoin (19 Dec)",
+      "value": "$47,307"
+    },
+    {
+      "change": 6.2,
+      "label": "Ether (19 Dec)",
+      "value": "$1,563"
+    },
+    {
+      "change": 8.2,
+      "label": "Solana (19 Dec)",
+      "value": "$60"
+    },
+    {
+      "change": 3.01,
+      "label": "XRP (19 Dec)",
+      "value": "$0.795"
+    },
+    {
+      "change": 2.31,
+      "label": "Crypto mkt cap (19 Dec)",
+      "value": "$1.74T"
+    }
+  ],
+  "tilesNote": "Snapshots from 19 Dec (no confirmed 20 Dec levels); 24h change as of that snapshot. Fear & Greed 8-12 (extreme fear).",
+  "top": [
+    {
+      "assets": [
+        "BTC",
+        "ETH"
+      ],
+      "cls": "crypto",
+      "impact": "high",
+      "title": "Spot bitcoin ETFs keep bleeding",
+      "why": "US spot BTC ETFs lost over $1B in the five days to 16 Dec ($281.6M on 16 Dec alone) and about $5.5B over 30 days; ether ETFs also turned to outflows. Persistent redemptions cap any rally and can push BTC back toward the low-$40Ks."
+    },
+    {
+      "assets": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP"
+      ],
+      "cls": "crypto",
+      "impact": "high",
+      "title": "Central banks turn hawkish: ECB and BoJ hike",
+      "why": "The BoJ lifted rates to 1.5% on 18 Dec after an ECB hike on 17 Dec and the Fed's move earlier in the month. Tighter global liquidity and yen carry unwinds are a headwind for risk assets, including crypto."
+    },
+    {
+      "assets": [
+        "BTC",
+        "ETH"
+      ],
+      "cls": "crypto",
+      "impact": "med",
+      "title": "Relief bounce in extreme fear",
+      "why": "Majors rebounded 3-8% into 19 Dec after BTC traded below $43K, but Fear & Greed sits near single digits and BTC is down about half this year. Oversold conditions favour short squeezes, yet thin holiday liquidity can reverse moves fast."
+    },
+    {
+      "assets": [
+        "BTC"
+      ],
+      "cls": "crypto",
+      "impact": "low",
+      "title": "Goldman reportedly scraps bitcoin income ETF",
+      "why": "Goldman Sachs reportedly dropped a planned Bitcoin income ETF. It signals cooling institutional appetite and is mildly negative for sentiment."
+    },
+    {
+      "assets": [
+        "SOL"
+      ],
+      "cls": "crypto",
+      "impact": "med",
+      "title": "Solana: issuance cut live, ETFs see outflows",
+      "why": "Solana's lower-issuance change went live on 14 Dec while SOL ETFs shed $14.8M; SOL then bounced back to about $60. Lower inflation is supportive long term, but $60 needs to hold for upside toward $65."
+    },
+    {
+      "assets": [
+        "XRP"
+      ],
+      "cls": "crypto",
+      "impact": "med",
+      "title": "XRP holds $0.75-0.80 range; ledger fix nears activation",
+      "why": "XRP reclaimed $0.76 on 18 Dec after a record outflow from Bitwise's XRP ETF and traded near $0.795 on 19 Dec. The fixCleanup3_5_0 amendment reached validator threshold on 17 Dec, with activation planned for 31 Dec."
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2026-12-25",
+      "event": "Year-end crypto options expiry (Deribit)",
+      "importance": 2,
+      "note": "Large BTC open interest reported; can drive volatility in thin holiday trading.",
+      "time": "10:00"
+    }
+  ],
+  "watch": [
+    "Whether BTC holds above $45K into the holidays",
+    "Monday's US spot BTC/ETH ETF flow print",
+    "Yen and JGB yields after the BoJ hike",
+    "SOL defending $60; XRP range $0.75-0.80",
+    "25 Dec options expiry volatility"
+  ]
+}
