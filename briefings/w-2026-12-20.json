@@ -1,0 +1,522 @@
+{
+  "calendar": [
+    {
+      "date": "2026-12-21",
+      "day": "Mon",
+      "event": "China loan prime rates (1Y/5Y)",
+      "importance": 2,
+      "note": "Expected hold at 3.00% / 3.50%",
+      "time": "03:00"
+    },
+    {
+      "date": "2026-12-21",
+      "day": "Mon",
+      "event": "US Chicago Fed National Activity Index (Nov)",
+      "importance": 1,
+      "time": "15:30"
+    },
+    {
+      "date": "2026-12-21",
+      "day": "Mon",
+      "event": "Eurozone flash consumer confidence (Dec)",
+      "importance": 1,
+      "time": ""
+    },
+    {
+      "date": "2026-12-22",
+      "day": "Tue",
+      "event": "RBA minutes; Riksbank minutes; BoJ Oct meeting minutes",
+      "importance": 1,
+      "time": ""
+    },
+    {
+      "date": "2026-12-22",
+      "day": "Tue",
+      "event": "UK final Q3 GDP; UK PSNB (Nov)",
+      "importance": 2,
+      "time": ""
+    },
+    {
+      "date": "2026-12-22",
+      "day": "Tue",
+      "event": "US Conference Board consumer confidence (Dec); Richmond Fed index",
+      "importance": 2,
+      "time": "17:00"
+    },
+    {
+      "date": "2026-12-22",
+      "day": "Tue",
+      "event": "US Treasury $16B 20-year note auction",
+      "importance": 1,
+      "time": "20:00"
+    },
+    {
+      "date": "2026-12-23",
+      "day": "Wed",
+      "event": "US PCE inflation (Nov) and final Q3 GDP",
+      "importance": 3,
+      "note": "Core PCE seen +0.2% m/m, ~3.3% y/y",
+      "time": "15:30"
+    },
+    {
+      "date": "2026-12-23",
+      "day": "Wed",
+      "event": "US durable goods (Nov); Canada GDP (Oct)",
+      "importance": 2,
+      "time": "15:30"
+    },
+    {
+      "date": "2026-12-23",
+      "day": "Wed",
+      "event": "US new home sales (Nov)",
+      "importance": 1,
+      "time": "17:00"
+    },
+    {
+      "date": "2026-12-23",
+      "day": "Wed",
+      "event": "BoC minutes (Dec); ECB rate hike takes effect",
+      "importance": 1,
+      "time": ""
+    },
+    {
+      "date": "2026-12-24",
+      "day": "Thu",
+      "event": "Tokyo CPI (Dec)",
+      "importance": 2,
+      "note": "Prior: headline 2.8% y/y",
+      "time": ""
+    },
+    {
+      "date": "2026-12-24",
+      "day": "Thu",
+      "event": "US and UK markets close early; German, Swiss, Italian markets closed",
+      "importance": 2,
+      "time": "20:00"
+    },
+    {
+      "date": "2026-12-25",
+      "day": "Fri",
+      "event": "Christmas Day: US, UK and European markets closed",
+      "importance": 2,
+      "time": ""
+    }
+  ],
+  "date": "2026-12-20",
+  "earnings": [
+    {
+      "company": "Oracle",
+      "date": "2026-12-14",
+      "epsActual": "",
+      "epsEst": "$1.89",
+      "move": null,
+      "note": "Beat on revenue and earnings, reviving the AI-chip trade; exact figures and stock move not confirmed.",
+      "result": "beat",
+      "revActual": "",
+      "revEst": "$21.32B",
+      "ticker": "ORCL",
+      "time": "AMC"
+    },
+    {
+      "company": "Micron Technology",
+      "date": "2026-12-17",
+      "epsActual": "$39.93",
+      "epsEst": "$38.28",
+      "move": -6.2,
+      "note": "Guided FQ2 revenue $66.5-69.5B, near consensus; CEO warned export controls and weak consumer demand could trim 2027-28 industry demand.",
+      "result": "beat",
+      "revActual": "$63.61B",
+      "revEst": "$61.83B",
+      "ticker": "MU",
+      "time": "AMC"
+    },
+    {
+      "company": "Nike",
+      "date": "2026-12-17",
+      "epsActual": "$0.37",
+      "epsEst": "$0.39",
+      "move": null,
+      "note": "Net income fell 31% y/y to $543M; FY27 guidance reaffirmed; shares were down about 3% premarket Friday.",
+      "result": "miss",
+      "revActual": "$11.02B",
+      "revEst": "$11.15B",
+      "ticker": "NKE",
+      "time": "AMC"
+    },
+    {
+      "company": "Darden Restaurants",
+      "date": "2026-12-18",
+      "epsActual": "",
+      "epsEst": "",
+      "move": null,
+      "note": "Shares near a post-earnings record high; figures not confirmed.",
+      "result": "",
+      "revActual": "",
+      "revEst": "",
+      "ticker": "DRI",
+      "time": "BMO"
+    },
+    {
+      "company": "Paychex",
+      "date": "2026-12-22",
+      "epsActual": "",
+      "epsEst": "",
+      "move": null,
+      "note": "Consensus not confirmed.",
+      "result": "",
+      "revActual": "",
+      "revEst": "",
+      "ticker": "PAYX",
+      "time": "BMO"
+    },
+    {
+      "company": "KB Home",
+      "date": "2026-12-22",
+      "epsActual": "",
+      "epsEst": "",
+      "move": null,
+      "note": "Consensus not confirmed.",
+      "result": "",
+      "revActual": "",
+      "revEst": "",
+      "ticker": "KBH",
+      "time": "AMC"
+    }
+  ],
+  "generatedAt": "2026-12-20T17:58:00Z",
+  "headline": "Tech rebound lifts stocks as central banks stay hawkish",
+  "kind": "weekly",
+  "mood": "mixed",
+  "recap": [
+    {
+      "date": "2026-12-17",
+      "event": "Bank of England decision",
+      "outcome": "Held Bank Rate at 4% in a 5-4 vote, surprising markets that priced a hike"
+    },
+    {
+      "date": "2026-12-17",
+      "event": "ECB decision",
+      "outcome": "Hiked 25 bp (deposit rate 2.75%, MRO 2.90%), third hike of 2026; no signal on next move"
+    },
+    {
+      "date": "2026-12-18",
+      "event": "Bank of Japan decision",
+      "outcome": "Hiked 25 bp to 1.5% (7-2 vote), highest in 31 years; signalled more to come; USD/JPY ~161"
+    },
+    {
+      "date": "2026-12-17",
+      "event": "Micron fiscal Q1 results",
+      "outcome": "Revenue $63.61B and EPS $39.93 beat; stock fell 6.2% Friday on guidance and demand caution"
+    },
+    {
+      "date": "2026-12-17",
+      "event": "Nike fiscal Q2 results",
+      "outcome": "EPS $0.37 and revenue $11.02B missed; FY27 guidance reaffirmed"
+    },
+    {
+      "date": "2026-12-17",
+      "event": "SEC staff DeFi lending guidance",
+      "outcome": "Some permissionless lending pools need no registration; ether +5.6% on the day"
+    },
+    {
+      "date": "2026-12-18",
+      "event": "UK retail sales (Nov)",
+      "outcome": "+0.3% m/m, beat expectations"
+    }
+  ],
+  "sectors": [
+    {
+      "change": null,
+      "name": "Semiconductors",
+      "note": "Big Thursday rebound, memory sold Friday"
+    },
+    {
+      "change": null,
+      "name": "Cybersecurity",
+      "note": "Led Friday on Palo Alto note"
+    },
+    {
+      "change": null,
+      "name": "Memory/storage",
+      "note": "MU, Sandisk fell on cautious outlook"
+    },
+    {
+      "change": null,
+      "name": "Energy",
+      "note": "Supported by Brent rebound"
+    },
+    {
+      "change": null,
+      "name": "Europe banks",
+      "note": "+1.3% Friday after ECB hike"
+    },
+    {
+      "change": null,
+      "name": "Restaurants",
+      "note": "Darden near record post-earnings"
+    },
+    {
+      "change": null,
+      "name": "Apparel",
+      "note": "Nike weak after miss"
+    }
+  ],
+  "sources": [
+    {
+      "title": "How major US stock indexes fared Friday 12/18/2026 (La Nacion/AP)",
+      "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12182026-nid18122026/"
+    },
+    {
+      "title": "Dow adds 600 points as stocks secure weekly wins (Finviz)",
+      "url": "https://finviz.com/news/435352/dow-adds-600-points-as-stocks-secure-weekly-wins"
+    },
+    {
+      "title": "Wall St Week Ahead: inflation data headlines holiday-shortened week (Reuters via Kitco)",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-12-18/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week"
+    },
+    {
+      "title": "Week in Focus 21st-24th December 2026 (Newsquawk)",
+      "url": "https://www.newsquawk.com/headlines/week-in-focus--21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc"
+    },
+    {
+      "title": "Week Ahead - Dec 21st (Trading Economics)",
+      "url": "https://tradingeconomics.com/articles/12182026183700.htm"
+    },
+    {
+      "title": "Weekly Event Calendar 12/21-12/25/2026 (Investrade)",
+      "url": "https://investrade.com/weekly-event-calendar-12-21-2026-12-25-2026/"
+    },
+    {
+      "title": "European Closes 18 Dec 2026 (Newsquawk)",
+      "url": "https://www.newsquawk.com/headlines/european-closes-euro-stoxx-50-112-at-6119-dax-40-121-at-25479-ftse-100-084-at-10685-cac-40-099-at-8154-ftse-mib-108-at-49774-ibex-35-088-at-19004-smi-097-at-14810"
+    },
+    {
+      "title": "European shares close higher, STOXX 600 weekly (Newsweek Japan/Reuters)",
+      "url": "https://www.newsweekjapan.jp/articles/-/343863"
+    },
+    {
+      "title": "ECB raises key interest rates by 25 bps (investingLive)",
+      "url": "https://investinglive.com/central-banks/ecb-raises-key-interest-rates-by-25-bps-in-december-monetary-policy-meeting-as-expected/"
+    },
+    {
+      "title": "ECB hikes rates to 2.75% as BoE holds at 4% (Briefs)",
+      "url": "https://www.briefs.co/news/ecb-hikes-rates-to-2-75-as-boe-holds-at-4/"
+    },
+    {
+      "title": "Japan raises rates to a 31-year high (investingLive Asia wrap)",
+      "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-wrap-japan-raises-rates-to-a-31-year-high/"
+    },
+    {
+      "title": "Nikkei 225 gains 1.2% as BoJ raises rates (Kotak Neo)",
+      "url": "https://www.kotakneo.com/news/global-markets/japan-stock-market-today-nikkei-225-gains-1-2-percent-as-bank-of-japan-raises-interest-rates-to-31-year-high"
+    },
+    {
+      "title": "Oil prices on 2026-12-18 (MeltValue)",
+      "url": "https://meltvalue.com/oil-prices-on/2026-12-18"
+    },
+    {
+      "title": "Oil Price Today: Brent $84.77 (FinanceFeeds)",
+      "url": "https://financefeeds.com/oil-price-today-brent-84-77-saturday-week-ahead-after-6-percent-drop-lowest-since-august-bull-90-bear-79/"
+    },
+    {
+      "title": "Gold heads for second straight weekly loss (Political.org)",
+      "url": "https://political.org/2026/12/17/gold-heads-for-second-straight-weekly-loss-as-fed-rate-hike-bets-build/"
+    },
+    {
+      "title": "Treasury Yields Snapshot: December 18, 2026 (Advisor Perspectives)",
+      "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/18/treasury-yields-snapshot-december-18-2026"
+    },
+    {
+      "title": "Dollar holds high ahead of CB decisions (zForex)",
+      "url": "https://zforex.com/trading-analysis/weekly/dollar-holds-high-ahead-of-cb-decisions-14-18-december/"
+    },
+    {
+      "title": "Crypto Today 18 Dec 2026 (Capital Street FX)",
+      "url": "https://www.capitalstreetfx.com/market-analysis/daily-crypto-report-18-dec-2026/"
+    },
+    {
+      "title": "Bitcoin ETFs snap six-week outflow streak (The Block)",
+      "url": "https://theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042"
+    },
+    {
+      "title": "Nike and Micron earnings analysis (INDmoney)",
+      "url": "https://indmoney.com/blog/us-stocks/nike-micron-earnings-results"
+    },
+    {
+      "title": "Micron stock slides after Q1 report (Stocktwits)",
+      "url": "https://stocktwits.com/news-articles/markets/equity/micron-needed-a-much-bigger-number-buyback-jim-cramer-says-as-mu-stock-slides-after-q1-report-and-drags-nvda-sndk-dell/cNddeGGRaPP"
+    }
+  ],
+  "summary": "Wall Street snapped back: S&P 500 +3.3% and Nasdaq +5.5% after two losing weeks, with the VIX at its lowest close since Oct 29. Central banks stayed hawkish (ECB and BoJ hiked, BoE held 5-4) while Brent jumped about 7% to ~$90 on Mideast tanker attacks. Gold and bitcoin slipped as the dollar and 10-year yield (4.98%) stayed firm; the S&P is still ~8% below its Oct 6 record.",
+  "tiles": [
+    {
+      "change": 3.3,
+      "label": "S&P 500",
+      "value": "7,301.33"
+    },
+    {
+      "change": 5.5,
+      "label": "Nasdaq Comp.",
+      "value": "24,888.18"
+    },
+    {
+      "change": 1.2,
+      "label": "Dow",
+      "value": "49,574.63"
+    },
+    {
+      "change": 1.5,
+      "label": "Russell 2000",
+      "value": "2,687.17"
+    },
+    {
+      "change": 0,
+      "label": "STOXX 600",
+      "value": "643.73"
+    },
+    {
+      "change": null,
+      "label": "Nikkei 225",
+      "value": "60,482.35"
+    },
+    {
+      "change": null,
+      "label": "US 10Y yield",
+      "value": "4.98%"
+    },
+    {
+      "change": -1.4,
+      "label": "Gold (fut.)",
+      "value": "$3,714"
+    },
+    {
+      "change": 6.8,
+      "label": "Brent",
+      "value": "$90.52"
+    },
+    {
+      "change": 4.5,
+      "label": "WTI",
+      "value": "$81.50"
+    },
+    {
+      "change": -6.2,
+      "label": "Bitcoin",
+      "value": "~$44,800"
+    },
+    {
+      "change": 0,
+      "label": "Ether",
+      "value": "~$1,465"
+    }
+  ],
+  "tilesNote": "Weekly % for Nikkei and 10Y yield not confirmed; dollar index weekly close and exact sector weekly returns not confirmed. Gold is the futures settle; BTC and ETH are approximate Friday levels vs the Dec 11-12 close.",
+  "top": [
+    {
+      "assets": [
+        "Nasdaq",
+        "S&P 500",
+        "semis"
+      ],
+      "cls": "stocks",
+      "impact": "high",
+      "title": "AI/chip rebound drives stocks, Nasdaq out of correction",
+      "why": "Semiconductors bounced hard Thursday and the Nasdaq finished +5.5% for the week, moving back out of correction territory. Dow and S&P posted their first weekly win of December."
+    },
+    {
+      "assets": [
+        "MU",
+        "SNDK",
+        "NVDA"
+      ],
+      "cls": "stocks",
+      "impact": "high",
+      "title": "Micron beats but falls on cautious tone",
+      "why": "Record revenue ($63.61B) and a $36B buyback boost were not enough; MU fell 6.2% Friday as the CEO flagged export-control and weak-consumer risks to 2027-28 demand. Memory names (Sandisk, SK hynix) fell with it."
+    },
+    {
+      "assets": [
+        "EUR",
+        "GBP",
+        "JPY",
+        "bonds"
+      ],
+      "cls": "macro",
+      "impact": "high",
+      "title": "Central banks: ECB hikes, BoJ hikes, BoE holds",
+      "why": "ECB lifted its deposit rate to 2.75% and gave no guidance; the BoE surprised by holding at 4% (5-4); the BoJ went to 1.5% (7-2), a 31-year high. Policy divergence vs the Fed, which is priced for more hikes in 2027."
+    },
+    {
+      "assets": [
+        "USD",
+        "Treasuries",
+        "S&P 500"
+      ],
+      "cls": "macro",
+      "impact": "high",
+      "title": "Core PCE headlines a holiday-thin week",
+      "why": "November PCE on Wednesday is expected around 3.3% y/y core and could reset 2027 Fed-hike pricing (about two more hikes priced). Liquidity thins into the Christmas close."
+    },
+    {
+      "assets": [
+        "Brent",
+        "WTI",
+        "energy"
+      ],
+      "cls": "commodities",
+      "impact": "high",
+      "title": "Oil rebounds on Middle East tanker attacks",
+      "why": "Brent rose about 7% to ~$90 after attacks on tankers, reversing most of the prior week's slide to the lowest since August. Energy-driven inflation is the ECB's stated worry."
+    },
+    {
+      "assets": [
+        "Gold",
+        "Silver"
+      ],
+      "cls": "commodities",
+      "impact": "med",
+      "title": "Gold slips on firm dollar and 5% yields",
+      "why": "Gold futures settled near $3,714, down 1.4% on the week, its second straight weekly loss, as hike bets and the dollar near a 21-month high weighed."
+    },
+    {
+      "assets": [
+        "BTC",
+        "ETH",
+        "BTC ETFs"
+      ],
+      "cls": "crypto",
+      "impact": "high",
+      "title": "Bitcoin sags on ETF outflows; ether helped by SEC guidance",
+      "why": "Spot BTC ETFs saw outflows for a sixth session and bitcoin sits near $44.8k, down roughly 6% on the week. Ether rose 5.6% Thursday after SEC staff said some DeFi lending pools need no registration."
+    },
+    {
+      "assets": [
+        "USD/JPY",
+        "DXY",
+        "EUR/USD"
+      ],
+      "cls": "fx",
+      "impact": "med",
+      "title": "Yen stays weak near 161 despite BoJ hike",
+      "why": "The BoJ signalled more tightening but the yen gained only slightly with USD/JPY near 161; the dollar is in a multi-week winning streak near its highest since March 2025."
+    },
+    {
+      "assets": [
+        "NKE",
+        "consumer discretionary"
+      ],
+      "cls": "stocks",
+      "impact": "med",
+      "title": "Nike misses, guidance reaffirmed",
+      "why": "EPS $0.37 and revenue $11.02B missed estimates; net income fell 31% y/y. Shares slid after the report."
+    }
+  ],
+  "watch": [
+    "Core PCE (Wed): hotter than 3.3% y/y would firm 2027 hike bets",
+    "Brent near $90 and Middle East tanker risk",
+    "Yen near 161 as BoJ signals more hikes",
+    "Bitcoin ETF outflows and the ~$44k area",
+    "Thin holiday liquidity; Santa rally window opens Thursday",
+    "Chip/AI sentiment after Micron's reaction"
+  ]
+}
