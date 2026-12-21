@@ -1,0 +1,388 @@
+{
+  "calendar": [
+    {
+      "event": "China loan prime rate (1y/5y)",
+      "importance": 2,
+      "note": "Expected unchanged at 3.00%/3.50%",
+      "time": "03:00"
+    },
+    {
+      "event": "Eurozone flash consumer confidence (Dec)",
+      "importance": 1,
+      "time": "17:00"
+    }
+  ],
+  "date": "2026-12-21",
+  "earnings": [
+    {
+      "company": "Micron Technology",
+      "date": "2026-12-17",
+      "epsActual": "$39.93",
+      "epsEst": "$38.44",
+      "move": -6.2,
+      "note": "Guided FQ2 revenue ~$68B and EPS ~$43.50, above consensus, but gross margin guided flat.",
+      "result": "beat",
+      "revActual": "$63.61B",
+      "revEst": "$62.29B",
+      "ticker": "MU",
+      "time": "AMC"
+    },
+    {
+      "company": "Nike",
+      "date": "2026-12-17",
+      "epsActual": "$0.37",
+      "epsEst": "$0.38",
+      "move": -4,
+      "note": "Greater China sales fell 29%; kept FY27 guide of high-single-digit revenue decline and adj. EPS $1.15-$1.35.",
+      "result": "miss",
+      "revActual": "$11.02B",
+      "revEst": "$11.11B",
+      "ticker": "NKE",
+      "time": "AMC"
+    },
+    {
+      "company": "Carnival",
+      "date": "2026-12-18",
+      "epsActual": "",
+      "epsEst": "",
+      "move": null,
+      "note": "Reported strong results, per market digest; details not confirmed.",
+      "result": "",
+      "revActual": "",
+      "revEst": "",
+      "ticker": "CCL",
+      "time": "BMO"
+    },
+    {
+      "company": "Darden Restaurants",
+      "date": "2026-12-18",
+      "epsActual": "",
+      "epsEst": "",
+      "move": null,
+      "note": "Reported strong results, per market digest; details not confirmed.",
+      "result": "",
+      "revActual": "",
+      "revEst": "",
+      "ticker": "DRI",
+      "time": "BMO"
+    },
+    {
+      "company": "Paychex",
+      "date": "2026-12-22",
+      "epsActual": "",
+      "epsEst": "",
+      "move": null,
+      "note": "Consensus not confirmed; read on small-business hiring.",
+      "result": "",
+      "revActual": "",
+      "revEst": "",
+      "ticker": "PAYX",
+      "time": "BMO"
+    },
+    {
+      "company": "KB Home",
+      "date": "2026-12-22",
+      "epsActual": "",
+      "epsEst": "",
+      "move": null,
+      "note": "Consensus not confirmed; homebuilder read on rates and demand.",
+      "result": "",
+      "revActual": "",
+      "revEst": "",
+      "ticker": "KBH",
+      "time": ""
+    }
+  ],
+  "generatedAt": "2026-12-21T05:40:00Z",
+  "headline": "Wall Street's three-day rally meets holiday-thinned, rate-hike-wary week",
+  "kind": "daily",
+  "mood": "mixed",
+  "recap": [
+    {
+      "date": "2026-12-17",
+      "event": "ECB decision",
+      "outcome": "Hiked 25bp; staff see headline inflation 3.1% in 2026 and 2027; euro rose to ~1.0725"
+    },
+    {
+      "date": "2026-12-17",
+      "event": "Bank of England",
+      "outcome": "Surprise hold"
+    },
+    {
+      "date": "2026-12-18",
+      "event": "Bank of Japan decision",
+      "outcome": "Hiked; Ueda's presser disappointed hawks, yen little changed"
+    },
+    {
+      "date": "2026-12-18",
+      "event": "UMich consumer sentiment (final Dec)",
+      "outcome": "56.4 vs 55.7 expected"
+    },
+    {
+      "date": "2026-12-18",
+      "event": "Quarterly triple witching / index rebalances",
+      "outcome": "Record options expiry passed without disruption; S&P 500 +1.46%"
+    },
+    {
+      "date": "2026-12-18",
+      "event": "Fed's Williams (CNBC)",
+      "outcome": "Said somewhat higher rates needed as AI delivers demand before supply"
+    }
+  ],
+  "sources": [
+    {
+      "title": "How major US stock indexes fared Friday 12/18/2026",
+      "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12182026-nid18122026/"
+    },
+    {
+      "title": "Dow adds 600 points as stocks secure weekly wins (Finviz)",
+      "url": "https://finviz.com/news/435352/dow-adds-600-points-as-stocks-secure-weekly-wins"
+    },
+    {
+      "title": "US stocks close higher, extending rebound (Xinhua)",
+      "url": "https://www.thestar.com.my/news/world/2026/12/19/us-stocks-close-higher-extending-rebound-for-3rd-session"
+    },
+    {
+      "title": "Nightly Market Digest Dec 18",
+      "url": "https://stockmarketwatch.com/digest/2026-12-18"
+    },
+    {
+      "title": "investingLive: US stocks extend the rally",
+      "url": "https://investinglive.com/stocks/us-stocks-extend-the-rally-nasdaq-leads-the-way-as-buying-broadens/"
+    },
+    {
+      "title": "investingLive European news wrap: BoJ Ueda, ECB",
+      "url": "https://investinglive.com/news/investinglive-european-news-wrap-boj-ueda-disappoints-hawks-ecb-policymakers-keep-2027-hike-on-the-table/"
+    },
+    {
+      "title": "BabyPips daily forex recap Dec 17",
+      "url": "https://babypips.com/news/daily-financial-forex-market-recap-2026-12-17"
+    },
+    {
+      "title": "TheStreet: Tech bounce and oil plunge",
+      "url": "https://pro.thestreet.com/market-commentary/a-tech-bounce-and-an-oil-plunge-stabilize-indexes-but-cant-rescue-a-rough-week-for-stocks"
+    },
+    {
+      "title": "Trading Economics: Week Ahead Dec 21",
+      "url": "https://tradingeconomics.com/articles/12182026183700.htm"
+    },
+    {
+      "title": "Newsquawk Week in Focus Dec 21-24",
+      "url": "https://www.newsquawk.com/headlines/week-in-focus--21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc"
+    },
+    {
+      "title": "StockAnalysis: Micron Q1 FY2027",
+      "url": "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/"
+    },
+    {
+      "title": "Axios: Micron AI stocks buyback",
+      "url": "https://axios.com/2026/12/18/micron-ai-stocks-buyback"
+    },
+    {
+      "title": "StockAnalysis: Nike Q2 FY2027 miss",
+      "url": "https://stockanalysis.com/news/nke-q2-fy2027-earnings-miss/"
+    },
+    {
+      "title": "FXStreet crypto wrap Dec 18",
+      "url": "https://www.fxstreet.com/cryptocurrencies/news/cryptocurrencies-price-prediction-ethereum-bitcoin-xrp-american-wrap-18-december-202612181640"
+    },
+    {
+      "title": "CryptoTicker: crypto market Dec 16",
+      "url": "https://cryptoticker.io/en/crypto-market-december-16-2026/"
+    }
+  ],
+  "summary": "US stocks closed Friday sharply higher (Nasdaq +1.9%) as buying broadened beyond chips, though Micron and Nike fell after results. Rate-hike expectations (Fed, ECB, BoJ) keep the 10-year near 5% and the dollar firm. This holiday-shortened week turns on Wednesday's PCE and final Q3 GDP.",
+  "tiles": [
+    {
+      "change": 1.46,
+      "label": "S&P 500",
+      "value": "7,301.33"
+    },
+    {
+      "change": 1.92,
+      "label": "Nasdaq",
+      "value": "24,888.18"
+    },
+    {
+      "change": 1.23,
+      "label": "Dow",
+      "value": "49,574.63"
+    },
+    {
+      "change": -14.67,
+      "label": "VIX",
+      "value": "17.39"
+    },
+    {
+      "change": null,
+      "label": "US 10y yield",
+      "value": "~4.98%"
+    },
+    {
+      "change": -0.2,
+      "label": "Dollar index",
+      "value": "105.49"
+    },
+    {
+      "change": -1.6,
+      "label": "Gold",
+      "value": "$3,675"
+    },
+    {
+      "change": 0.2,
+      "label": "WTI",
+      "value": "$81.07"
+    },
+    {
+      "change": null,
+      "label": "Bitcoin",
+      "value": "<$45,000"
+    },
+    {
+      "change": null,
+      "label": "Ether",
+      "value": ">$1,400"
+    }
+  ],
+  "tilesNote": "Monday Asia/Europe levels, US futures, EUR/USD, Brent and exact weekend crypto prices could not be confirmed from dated sources, so those tiles are omitted or approximate (US 10y and bitcoin from Dec 18).",
+  "top": [
+    {
+      "assets": [
+        "SPX",
+        "NDX",
+        "DJI"
+      ],
+      "cls": "stocks",
+      "impact": "high",
+      "title": "Wall Street extends rebound; Nasdaq back out of correction",
+      "why": "S&P 500 rose 1.46% to 7,301, best three-day run since April 2025, with breadth strong (all 11 sectors up) and the VIX at its lowest close since Oct 29. Momentum is positive but thin year-end liquidity can amplify swings."
+    },
+    {
+      "assets": [
+        "MU",
+        "SNDK",
+        "WDC"
+      ],
+      "cls": "stocks",
+      "impact": "high",
+      "title": "Micron beats but stock slides on flat margin outlook",
+      "why": "FQ1 revenue of $63.61B and EPS of $39.93 beat consensus, guidance of ~$68B was above estimates, yet shares fell about 6% as margins plateaued. It shows AI-memory expectations are very high, which can cap the chip rally."
+    },
+    {
+      "assets": [
+        "TNX",
+        "DXY",
+        "EURUSD",
+        "USDJPY"
+      ],
+      "cls": "macro",
+      "impact": "high",
+      "title": "Fed, ECB and BoJ tightening keeps yields near 5%",
+      "why": "Fed's Williams said somewhat higher rates are needed, the ECB hiked on Dec 17 (hike odds for Q1 2027 now fully priced) and the BoJ hiked Dec 18. The US 10-year near 4.98% and a strong dollar weigh on long-duration assets and gold."
+    },
+    {
+      "assets": [
+        "NKE"
+      ],
+      "cls": "stocks",
+      "impact": "med",
+      "title": "Nike misses as China sales drop 29%",
+      "why": "Revenue fell 11% to $11.0B, below the $11.1B expected, and the stock fell about 4%. Weak China and consumer demand is a drag on discretionary names."
+    },
+    {
+      "assets": [
+        "WTI",
+        "BRENT",
+        "XLE"
+      ],
+      "cls": "commodities",
+      "impact": "high",
+      "title": "Oil volatile around Hormuz headlines",
+      "why": "WTI closed Friday near $81 as record US output offset Middle East supply fears and Gulf tanker risk. A flare-up lifts inflation fears and rate-hike bets; calm pressures energy shares."
+    },
+    {
+      "assets": [
+        "XAUUSD",
+        "GLD"
+      ],
+      "cls": "commodities",
+      "impact": "med",
+      "title": "Gold slips as hike expectations firm",
+      "why": "Gold fell about 1.6% to roughly $3,675 on Friday, extending its pressure from a strong dollar and high real yields. A softer PCE print could give it a bounce."
+    },
+    {
+      "assets": [
+        "BTC",
+        "ETH"
+      ],
+      "cls": "crypto",
+      "impact": "med",
+      "title": "Bitcoin stuck below $45,000 with ETF outflows",
+      "why": "Bitcoin is down over 6% on the week and more than 65% off its record, with persistent spot-ETF outflows; ether holds above $1,400 on a small ETF inflow return. A tech-led risk rally helps, but hawkish central banks cap it."
+    },
+    {
+      "assets": [
+        "SPX",
+        "XLY"
+      ],
+      "cls": "macro",
+      "impact": "low",
+      "title": "Consumer sentiment improves modestly, remains weak",
+      "why": "Final UMich December sentiment rose to 56.4 versus 55.7 expected, a small positive for consumption but still subdued levels."
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2026-12-22",
+      "event": "UK Q3 GDP (final) and national accounts",
+      "importance": 2,
+      "time": "09:00"
+    },
+    {
+      "date": "2026-12-23",
+      "event": "US PCE inflation (Nov), personal income/spending, durable goods",
+      "importance": 3,
+      "note": "Fed's preferred inflation gauge, key to hike pricing",
+      "time": "15:30"
+    },
+    {
+      "date": "2026-12-23",
+      "event": "US Q3 GDP (final estimate)",
+      "importance": 3,
+      "time": "15:30"
+    },
+    {
+      "date": "2026-12-23",
+      "event": "US new home sales (Nov)",
+      "importance": 1,
+      "time": "17:00"
+    },
+    {
+      "date": "2026-12-23",
+      "event": "Bank of Canada minutes; Canada Oct GDP",
+      "importance": 1,
+      "time": ""
+    },
+    {
+      "date": "2026-12-24",
+      "event": "US stocks close early; Tokyo CPI and RBA minutes this week",
+      "importance": 1,
+      "note": "US markets closed Dec 25",
+      "time": ""
+    },
+    {
+      "date": "2026-12-25",
+      "event": "Christmas Day: US markets closed",
+      "importance": 2,
+      "time": ""
+    }
+  ],
+  "watch": [
+    "Wednesday PCE and final Q3 GDP vs hike pricing",
+    "US 10y vs 5% and dollar index above 105",
+    "AI/chip follow-through after Micron",
+    "Hormuz headlines and WTI around $80",
+    "Bitcoin support near $41-42K",
+    "Thin holiday liquidity before Christmas close"
+  ]
+}
