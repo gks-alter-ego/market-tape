@@ -1,0 +1,330 @@
+{
+  "calendar": [
+    {
+      "event": "RBA meeting minutes",
+      "importance": 2,
+      "time": "02:30"
+    },
+    {
+      "event": "US ADP weekly employment",
+      "importance": 1,
+      "time": "14:15"
+    },
+    {
+      "event": "US Conference Board consumer confidence (Dec)",
+      "importance": 2,
+      "note": "Expected to improve",
+      "time": "17:00"
+    },
+    {
+      "event": "US Richmond Fed manufacturing index (Dec)",
+      "importance": 1,
+      "time": "17:00"
+    }
+  ],
+  "date": "2026-12-22",
+  "earnings": [
+    {
+      "company": "Micron Technology",
+      "date": "2026-12-17",
+      "epsActual": "$39.93",
+      "epsEst": "$38.28",
+      "move": -7.6,
+      "note": "Guided Q2 revenue to about $68B, only slightly above consensus; buyback authorization of $36B.",
+      "result": "beat",
+      "revActual": "$63.61B",
+      "revEst": "$61.83B",
+      "ticker": "MU",
+      "time": "AMC"
+    },
+    {
+      "company": "Nike",
+      "date": "2026-12-17",
+      "epsActual": "",
+      "epsEst": "$0.38",
+      "move": null,
+      "note": "Quarterly revenue fell about 11% year on year and shares fell after the report.",
+      "result": "",
+      "revActual": "",
+      "revEst": "$11.11B",
+      "ticker": "NKE",
+      "time": "AMC"
+    },
+    {
+      "company": "Carnival",
+      "date": "2026-12-18",
+      "epsActual": "",
+      "epsEst": "$0.22",
+      "move": null,
+      "note": "Actuals not confirmed in sources; implied move was about 8%.",
+      "result": "",
+      "revActual": "",
+      "revEst": "$6.40B",
+      "ticker": "CCL",
+      "time": "BMO"
+    }
+  ],
+  "generatedAt": "2026-12-22T05:30:00Z",
+  "headline": "Stocks extend rebound; yields above 5% and PCE loom",
+  "kind": "daily",
+  "mood": "mixed",
+  "recap": [
+    {
+      "date": "2026-12-17",
+      "event": "ECB and BoE decisions",
+      "outcome": "ECB hiked rates; BoE held"
+    },
+    {
+      "date": "2026-12-17",
+      "event": "US initial jobless claims",
+      "outcome": "Matched 2026 low, lowest since 1969 (cyberattacks may distort)"
+    },
+    {
+      "date": "2026-12-17",
+      "event": "Micron FQ1 results",
+      "outcome": "Revenue $63.61B vs $61.83B est; EPS $39.93 vs $38.28; stock -7.6% Dec 18"
+    },
+    {
+      "date": "2026-12-18",
+      "event": "US consumer sentiment (final Dec)",
+      "outcome": "10-month high, above expectations"
+    },
+    {
+      "date": "2026-12-18",
+      "event": "US stocks, triple-witching",
+      "outcome": "S&P 500 +1.5% to 7,301; Nasdaq +1.9%; Dow +1.2%"
+    },
+    {
+      "date": "2026-12-21",
+      "event": "Eurozone consumer confidence (flash)",
+      "outcome": "Beat expectations, lifted EUR/USD"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Babypips: Daily recap Dec 21, 2026",
+      "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-21"
+    },
+    {
+      "title": "Babypips: Daily recap Dec 17, 2026",
+      "url": "https://babypips.com/news/daily-financial-forex-market-recap-2026-12-17"
+    },
+    {
+      "title": "Babypips: Daily recap Dec 16, 2026",
+      "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-16"
+    },
+    {
+      "title": "La Nacion/AP: Major US indexes Friday 12/18/2026",
+      "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12182026-nid18122026/"
+    },
+    {
+      "title": "Finviz: Dow adds 600 points as stocks secure weekly wins",
+      "url": "https://finviz.com/news/435352/dow-adds-600-points-as-stocks-secure-weekly-wins"
+    },
+    {
+      "title": "Beinsure: S&P 500 and Nasdaq strongest three-day gains",
+      "url": "https://beinsure.com/news/sp-500-and-nasdaq-composite-recorded-strongest-three-day-gains-since-april-2025/"
+    },
+    {
+      "title": "Stocktwits: Micron Q1 report",
+      "url": "https://stocktwits.com/news-articles/markets/equity/mu-stock-drops-5-micron-posts-another-record-quarter-but-68-b-revenue-outlook-and-near-term-demand-concerns-spook-wall-street/cNdcwpkRa2U"
+    },
+    {
+      "title": "Motley Fool: Why Micron stock is down",
+      "url": "https://fool.com/investing/2026/12/18/why-micron-stock-is-down-today"
+    },
+    {
+      "title": "INDmoney: Nike and Micron earnings results",
+      "url": "https://indmoney.com/blog/us-stocks/nike-micron-earnings-results"
+    },
+    {
+      "title": "Trading Economics: Week Ahead Dec 21",
+      "url": "https://tradingeconomics.com/articles/12182026183700.htm"
+    },
+    {
+      "title": "Finviz: Week ahead, inflation and GDP data",
+      "url": "https://finviz.com/news/434897/the-week-ahead-inflation-gdp-data-close-out-christmas-week"
+    },
+    {
+      "title": "Minkabu/Fisco: key indicators Dec 21-25",
+      "url": "https://minkabu.jp/news/4688662"
+    },
+    {
+      "title": "Benzinga: Earnings watchlist",
+      "url": "https://www.benzinga.com/node/64105469"
+    },
+    {
+      "title": "Cryptobriefing: Crypto market loses record $1.2T in Q4",
+      "url": "https://cryptobriefing.com/crypto-market-loses-record-12t-in-q4-2026/"
+    }
+  ],
+  "summary": "The S&P 500 notched a fourth straight gain on Monday, led by tech, as the AI-trade rebound continued. But the 10-year yield rose to about 5.02% on Fed rate-hike bets, pressuring gold and bitcoin. Core PCE and final Q3 GDP on Wednesday are the next test before the holiday close.",
+  "tiles": [
+    {
+      "change": 0.49,
+      "label": "S&P 500",
+      "value": "~7,351"
+    },
+    {
+      "change": 1.92,
+      "label": "Nasdaq Comp (Dec 18)",
+      "value": "24,888"
+    },
+    {
+      "change": 1.23,
+      "label": "Dow (Dec 18)",
+      "value": "49,575"
+    },
+    {
+      "change": null,
+      "label": "US 10y yield",
+      "value": "5.02%"
+    },
+    {
+      "change": -0.22,
+      "label": "Dollar index",
+      "value": "106.21"
+    },
+    {
+      "change": 0.25,
+      "label": "EUR/USD",
+      "value": "1.0699"
+    },
+    {
+      "change": -1.18,
+      "label": "Gold",
+      "value": "$3,619"
+    },
+    {
+      "change": 0.91,
+      "label": "WTI",
+      "value": "$82.52"
+    },
+    {
+      "change": -2.47,
+      "label": "Bitcoin",
+      "value": "$44,810"
+    }
+  ],
+  "tilesNote": "Brent, ether, Asia/Europe trading and US futures could not be confirmed from sources dated within 2 days, so they are omitted. Nasdaq and Dow show Dec 18 closes (Dec 21 closes not confirmed). S&P level is an approximate third-party figure.",
+  "top": [
+    {
+      "assets": [
+        "SPX",
+        "NDX",
+        "NVDA"
+      ],
+      "cls": "stocks",
+      "impact": "high",
+      "title": "Wall Street extends AI-led rebound",
+      "why": "The S&P 500 rose for a fourth straight session after its strongest three-day run since April 2025, with tech and megacaps leading. Momentum is fragile given thin holiday volume and yields near 5%."
+    },
+    {
+      "assets": [
+        "US10Y",
+        "DXY"
+      ],
+      "cls": "macro",
+      "impact": "high",
+      "title": "10-year Treasury yield back above 5%",
+      "why": "The yield rose about 4bp to ~5.02% on bets for further Fed hikes ahead of Wednesday's PCE. A hot print would pressure equities, gold and crypto."
+    },
+    {
+      "assets": [
+        "MU",
+        "SNDK",
+        "NVDA"
+      ],
+      "cls": "stocks",
+      "impact": "med",
+      "title": "Micron falls despite record quarter",
+      "why": "Micron reported $63.61B revenue and $39.93 EPS, but its $68B Q2 guide only narrowly topped hopes and the stock fell about 7.6% on Dec 18. It shows how high AI-memory expectations are priced."
+    },
+    {
+      "assets": [
+        "WTI",
+        "XLE"
+      ],
+      "cls": "commodities",
+      "impact": "high",
+      "title": "Gulf shipping attacks keep oil bid",
+      "why": "WTI rose about 0.9% to ~$82.5 on attacks on shipping near Iraq, Hormuz and Jazan, plus Iran's vow to break the US naval blockade. Escalation would lift energy and inflation expectations."
+    },
+    {
+      "assets": [
+        "XAU"
+      ],
+      "cls": "commodities",
+      "impact": "med",
+      "title": "Gold slips as yields rise",
+      "why": "Gold fell about 1.2% to ~$3,619 as higher yields raised the cost of holding non-yielding assets. It stays pressured while rate-hike bets build."
+    },
+    {
+      "assets": [
+        "BTC",
+        "ETH"
+      ],
+      "cls": "crypto",
+      "impact": "med",
+      "title": "Bitcoin weak below $45K",
+      "why": "Bitcoin fell about 2.5% to ~$44,810 on Fed-hike fears and the Iran blockade headlines. Spot ETF outflows have weighed on the market through Q4."
+    },
+    {
+      "assets": [
+        "DXY",
+        "EURUSD"
+      ],
+      "cls": "fx",
+      "impact": "med",
+      "title": "Dollar near 21-month highs, euro firmer",
+      "why": "DXY eased 0.2% to 106.21 on better risk appetite, while EUR/USD rose to 1.0699 after a eurozone consumer confidence beat. The ECB's hike last week supports the euro."
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2026-12-23",
+      "event": "US core PCE (Nov), personal income and spending",
+      "importance": 3,
+      "note": "Core PCE forecasts range ~3.3-3.7% y/y by source",
+      "time": "15:30"
+    },
+    {
+      "date": "2026-12-23",
+      "event": "US Q3 GDP, third estimate",
+      "importance": 3,
+      "note": "Consensus about +4.3% annualized",
+      "time": "15:30"
+    },
+    {
+      "date": "2026-12-23",
+      "event": "US durable goods orders (Nov)",
+      "importance": 2,
+      "time": "15:30"
+    },
+    {
+      "date": "2026-12-23",
+      "event": "US new home sales",
+      "importance": 1,
+      "time": "17:00"
+    },
+    {
+      "date": "2026-12-24",
+      "event": "US initial jobless claims; BoJ Governor Ueda remarks; US stocks close early",
+      "importance": 2,
+      "time": "15:30"
+    },
+    {
+      "date": "2026-12-25",
+      "event": "Christmas Day: US markets closed",
+      "importance": 1,
+      "time": ""
+    }
+  ],
+  "watch": [
+    "Core PCE and Q3 GDP on Wednesday",
+    "10y yield holding above 5%",
+    "Gulf shipping attacks and Iran blockade",
+    "Bitcoin $43K-$45K support",
+    "Thin holiday liquidity, early US close Thursday"
+  ]
+}
