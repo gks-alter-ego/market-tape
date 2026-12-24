@@ -1,0 +1,359 @@
+{
+  "calendar": [
+    {
+      "event": "US weekly initial jobless claims (week to Dec 19)",
+      "importance": 2,
+      "note": "Last major US data before the holiday; labor market feeds Fed hike odds",
+      "time": "15:30"
+    },
+    {
+      "event": "US stock market early close (1pm ET); bond market closes 2pm ET",
+      "importance": 2,
+      "note": "Very thin liquidity",
+      "time": "20:00"
+    },
+    {
+      "event": "Germany, Italy, Switzerland markets closed for Christmas Eve",
+      "importance": 1,
+      "note": "Other European venues may close early",
+      "time": ""
+    },
+    {
+      "event": "BoJ Governor Ueda speaks; Japan unemployment and Tokyo CPI",
+      "importance": 2,
+      "note": "Yen near 161.7 per dollar after the BoJ hike",
+      "time": ""
+    }
+  ],
+  "date": "2026-12-24",
+  "earnings": [
+    {
+      "company": "Micron Technology",
+      "date": "2026-12-17",
+      "epsActual": "",
+      "epsEst": "",
+      "move": -6.2,
+      "note": "Shares fell after soft guidance weighed on the AI-memory trade.",
+      "result": "",
+      "revActual": "",
+      "revEst": "",
+      "ticker": "MU",
+      "time": "AMC"
+    },
+    {
+      "company": "Nike",
+      "date": "2026-12-17",
+      "epsActual": "",
+      "epsEst": "",
+      "move": -6.6,
+      "note": "Stock dropped on the next session after the report.",
+      "result": "",
+      "revActual": "",
+      "revEst": "",
+      "ticker": "NKE",
+      "time": "AMC"
+    },
+    {
+      "company": "CarMax",
+      "date": "2026-12-17",
+      "epsActual": "",
+      "epsEst": "",
+      "move": 13.9,
+      "note": "Sharp rally after the quarterly report.",
+      "result": "",
+      "revActual": "",
+      "revEst": "",
+      "ticker": "KMX",
+      "time": "BMO"
+    },
+    {
+      "company": "Carnival",
+      "date": "2026-12-18",
+      "epsActual": "",
+      "epsEst": "",
+      "move": 6.5,
+      "note": "Moved more than options implied.",
+      "result": "",
+      "revActual": "",
+      "revEst": "",
+      "ticker": "CCL",
+      "time": "BMO"
+    },
+    {
+      "company": "Darden Restaurants",
+      "date": "2026-12-18",
+      "epsActual": "",
+      "epsEst": "",
+      "move": 6,
+      "note": "Rose more than the 4.6% options-implied move.",
+      "result": "",
+      "revActual": "",
+      "revEst": "",
+      "ticker": "DRI",
+      "time": "BMO"
+    },
+    {
+      "company": "Jabil",
+      "date": "2026-12-16",
+      "epsActual": "",
+      "epsEst": "",
+      "move": 21,
+      "note": "Biggest mover of the week.",
+      "result": "",
+      "revActual": "",
+      "revEst": "",
+      "ticker": "JBL",
+      "time": "AMC"
+    }
+  ],
+  "generatedAt": "2026-12-24T05:40:00Z",
+  "headline": "Thin Christmas Eve: stocks firm, yields above 5%, oil slides",
+  "kind": "daily",
+  "mood": "mixed",
+  "recap": [
+    {
+      "date": "2026-12-23",
+      "event": "US November core PCE",
+      "outcome": "0.2% m/m vs 0.3% expected; 3.4% y/y in line; headline 3.8% y/y"
+    },
+    {
+      "date": "2026-12-23",
+      "event": "US Q3 GDP (third estimate)",
+      "outcome": "4.3% annualized, in line with forecast"
+    },
+    {
+      "date": "2026-12-23",
+      "event": "US durable goods and new home sales",
+      "outcome": "Weak readings that offset higher yields and left the 10-year roughly flat at about 5.02%"
+    },
+    {
+      "date": "2026-12-23",
+      "event": "US spot BTC and ETH ETFs",
+      "outcome": "Combined net outflows of $284.1M; BTC fell about 3% to roughly $47,100"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Reuters via Zawya: Wall St closes higher for fourth day",
+      "url": "https://www.zawya.com/en/capital-markets/wall-st-closes-higher-for-fourth-straight-day-as-alphabet-meta-climb-3086509"
+    },
+    {
+      "title": "Babypips daily market recap Dec 21",
+      "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-21"
+    },
+    {
+      "title": "Babypips daily market recap Dec 23",
+      "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-23"
+    },
+    {
+      "title": "Khaleej Times: Gold slips to near three-week low",
+      "url": "https://www.khaleejtimes.com/business/gold-slips-to-near-three-week-low-as-rate-hike-bets-lift-yields"
+    },
+    {
+      "title": "Kalkine: Gold and yields Dec 21",
+      "url": "https://kalkine.com.au/news/commodities/will-gold-drop-below-usd-3600-as-rising-yields-push-it-toward-a-tough-year"
+    },
+    {
+      "title": "investingLive: US PCE preview",
+      "url": "https://investinglive.com/news/us-pce-preview-core-inflation-near-a-peak-or-still-climbing-as-fed-hike-path-is-tested"
+    },
+    {
+      "title": "Trading Economics: Week Ahead Dec 21",
+      "url": "https://tradingeconomics.com/articles/12182026183700.htm"
+    },
+    {
+      "title": "Newsquawk weekly economic release 21-25 Dec 2026",
+      "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-21st---25th-december-2026"
+    },
+    {
+      "title": "Cointelegraph: Bitcoin slips below $46k on ETF outflows",
+      "url": "https://cointelegraph.com/news/bitcoin-slips-46k-900m-weekly-etf-outflows"
+    },
+    {
+      "title": "Forklog: ETF flows on Dec 23",
+      "url": "https://forklog.com/en/news/on-the-eve-of-christmas-spot-bitcoin-etfs-lost-188m"
+    },
+    {
+      "title": "EarningsWatcher: reactions Dec 18, 2026",
+      "url": "https://earnings-watcher.com/wiki/earnings-reactions-2026-12-18"
+    },
+    {
+      "title": "EarningsWatcher: reactions Dec 17, 2026",
+      "url": "https://earnings-watcher.com/wiki/earnings-reactions-2026-12-17"
+    },
+    {
+      "title": "Saxo: London Quick Take Dec 22",
+      "url": "https://www.home.saxo/en-gb/content/articles/equities/london-qt-22-dec-22122026"
+    }
+  ],
+  "summary": "The S&P 500 rose again on Dec 23 as chips rebounded, while core PCE came in softer than forecast on the month but Fed hike bets stay alive with the 10-year at about 5.0%. Oil fell sharply after Trump downplayed near-term action on Iran, and bitcoin dropped. US stocks close at 1pm ET today and are shut tomorrow; Germany, Italy and Switzerland are closed.",
+  "tiles": [
+    {
+      "change": 0.73,
+      "label": "S&P 500",
+      "value": "7,376"
+    },
+    {
+      "change": null,
+      "label": "US 10y yield",
+      "value": "5.02%"
+    },
+    {
+      "change": 0.21,
+      "label": "Dollar index",
+      "value": "106.35"
+    },
+    {
+      "change": -0.23,
+      "label": "EUR/USD",
+      "value": "1.0678"
+    },
+    {
+      "change": 0.56,
+      "label": "Gold",
+      "value": "$3,620"
+    },
+    {
+      "change": -3.71,
+      "label": "WTI",
+      "value": "$82.13"
+    },
+    {
+      "change": null,
+      "label": "Brent (Dec 22)",
+      "value": "$93.90"
+    },
+    {
+      "change": -3.21,
+      "label": "Bitcoin",
+      "value": "$47,141"
+    }
+  ],
+  "tilesNote": "Nasdaq, Dow, ether, today's Asia/Europe moves and US futures could not be confirmed from sources dated within 2 days, so they are omitted. Levels are approximate Dec 23 closes (Babypips); Brent is the Dec 22 settle.",
+  "top": [
+    {
+      "assets": [
+        "USD",
+        "TLT",
+        "SPX"
+      ],
+      "cls": "macro",
+      "impact": "high",
+      "title": "Core PCE cooler than forecast on the month, yearly rate 3.4%",
+      "why": "November core PCE rose 0.2% m/m vs 0.3% expected, with 3.4% y/y in line and headline at 3.8%; Q3 GDP 4.3% matched forecasts. Sticky inflation keeps January Fed hike odds high (about 85% priced), which supports the dollar and pressures gold and crypto."
+    },
+    {
+      "assets": [
+        "US10Y",
+        "SPX",
+        "XAU"
+      ],
+      "cls": "macro",
+      "impact": "high",
+      "title": "10-year Treasury yield holds near 5%",
+      "why": "The yield sits around 5.02% after the Fed lifted rates to 4.00-4.25% this month and projected more hikes in 2027. Yields at this level raise the cost of capital for equities and weigh on non-yielding gold."
+    },
+    {
+      "assets": [
+        "SPX",
+        "NVDA",
+        "SOXX"
+      ],
+      "cls": "stocks",
+      "impact": "high",
+      "title": "Wall Street extends rebound as chips recover",
+      "why": "The S&P 500 closed around 7,376 (+0.7%) as semiconductors bounced after losses the day before; the index has gained for most of the week on an AI-trade revival. Thin holiday volumes can exaggerate moves in either direction."
+    },
+    {
+      "assets": [
+        "WTI",
+        "Brent",
+        "XLE"
+      ],
+      "cls": "commodities",
+      "impact": "high",
+      "title": "Oil drops after Trump downplays near-term Iran action",
+      "why": "WTI fell about 3.7% to roughly $82 even though Gulf shipping attacks continue, as the risk premium faded. Brent was near $94 on Dec 22; renewed tanker incidents could quickly reverse the move."
+    },
+    {
+      "assets": [
+        "XAU",
+        "GLD"
+      ],
+      "cls": "commodities",
+      "impact": "med",
+      "title": "Gold steadies near $3,620 in a bruising year",
+      "why": "Gold recovered from an early dip after PCE to about $3,620, but is on course for its weakest year since 2013 as real yields rise and the dollar firms. Further Fed tightening signals keep rallies capped."
+    },
+    {
+      "assets": [
+        "BTC",
+        "ETH",
+        "IBIT"
+      ],
+      "cls": "crypto",
+      "impact": "high",
+      "title": "Bitcoin falls to about $47,100 before Christmas options expiry",
+      "why": "BTC dropped roughly 3% as hot inflation strengthened Fed hike bets; spot ETFs saw heavy outflows with combined BTC and ETH funds losing $284M on Dec 23. About $9.5B of Deribit options expire Dec 25, which could amplify moves in thin liquidity."
+    },
+    {
+      "assets": [
+        "DXY",
+        "EURUSD",
+        "USDJPY"
+      ],
+      "cls": "fx",
+      "impact": "med",
+      "title": "Dollar firms, euro sits near 21-month lows",
+      "why": "DXY rose to about 106.35 and EUR/USD slipped to about 1.068 as the Fed-ECB policy gap favors the dollar; USD/JPY near 161.7 keeps intervention risk in focus. A stronger dollar is a headwind for commodities and EM assets."
+    },
+    {
+      "assets": [
+        "MU",
+        "NKE",
+        "KMX"
+      ],
+      "cls": "stocks",
+      "impact": "low",
+      "title": "Earnings: Micron, Nike fell on reports last week",
+      "why": "Micron dropped about 6% after soft guidance and Nike fell about 6.6%, while CarMax, Carnival, Darden and Jabil rallied sharply. The pattern shows investors rewarding upside guidance and punishing cautious outlooks in the AI-hardware and consumer space."
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2026-12-25",
+      "event": "Deribit bitcoin options expiry (~$9.5B notional)",
+      "importance": 2,
+      "note": "Largest upcoming BTC expiry on the exchange; crypto trades while stock markets are shut",
+      "time": "10:00"
+    },
+    {
+      "date": "2026-12-25",
+      "event": "Christmas Day: US, UK and European markets closed",
+      "importance": 2,
+      "time": ""
+    },
+    {
+      "date": "2026-12-30",
+      "event": "FOMC minutes of the December meeting",
+      "importance": 3,
+      "note": "Detail on the hike path for 2027",
+      "time": "21:00"
+    },
+    {
+      "date": "2026-12-31",
+      "event": "Year-end: last trading day of 2026",
+      "importance": 2,
+      "note": "Window dressing, tax-related flows",
+      "time": ""
+    }
+  ],
+  "watch": [
+    "10-year yield holding above 5%",
+    "Jobless claims at 15:30 Athens",
+    "Oil after Iran headlines",
+    "BTC around the Dec 25 options expiry",
+    "Thin-volume moves into the 1pm ET close",
+    "Dollar strength and USD/JPY near 162"
+  ]
+}
