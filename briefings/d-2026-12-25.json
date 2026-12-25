@@ -1,0 +1,343 @@
+{
+  "calendar": [
+    {
+      "event": "US, UK and euro-area exchanges closed for Christmas Day",
+      "importance": 2,
+      "note": "Thin global liquidity; moves in futures, FX and crypto can be exaggerated",
+      "time": "00:00"
+    },
+    {
+      "event": "Deribit BTC and ETH quarterly options expiry (~$10-12B notional)",
+      "importance": 2,
+      "note": "08:00 UTC; can drive volatility in crypto",
+      "time": "11:00"
+    }
+  ],
+  "date": "2026-12-25",
+  "earnings": [
+    {
+      "company": "Micron Technology",
+      "date": "2026-12-18",
+      "epsActual": "",
+      "epsEst": "$38.20",
+      "move": null,
+      "note": "Record revenue, but the stock fell after a 25% pre-report run-up; guidance only ~1% above consensus.",
+      "result": "",
+      "revActual": "",
+      "revEst": "$61.90B",
+      "ticker": "MU",
+      "time": "AMC"
+    },
+    {
+      "company": "Accenture",
+      "date": "2026-12-17",
+      "epsActual": "",
+      "epsEst": "$3.94",
+      "move": null,
+      "note": "Stock dropped after the company cut its full-year earnings outlook, citing a stronger dollar.",
+      "result": "",
+      "revActual": "",
+      "revEst": "$19.36B",
+      "ticker": "ACN",
+      "time": "BMO"
+    },
+    {
+      "company": "Nike",
+      "date": "2026-12-17",
+      "epsActual": "",
+      "epsEst": "$0.38",
+      "move": null,
+      "note": "Q2 FY27 results were weaker than expected; the stock is down about 46% year to date.",
+      "result": "miss",
+      "revActual": "",
+      "revEst": "$11.11B",
+      "ticker": "NKE",
+      "time": "AMC"
+    },
+    {
+      "company": "Jabil",
+      "date": "2026-12-16",
+      "epsActual": "",
+      "epsEst": "",
+      "move": 21,
+      "note": "Raised fiscal 2027 guidance above expectations; the stock gained about 35% for the week.",
+      "result": "beat",
+      "revActual": "",
+      "revEst": "",
+      "ticker": "JBL",
+      "time": ""
+    }
+  ],
+  "generatedAt": "2026-12-25T05:30:00Z",
+  "headline": "Christmas Day: US, UK, EU shut; Fed hike bets and 5% yields linger",
+  "kind": "daily",
+  "mood": "mixed",
+  "recap": [
+    {
+      "date": "2026-12-23",
+      "event": "US PCE (Nov)",
+      "outcome": "Core 3.4% y/y (in line), headline 3.8% vs 3.7% expected; spending +0.4% vs 0.1%, income +0.3% vs 0.5%"
+    },
+    {
+      "date": "2026-12-23",
+      "event": "US Q3 GDP, third estimate",
+      "outcome": "4.3% annualized, in line with forecast"
+    },
+    {
+      "date": "2026-12-23",
+      "event": "US initial jobless claims",
+      "outcome": "181K vs 180K expected; continuing claims 1.652M vs 1.680M expected"
+    },
+    {
+      "date": "2026-12-23",
+      "event": "US durable goods and new-home sales",
+      "outcome": "Both weaker than expected"
+    },
+    {
+      "date": "2026-12-23",
+      "event": "US-China trade truce",
+      "outcome": "Extended six months to July 10, per Bessent"
+    }
+  ],
+  "sources": [
+    {
+      "title": "CBA/AAP: Chip stocks rebound to lift Wall Street before Christmas",
+      "url": "https://www.commbank.com.au/articles/newsroom/2026/12/chip-stocks-rebound-lift-wall-street.html"
+    },
+    {
+      "title": "AP: How major US stock indexes fared Wednesday 12/23/2026",
+      "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12232026-139154854"
+    },
+    {
+      "title": "Babypips: Core PCE Nov 2026 and Q3 GDP",
+      "url": "https://www.babypips.com/news/headline-us-core-pce-november-2026-yearly-rate-q3-gdp"
+    },
+    {
+      "title": "Newsquawk: US PCE analysis",
+      "url": "https://www.newsquawk.com/headlines/us-pce-analysis-hot-headline-and-inline-core-keep-fed-tightening-cycle-on-track"
+    },
+    {
+      "title": "Reuters via Virginia Business: Sticky US inflation keeps Fed on track",
+      "url": "https://virginiabusiness.com/sticky-us-inflation-keeps-fed-on-track-for-2027-rate-hikes/"
+    },
+    {
+      "title": "FinanceFeeds: November PCE and January Fed hike",
+      "url": "https://financefeeds.com/november-pce-january-fed-hike/"
+    },
+    {
+      "title": "Capital Street FX: Daily commodity report 23 Dec 2026",
+      "url": "https://www.capitalstreetfx.com/market-analysis/daily-commodity-report-23-dec-2026/"
+    },
+    {
+      "title": "Khaleej Times: Gold slips as rate-hike bets lift yields",
+      "url": "https://www.khaleejtimes.com/gold-slips-to-near-three-week-low-as-rate-hike-bets-lift-yields"
+    },
+    {
+      "title": "Babypips: Daily forex recap 2026-12-22",
+      "url": "https://babypips.com/news/daily-financial-forex-market-recap-2026-12-22"
+    },
+    {
+      "title": "CryptoTicker: Crypto market week 51 and options expiry",
+      "url": "https://cryptoticker.io/en/crypto-market-week-51-2026-winners-losers-options-expiry/"
+    },
+    {
+      "title": "Kalkine: Ether, XRP, Solana on Dec 23",
+      "url": "https://kalkine.com.au/news/financial/can-ether-xrp-and-solana-keep-climbing-while-bitcoin-recovers-from-its-lows"
+    },
+    {
+      "title": "Newsquawk: Market holiday calendar Dec 2026-Jan 2027",
+      "url": "https://www.newsquawk.com/headlines/newsquawkmarket-holiday-calendar-december-2026---january-2027"
+    },
+    {
+      "title": "Journal Arta: Jabil jumps 35.4% for the week",
+      "url": "https://journalarta.com/en/2026/12/19/jabil-jumps-35-4-for-the-week-as-raised-guidance-sets-it-apart/"
+    },
+    {
+      "title": "Benzinga: Nike, Accenture, Micron earnings preview",
+      "url": "https://www.benzinga.com/node/64105469"
+    }
+  ],
+  "summary": "Wall Street rallied Wednesday on a chip rebound, a six-month US-China trade-truce extension and cheaper oil, but the 10-year yield sits at 5.02% and traders see 85% odds of a January Fed hike after sticky PCE. US, UK and euro-area exchanges are closed today, so liquidity is thin. Crypto options worth roughly $10-12B expire on Deribit.",
+  "tiles": [
+    {
+      "change": 0.8,
+      "label": "S&P 500",
+      "value": "7,378.44"
+    },
+    {
+      "change": 0.7,
+      "label": "Dow",
+      "value": "50,106.46"
+    },
+    {
+      "change": 1.1,
+      "label": "Nasdaq",
+      "value": "25,028.96"
+    },
+    {
+      "change": 0.5,
+      "label": "Russell 2000",
+      "value": "2,688.78"
+    },
+    {
+      "change": null,
+      "label": "US 10y yield",
+      "value": "5.02%"
+    },
+    {
+      "change": 0.2,
+      "label": "Gold",
+      "value": "~$3,606"
+    },
+    {
+      "change": 5.1,
+      "label": "Ether",
+      "value": "~$1,520"
+    },
+    {
+      "change": null,
+      "label": "Fed funds",
+      "value": "4.00-4.25%"
+    },
+    {
+      "change": null,
+      "label": "Core PCE y/y",
+      "value": "3.4%"
+    },
+    {
+      "change": null,
+      "label": "Jan hike odds",
+      "value": "~85%"
+    }
+  ],
+  "tilesNote": "Levels are Wednesday Dec 23 closes. I could not confirm Thursday's early-close levels. WTI, dollar index, EUR/USD and bitcoin were omitted because no figure from the last two days could be confirmed. Brent is omitted because sources conflict ($88.45 vs $90.65).",
+  "top": [
+    {
+      "assets": [
+        "ZN",
+        "DXY",
+        "SPX"
+      ],
+      "cls": "macro",
+      "impact": "high",
+      "title": "Sticky PCE keeps Fed on a hiking path",
+      "why": "November core PCE hit 3.4% y/y, the highest since 2023, and headline PCE was 3.8%, a bit hotter than expected. Traders see about 85% odds of a January 27 hike and two or more hikes in 2027, which caps equity multiples and gold."
+    },
+    {
+      "assets": [
+        "US10Y",
+        "QQQ",
+        "GLD"
+      ],
+      "cls": "macro",
+      "impact": "high",
+      "title": "10-year Treasury yield holds near 5.02%",
+      "why": "Yields are at multi-week highs, up from 4.84% about a week earlier, as energy prices and hike bets feed inflation worries. A sustained move above 5% pressures tech valuations and gold."
+    },
+    {
+      "assets": [
+        "NVDA",
+        "AVGO",
+        "AMD",
+        "SOX"
+      ],
+      "cls": "stocks",
+      "impact": "high",
+      "title": "Chip stocks rebound; US-China truce extended to July 10",
+      "why": "Nvidia rose 4.4%, Broadcom 2.8% and AMD 2.5% after Bessent said the trade truce was extended six months. A bill restricting advanced chip exports to China awaits Trump's signature and is a retaliation risk for semis."
+    },
+    {
+      "assets": [
+        "BRENT",
+        "WTI",
+        "UAL"
+      ],
+      "cls": "commodities",
+      "impact": "high",
+      "title": "Oil falls as Trump signals no immediate Iran action",
+      "why": "Brent dropped about 3% after Trump said there is no immediate plan for new military action against Iran. Gulf shipping attacks remain a supply risk that could reverse the move, while lower oil helped airlines (UAL, AAL, LUV)."
+    },
+    {
+      "assets": [
+        "XAU",
+        "GLD"
+      ],
+      "cls": "commodities",
+      "impact": "med",
+      "title": "Gold stuck near $3,600, far below January record",
+      "why": "Gold is about 35% below its roughly $5,595 January peak and is heading for its worst year since 2013 as real yields rise. Further Fed tightening is the main headwind; cheaper oil or a softer dollar could help."
+    },
+    {
+      "assets": [
+        "BTC",
+        "ETH"
+      ],
+      "cls": "crypto",
+      "impact": "med",
+      "title": "Ether outperforms bitcoin ahead of Christmas options expiry",
+      "why": "ETH jumped about 5% to roughly $1,520-1,576 and is at its strongest vs BTC since January, while spot bitcoin ETFs saw $902M of weekly outflows. Deribit expiry of about $10-12B notional today can cause sharp moves in thin trading."
+    },
+    {
+      "assets": [
+        "DXY",
+        "USDJPY"
+      ],
+      "cls": "fx",
+      "impact": "med",
+      "title": "Dollar near 21-month highs on rate-hike divergence",
+      "why": "The dollar stayed firm after the PCE print, helped by hike bets and the yen's weakness (USD/JPY around 161-162, with intervention risk). A stronger dollar weighs on commodities and multinational earnings."
+    },
+    {
+      "assets": [
+        "XHB",
+        "SPX"
+      ],
+      "cls": "macro",
+      "impact": "low",
+      "title": "Weak spending-quality data: durable goods and new-home sales miss",
+      "why": "Durable goods orders and new-home sales fell more than expected, and income growth slowed to 0.3% against a 0.5% forecast. Growth is cooling just as the Fed leans hawkish, which raises stagflation worries."
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2026-12-28",
+      "event": "US markets reopen after Christmas; futures reopen Sunday 6pm ET",
+      "importance": 1,
+      "time": ""
+    },
+    {
+      "date": "2026-12-29",
+      "event": "US Case-Shiller home prices (Oct), Chicago PMI (Dec)",
+      "importance": 1,
+      "time": "16:00"
+    },
+    {
+      "date": "2026-12-30",
+      "event": "FOMC minutes of Dec 9 meeting (hike)",
+      "importance": 3,
+      "note": "Time approximate (14:00 ET); watch for 2027 hike path",
+      "time": "21:00"
+    },
+    {
+      "date": "2026-12-31",
+      "event": "US weekly jobless claims",
+      "importance": 2,
+      "note": "Recent claims ~181K; China official PMIs also due",
+      "time": "15:30"
+    },
+    {
+      "date": "2027-01-01",
+      "event": "Global markets closed for New Year's Day",
+      "importance": 1,
+      "time": ""
+    }
+  ],
+  "watch": [
+    "10-year yield holding above 5%",
+    "FOMC minutes Dec 30 and January 27 hike odds",
+    "Iran/Gulf shipping headlines and Brent",
+    "Chip-export bill and Trump signature",
+    "Deribit expiry and BTC/ETH ETF flows",
+    "USD/JPY near 162: intervention risk"
+  ]
+}
