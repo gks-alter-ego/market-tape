@@ -1,0 +1,205 @@
+{
+  "calendar": [],
+  "date": "2026-12-26",
+  "edition": "crypto",
+  "generatedAt": "2026-12-26T07:25:00Z",
+  "headline": "Thin holiday tape: Bitcoin rebound meets ETF outflows after Christmas expiry",
+  "kind": "daily",
+  "mood": "mixed",
+  "recap": [
+    {
+      "date": "2026-12-23",
+      "event": "Bitcoin daily rally",
+      "outcome": "BTC +4% to close ~$47,005 (Santiment)"
+    },
+    {
+      "date": "2026-12-24",
+      "event": "MON and SOSO unlocks",
+      "outcome": "Released ~$8.6M MON and ~$5.6M SOSO"
+    },
+    {
+      "date": "2026-12-25",
+      "event": "Deribit Christmas options expiry",
+      "outcome": "~$9.9B BTC notional expired at 08:00 UTC; no settlement price confirmed yet"
+    },
+    {
+      "date": "2026-12-25",
+      "event": "XPL unlock",
+      "outcome": "227.78M XPL (~$5.5–6M) released"
+    }
+  ],
+  "sources": [
+    {
+      "title": "CoinStats: Bitcoin Christmas rebound 2026 (Santiment)",
+      "url": "https://coinstats.app/news/0834f2a2a304d440910dfb95220d1dfd156be4b55bd721ca153471c1098f7052_Bitcoin-Christmas-Rebound-2026-Venice-Token-Zcash-Lead-Weekly-Gains/"
+    },
+    {
+      "title": "CryptoTicker: Week 51 winners and losers ahead of Christmas expiry",
+      "url": "https://cryptoticker.io/en/crypto-market-week-51-2026-winners-losers-options-expiry/"
+    },
+    {
+      "title": "Crypto Briefing: Bitcoin and ether ETF outflows in 2026",
+      "url": "https://cryptobriefing.com/bitcoin-ether-etf-outflows-2026-recovery/"
+    },
+    {
+      "title": "Kurs.com.ua: Weekly crypto market forecast",
+      "url": "https://kurs.com.ua/en/novost/1493336-bitcoin-vtrachae-poziciyi-ethereum-nabirae-obertiv-prognoz-kriptorinku-na-tizhden"
+    },
+    {
+      "title": "CoinAlertNews: Solana breaks $60, XRP comparison",
+      "url": "https://coinalertnews.com/news/2026/12/11/solana-breaks-60-fed-pressure"
+    },
+    {
+      "title": "Tokenomist: Weekly unlock digest Dec 21–27, 2026",
+      "url": "https://tokenomist.ai/research/weekly-unlock-digest-dec-21-27-2026-5-97m-xpl-unlock-leads-christmas-week-2"
+    },
+    {
+      "title": "BeInCrypto: Token unlocks, fourth week of December 2026",
+      "url": "https://beincrypto.com/token-unlocks-fourth-week-of-december-2026/"
+    },
+    {
+      "title": "Bittime: Token unlock list, end of December 2026",
+      "url": "https://www.bittime.com/en/blog/daftar-token-unlock-akhir-desember-2026"
+    },
+    {
+      "title": "ForkLog: Hackers stole record $10B in 2026",
+      "url": "https://forklog.com/en/hackers-stole-record-10-billion-in-cryptocurrency-in-2026/"
+    },
+    {
+      "title": "Crypto Briefing: Hack losses hit record $9.6B (CertiK)",
+      "url": "https://cryptobriefing.com/crypto-hack-losses-hit-record-96b-in-2026-as-binance-heist-dominates-certik/"
+    }
+  ],
+  "summary": "Bitcoin bounced about 4% on 23 Dec to roughly $47,000 and ether led on the week, but spot BTC ETFs keep bleeding after a 50%+ drawdown this year. With Friday's big Deribit expiry out of the way and holiday liquidity thin, moves this weekend could be sharp in either direction.",
+  "tiles": [
+    {
+      "change": -1.33,
+      "label": "Bitcoin",
+      "value": "$49,184"
+    },
+    {
+      "change": -0.8,
+      "label": "Ether",
+      "value": "$1,565"
+    },
+    {
+      "change": -3.27,
+      "label": "Solana",
+      "value": "$59.87"
+    },
+    {
+      "change": -1.54,
+      "label": "XRP",
+      "value": "$0.80"
+    }
+  ],
+  "tilesNote": "Prices from CoinDesk's market ticker on Saturday morning, 26 Dec; change is over 24 hours. Bitcoin closed 23 Dec at $47,005 (Santiment).",
+  "top": [
+    {
+      "assets": [
+        "BTC",
+        "ETH"
+      ],
+      "cls": "crypto",
+      "impact": "high",
+      "title": "Christmas Deribit options expiry cleared on 25 Dec",
+      "why": "About 209,900 BTC of options (around $9.9B) expired at 08:00 UTC on Friday; kurs.com.ua put BTC+ETH at ~$11.6B. With that pin gone, volatility could pick up in thin holiday markets in either direction."
+    },
+    {
+      "assets": [
+        "BTC",
+        "ETH"
+      ],
+      "cls": "crypto",
+      "impact": "high",
+      "title": "Bitcoin rebounds toward $47K, ether leads weekly gains",
+      "why": "Santiment logged a 4% BTC gain on 23 Dec (close ~$47,005), up from the $42,450 low of mid-December, and ETH was up ~10% on the week. Sentiment is still near extreme fear, so the bounce is fragile but could lift if buyers return."
+    },
+    {
+      "assets": [
+        "BTC",
+        "ETH"
+      ],
+      "cls": "crypto",
+      "impact": "med",
+      "title": "Spot bitcoin ETFs keep bleeding; ether ETFs edge in",
+      "why": "US spot BTC ETFs lost $902.4M over 14–18 Dec and about $5.5B over the 30 days to mid-December, while ETH ETFs took in $47.7M. Continued outflows weigh on BTC, and relative ETH demand supports the ETH/BTC ratio."
+    },
+    {
+      "assets": [
+        "SOL",
+        "XRP"
+      ],
+      "cls": "crypto",
+      "impact": "low",
+      "title": "SOL and XRP drift near $59 and $0.78 as ETF inflows hold up for the year",
+      "why": "As of 20 Dec SOL was $59.40 (+3% w/w) and XRP $0.781 (flat); through November, US XRP ETFs had ~$886M of 2026 net inflows and Solana funds ~$691M. No major news since Friday, so both mostly follow BTC beta."
+    },
+    {
+      "assets": [
+        "BTC",
+        "ETH"
+      ],
+      "cls": "crypto",
+      "impact": "low",
+      "title": "2026 crypto hacks reach a record of more than $10B",
+      "why": "Chainalysis counts more than $10B stolen so far in 2026 (CertiK: $9.6B), about two thirds of it from the $6.4B Binance hot-wallet hack on 29 Oct. Security headlines remain a tail risk for exchange-held assets."
+    },
+    {
+      "assets": [
+        "GT",
+        "KNTQ"
+      ],
+      "cls": "crypto",
+      "impact": "low",
+      "title": "Light unlock calendar: GT today, KNTQ Sunday",
+      "why": "GateToken unlocks ~$12.6M (1.91% of circulating supply, linear) on 26 Dec and Kinetiq ~$2.7M (2.74%, cliff) on 27 Dec. Minor supply pressure on those tokens only."
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2026-12-26",
+      "event": "GateToken (GT) linear unlock ~$12.6M",
+      "importance": 1,
+      "time": ""
+    },
+    {
+      "date": "2026-12-27",
+      "event": "Kinetiq (KNTQ) cliff unlock ~$2.7M",
+      "importance": 1,
+      "time": ""
+    },
+    {
+      "date": "2026-12-27",
+      "event": "Curve governance proposal 1548 vote ends",
+      "importance": 1,
+      "time": ""
+    },
+    {
+      "date": "2026-12-29",
+      "event": "Ethereum devs target finalising Hegotá upgrade specs",
+      "importance": 2,
+      "time": ""
+    },
+    {
+      "date": "2026-12-30",
+      "event": "Metaplanet capital reduction effective (if approved at 18 Dec EGM)",
+      "importance": 1,
+      "time": ""
+    },
+    {
+      "date": "2026-12-31",
+      "event": "Year-end / monthly candle close",
+      "importance": 2,
+      "note": "Watch for window dressing and fund rebalancing",
+      "time": ""
+    }
+  ],
+  "watch": [
+    "Whether BTC holds $47K after the options expiry",
+    "Monday's ETF flow print: does the outflow streak end?",
+    "ETH/BTC strength into year-end",
+    "Unverified reports of a Coinbase Christmas Day hack",
+    "Thin-liquidity wicks and liquidations over the weekend"
+  ]
+}
