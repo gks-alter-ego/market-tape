@@ -1,0 +1,397 @@
+{
+  "calendar": [
+    {
+      "date": "2026-12-28",
+      "day": "Mon",
+      "event": "UK, Canada, Australia, NZ closed (Boxing Day substitute)",
+      "importance": 1,
+      "note": "Thin liquidity; US Treasury supply",
+      "time": ""
+    },
+    {
+      "date": "2026-12-29",
+      "day": "Tue",
+      "event": "US house prices (Case-Shiller/FHFA) and Dallas Fed Services",
+      "importance": 1,
+      "time": ""
+    },
+    {
+      "date": "2026-12-30",
+      "day": "Wed",
+      "event": "FOMC minutes (December meeting)",
+      "importance": 3,
+      "note": "Read for hike path into 2027",
+      "time": "21:00"
+    },
+    {
+      "date": "2026-12-30",
+      "day": "Wed",
+      "event": "US Chicago PMI (Dec)",
+      "importance": 1,
+      "time": ""
+    },
+    {
+      "date": "2026-12-30",
+      "day": "Wed",
+      "event": "Spain flash CPI (Dec); German market early close",
+      "importance": 1,
+      "note": "Spain Nov CPI was 4.0%",
+      "time": ""
+    },
+    {
+      "date": "2026-12-31",
+      "day": "Thu",
+      "event": "China NBS PMIs (Dec)",
+      "importance": 2,
+      "note": "Forecast mfg 49.4, non-mfg 49.7",
+      "time": ""
+    },
+    {
+      "date": "2026-12-31",
+      "day": "Thu",
+      "event": "US initial jobless claims (week to Dec 26)",
+      "importance": 2,
+      "note": "Holiday-distorted",
+      "time": "15:30"
+    },
+    {
+      "date": "2026-12-31",
+      "day": "Thu",
+      "event": "Germany, Switzerland, Italy, Japan, S. Korea closed; UK early close",
+      "importance": 1,
+      "time": ""
+    },
+    {
+      "date": "2027-01-01",
+      "day": "Fri",
+      "event": "New Year's Day: global markets closed",
+      "importance": 1,
+      "time": ""
+    }
+  ],
+  "date": "2026-12-27",
+  "earnings": [],
+  "generatedAt": "2026-12-27T15:55:00Z",
+  "headline": "Stocks edge up as chips slump and 5% yields persist",
+  "kind": "weekly",
+  "mood": "mixed",
+  "recap": [
+    {
+      "date": "2026-12-21",
+      "event": "Senate passed chip export-control bill; House approved Dec 22",
+      "outcome": "SOX fell 4.57% on Dec 23 as the Nasdaq ended a four-day win streak; S&P also downgraded Nvidia."
+    },
+    {
+      "date": "2026-12-22",
+      "event": "Trump on Iran: no immediate plan for further strikes",
+      "outcome": "Brent fell over 3% on Dec 23 to near $91.45, then settled $90.80 on Dec 24."
+    },
+    {
+      "date": "2026-12-23",
+      "event": "US November PCE inflation",
+      "outcome": "Core PCE 3.4% y/y as expected, headline 3.8% (0.1% m/m); January Fed-hike odds stayed about 83-85%."
+    },
+    {
+      "date": "2026-12-23",
+      "event": "US Q3 GDP (third estimate)",
+      "outcome": "Confirmed at 4.3% annualised, fastest in three years; durable goods orders fell."
+    },
+    {
+      "date": "2026-12-24",
+      "event": "US-China trade truce extended six months",
+      "outcome": "Megacaps led US indexes higher; Reuters says China is weighing rare-earth export limits."
+    },
+    {
+      "date": "2026-12-25",
+      "event": "Quarterly BTC/ETH options expiry on Deribit (~$9-11B)",
+      "outcome": "Bitcoin traded above $50K on Christmas Day, up from about $46.7K on Dec 20."
+    }
+  ],
+  "sectors": [
+    {
+      "change": 4.12,
+      "name": "Communication Services",
+      "note": "Meta, Alphabet led the week"
+    },
+    {
+      "change": 3.9,
+      "name": "Energy",
+      "note": "Hormuz risk, crude firm near $91"
+    },
+    {
+      "change": 1.08,
+      "name": "Consumer Defensives",
+      "note": "Defensive bid as megacaps wobbled"
+    },
+    {
+      "change": 0.34,
+      "name": "Technology",
+      "note": "Chip curbs offset megacap gains"
+    },
+    {
+      "change": -4.4,
+      "name": "Semiconductors (SOX)",
+      "note": "Export-control bill, Nvidia downgrade"
+    },
+    {
+      "change": null,
+      "name": "Rare-earth miners",
+      "note": "MP +5.1%, USAR +10.6% on Dec 23"
+    },
+    {
+      "change": null,
+      "name": "Europe aerospace & defence",
+      "note": "+3.5% on Monday Dec 21"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Reuters via Digg: Wall Street closes Christmas Eve with weekly gains",
+      "url": "https://digg.com/world-business/mu61mcrb"
+    },
+    {
+      "title": "AP via Newser: Indexes wrap up winning week",
+      "url": "https://www.newser.com/story/402269/indexes-wrap-up-winning-week.html"
+    },
+    {
+      "title": "Morningstar: Weekly markets wrap, week ended Dec 24",
+      "url": "https://www.morningstar.com/markets/market-wrap-stocks-rise-17-communication-services-tech-gains"
+    },
+    {
+      "title": "Coinpaper: S&P 500 gains 1.8% as chip stocks lose 4.4%",
+      "url": "https://coinpaper.com/41229/stock-market-today-s-and-p-500-gains-1-8-this-week-as-chip-stocks-lose-4-4"
+    },
+    {
+      "title": "Reuters via Khaleej Times: Wall St seesaws, rate-hike bets intact",
+      "url": "https://www.khaleejtimes.com/business/wall-st-seesaws-as-megacaps-decline-but-defensive-stocks-gain-rate-hike-bets-intact"
+    },
+    {
+      "title": "Reuters via Devdiscourse: European shares at five-week peak",
+      "url": "https://www.devdiscourse.com/article/international/4025699-european-shares-scale-five-week-peak-in-christmas-eve-rally"
+    },
+    {
+      "title": "Stocktwits: Weekly Bond Spread, Fed hike bets",
+      "url": "https://stocktwits.com/news-articles/markets/equity/the-weekly-bond-spread-sticky-inflation-keeps-treasuries-boxed-in-this-week-as-fed-rate-hike-bets-hold-firm/cNdN1JlRaJv"
+    },
+    {
+      "title": "FXStreet: US core PCE rises to 3.4% y/y",
+      "url": "https://fxstreet.com/news/us-core-pce-inflation-seen-easing-slightly-unlikely-to-shift-hawkish-federal-reserve-outlook-202612230830"
+    },
+    {
+      "title": "BabyPips: Daily forex market recap, Dec 23 2026",
+      "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-23"
+    },
+    {
+      "title": "Kitco: Gold and silver gain on Christmas Eve",
+      "url": "https://www.kitco.com/news/article/2026-12-24/gold-and-silver-gain-us-dollar-eases-equities-rally-christmas-eve-trading"
+    },
+    {
+      "title": "Reuters via Khaleej Times: Gold heads for third weekly loss",
+      "url": "https://www.khaleejtimes.com/business/gold-heads-for-third-straight-weekly-loss-on-fed-rate-hike-concerns"
+    },
+    {
+      "title": "BDNews24: Oil steady as Iran fears ease",
+      "url": "https://bdnews24.com/business/8wk2b5grbk"
+    },
+    {
+      "title": "The National: Oil settles flat for the week",
+      "url": "https://thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks"
+    },
+    {
+      "title": "investingLive: Bitcoin trades on Christmas Day, $9bn options expire",
+      "url": "https://investinglive.com/cryptocurrency/bitcoin-trades-on-christmas-day-while-us-markets-are-shut-and-9bn-of-options-expire/"
+    },
+    {
+      "title": "Crypto News Digest, Dec 25",
+      "url": "https://buttondown.com/cryptozachla/archive/crypto-news-digest-friday-december-25/"
+    },
+    {
+      "title": "Binance Square: Bitcoin enters Christmas week",
+      "url": "https://www.binance.com/de/square/post/401221665224477"
+    },
+    {
+      "title": "investingLive: Asia calendar Dec 24 (BOJ Ueda, USD/JPY)",
+      "url": "https://investinglive.com/central-banks/economic-and-event-calendar-in-asia-thursday-december-24-2026-boj-gov-ueda-speaks/"
+    },
+    {
+      "title": "Trading Economics: Week Ahead Dec 28",
+      "url": "https://tradingeconomics.com/articles/12242026175241.htm"
+    },
+    {
+      "title": "Newsquawk: Weekly economic calendar Dec 28 - Jan 1",
+      "url": "https://www.newsquawk.com/headlines/weekly-economic-calendar-28th---1st-january-2027"
+    }
+  ],
+  "summary": "In a holiday-shortened week (US closed Dec 25) the S&P 500 gained 1.8% to 7,430.9 on megacap strength and a six-month US-China trade-truce extension, while semiconductors fell 4.4% on new chip export-control legislation. Hot core PCE (3.4%) and strong Q3 GDP (4.3%) kept January Fed-hike bets near 83-85% with the 10-year at about 5.02%. Oil held near $91 Brent as Trump played down new Iran strikes, gold logged a third weekly loss, and bitcoin recovered to about $50K.",
+  "tiles": [
+    {
+      "change": 1.78,
+      "label": "S&P 500",
+      "value": "7,430.9"
+    },
+    {
+      "change": 1.2,
+      "label": "Nasdaq Comp.",
+      "value": "25,187.2"
+    },
+    {
+      "change": 1.95,
+      "label": "Dow",
+      "value": "50,539.2"
+    },
+    {
+      "change": -4.4,
+      "label": "Philly Semis (SOX)",
+      "value": "n/a"
+    },
+    {
+      "change": null,
+      "label": "STOXX 600",
+      "value": "658.29"
+    },
+    {
+      "change": null,
+      "label": "US 10Y yield",
+      "value": "5.02% (+6 bp)"
+    },
+    {
+      "change": -0.2,
+      "label": "Dollar index",
+      "value": "106.6"
+    },
+    {
+      "change": null,
+      "label": "USD/JPY",
+      "value": "~162"
+    },
+    {
+      "change": 0.9,
+      "label": "Brent",
+      "value": "$90.80"
+    },
+    {
+      "change": -0.6,
+      "label": "Gold (spot)",
+      "value": "$3,636"
+    },
+    {
+      "change": 6,
+      "label": "Bitcoin",
+      "value": "~$49.5K"
+    },
+    {
+      "change": -1.8,
+      "label": "Ether",
+      "value": "~$1,520"
+    }
+  ],
+  "tilesNote": "Weekly moves cover Mon-Thu (Dec 21-24). BTC/ETH weekly % computed from Dec 20 and Dec 25 prices; Brent from Dec 18 and Dec 24 settles; gold as of Thursday midday. Nikkei/Asia weekly levels, silver weekly % and STOXX 600 weekly % not confirmed. No notable earnings found for the holiday week or the coming week.",
+  "top": [
+    {
+      "assets": [
+        "NVDA",
+        "SOX",
+        "TSM",
+        "MU"
+      ],
+      "cls": "stocks",
+      "impact": "high",
+      "title": "Chip export curbs hit semiconductors",
+      "why": "Congress passed chip export-control legislation, and S&P cut Nvidia's credit rating; the SOX fell 4.4% on the week. China is reportedly weighing retaliation."
+    },
+    {
+      "assets": [
+        "US10Y",
+        "DXY",
+        "TLT"
+      ],
+      "cls": "macro",
+      "impact": "high",
+      "title": "Hot PCE keeps Fed hike bets alive",
+      "why": "Core PCE rose 3.4% y/y (headline 3.8%) and Q3 GDP held at 4.3%. Futures price roughly 83-85% odds of a January hike."
+    },
+    {
+      "assets": [
+        "US10Y",
+        "US30Y",
+        "QQQ"
+      ],
+      "cls": "macro",
+      "impact": "high",
+      "title": "10-year Treasury yield pinned near 5%",
+      "why": "The 10-year closed at 5.02% (+6 bp on the week) and the 30-year at 5.44%. Higher borrowing costs weigh on long-duration tech and gold."
+    },
+    {
+      "assets": [
+        "MP",
+        "USAR",
+        "NVDA"
+      ],
+      "cls": "macro",
+      "impact": "med",
+      "title": "US-China truce extended; rare-earth threat",
+      "why": "Washington and Beijing extended their trade truce by six months, lifting megacaps. Reuters says China is weighing rare-earth export limits in response to chip curbs; rare-earth miners jumped."
+    },
+    {
+      "assets": [
+        "Brent",
+        "WTI",
+        "XLE"
+      ],
+      "cls": "commodities",
+      "impact": "high",
+      "title": "Oil steady near $91 on Hormuz risk",
+      "why": "Brent settled $90.80 and WTI $80.93, flat on the week after Trump said there is no immediate plan to strike Iran. Tanker attacks near Hormuz continue; Brent is up about 48% in 2026."
+    },
+    {
+      "assets": [
+        "Gold",
+        "Silver",
+        "GLD"
+      ],
+      "cls": "commodities",
+      "impact": "med",
+      "title": "Gold slips to a third weekly loss",
+      "why": "Spot gold sat near $3,636 (-0.6% for the week) as rate-hike bets and 5% yields raised the cost of holding it. Silver traded near $42.5."
+    },
+    {
+      "assets": [
+        "BTC",
+        "ETH"
+      ],
+      "cls": "crypto",
+      "impact": "med",
+      "title": "Bitcoin reclaims $50K; ether lags",
+      "why": "BTC rose from about $46.7K to roughly $49.5-50.3K after ETF inflows returned and the roughly $9-11B Christmas options expiry passed. ETH was near $1,520, down about 2%."
+    },
+    {
+      "assets": [
+        "USDJPY",
+        "DXY"
+      ],
+      "cls": "fx",
+      "impact": "med",
+      "title": "Yen stays weak near 162",
+      "why": "USD/JPY held around 162 despite the Bank of Japan's hike to 1.50% last week. The wide US-Japan yield gap keeps intervention risk in view."
+    },
+    {
+      "assets": [
+        "STOXX 600",
+        "DAX",
+        "CAC 40"
+      ],
+      "cls": "stocks",
+      "impact": "low",
+      "title": "European stocks at five-week high",
+      "why": "The STOXX 600 closed at 658.29 on Dec 24, its highest since Nov 16, and is up 11.2% YTD, ahead of the S&P 500 (+7.8%). Defence and autos led Monday."
+    }
+  ],
+  "watch": [
+    "FOMC minutes Wed 21:00 Athens: hike-path language",
+    "10Y yield holding 5%: a break higher hits tech and gold",
+    "China response to chip curbs: rare-earth export limits",
+    "Hormuz tanker attacks; Brent vs $91 resistance",
+    "Thin year-end liquidity; markets shut Jan 1",
+    "BTC holding $50K after options expiry"
+  ]
+}
