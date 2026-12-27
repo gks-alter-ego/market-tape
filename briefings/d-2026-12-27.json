@@ -1,0 +1,169 @@
+{
+  "calendar": [],
+  "date": "2026-12-27",
+  "edition": "crypto",
+  "generatedAt": "2026-12-27T07:35:00Z",
+  "headline": "Bitcoin hovers near $49K as Christmas squeeze fades into extreme fear",
+  "kind": "daily",
+  "mood": "mixed",
+  "recap": [
+    {
+      "date": "2026-12-24",
+      "event": "US spot BTC ETF flows",
+      "outcome": "+$281.7M inflow, led by Fidelity and BlackRock; week to date +$7.6M"
+    },
+    {
+      "date": "2026-12-25",
+      "event": "Deribit Christmas options expiry (~$9.5B BTC)",
+      "outcome": "Expired at 08:00 GMT; BTC squeezed above $50K the same morning"
+    },
+    {
+      "date": "2026-12-25",
+      "event": "Christmas short squeeze",
+      "outcome": "About $119M of shorts liquidated; BTC range $46,800-50,500"
+    },
+    {
+      "date": "2026-12-26",
+      "event": "Post-holiday drift",
+      "outcome": "BTC eased to about $49,300; Fear & Greed back at 15 (extreme fear)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "BBN Times: BTC reclaims $50,000 on Christmas Day",
+      "url": "https://www.bbntimes.com/financial/financial-bitcoin-price-today-btc-50000-christmas-day"
+    },
+    {
+      "title": "BBN Times: BTC slips to $47,000 before Christmas options expiry",
+      "url": "https://www.bbntimes.com/financial/bitcoin-price-today-btc-47000-christmas-options-expiry"
+    },
+    {
+      "title": "CryptoBriefing: Bitcoin posts back-to-back Christmas declines",
+      "url": "https://cryptobriefing.com/bitcoin-back-to-back-christmas-declines-2013/"
+    },
+    {
+      "title": "CryptoBriefing: Bitcoin and Ether ETFs log heavy outflows in 2026",
+      "url": "https://cryptobriefing.com/bitcoin-ether-etf-outflows-2026-recovery/"
+    },
+    {
+      "title": "FXStreet: Ripple, Cardano and Solana struggle for a decisive move",
+      "url": "https://www.fxstreet.com/cryptocurrencies/news/top-altcoins-price-forecast-ripple-cardano-and-solana-struggle-for-a-decisive-move-202612240342"
+    },
+    {
+      "title": "CryptoTicker: Crypto market week 51 winners and losers",
+      "url": "https://cryptoticker.io/en/crypto-market-week-51-2026-winners-losers-options-expiry/"
+    }
+  ],
+  "summary": "Bitcoin briefly topped $50,000 on Christmas Day after a short squeeze and $281.7M of ETF inflows, but has eased back toward $49,300 in thin holiday trade. Sentiment remains in extreme fear and markets price a Fed hike in January, keeping rallies fragile.",
+  "tiles": [
+    {
+      "change": -1.3,
+      "label": "Bitcoin",
+      "value": "$49,258"
+    },
+    {
+      "change": -0.7,
+      "label": "Ether",
+      "value": "$1,576"
+    },
+    {
+      "change": -2.2,
+      "label": "Solana",
+      "value": "$60"
+    },
+    {
+      "change": -1.5,
+      "label": "XRP",
+      "value": "$0.804"
+    },
+    {
+      "change": -0.9,
+      "label": "Total crypto cap",
+      "value": "$1.84T"
+    }
+  ],
+  "tilesNote": "Prices are an early 27 Dec snapshot (CryptoBriefing ticker, ~05:00 UTC); 24h changes from the same snapshot.",
+  "top": [
+    {
+      "assets": [
+        "BTC"
+      ],
+      "cls": "crypto",
+      "impact": "high",
+      "title": "BTC reclaims $50K on Christmas, then slips back",
+      "why": "A short squeeze lifted bitcoin to about $50,100-50,500 on 25 Dec before it fell back near $49,300; it is now down about 46% in 2026. Failure to hold $50K keeps $47,500 and $45,000 support in play."
+    },
+    {
+      "assets": [
+        "BTC"
+      ],
+      "cls": "crypto",
+      "impact": "high",
+      "title": "Spot BTC ETFs log $281.7M inflow on Christmas Eve",
+      "why": "Fidelity ($140.8M) and BlackRock ($135.7M) led the first big inflow after roughly $2B of December withdrawals. Monday's reopening shows whether demand is returning, a key driver for any year-end bounce."
+    },
+    {
+      "assets": [
+        "BTC",
+        "ETH"
+      ],
+      "cls": "crypto",
+      "impact": "med",
+      "title": "$9.5B Christmas options expiry clears the board",
+      "why": "About 40% of Deribit's open BTC options expired on 25 Dec with heavy put interest at $44-45K. With that pinning pressure gone, prices can move more freely into year-end, in either direction."
+    },
+    {
+      "assets": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP"
+      ],
+      "cls": "crypto",
+      "impact": "med",
+      "title": "Fed hike fears weigh on crypto",
+      "why": "November core PCE at 3.4% has markets pricing a strong chance of a January Fed rate rise. Tighter policy is a headwind for risk assets including crypto."
+    },
+    {
+      "assets": [
+        "SOL"
+      ],
+      "cls": "crypto",
+      "impact": "low",
+      "title": "Solana stuck near $60, well below key averages",
+      "why": "SOL trades around $60, far under its 50-day EMA ($68.95) and 200-day EMA ($85.47), after only a brief Christmas pop. A break below about $52 Fibonacci support would extend the downtrend."
+    },
+    {
+      "assets": [
+        "XRP"
+      ],
+      "cls": "crypto",
+      "impact": "low",
+      "title": "XRP holds $0.80 but trend stays bearish",
+      "why": "XRP rose about 4% on Christmas to $0.82 before easing to $0.80, still below its 50-day EMA ($0.905). The cycle low at $0.646 is the key downside level if selling resumes."
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2026-12-28",
+      "event": "US spot bitcoin ETFs resume trading after Christmas",
+      "importance": 2,
+      "note": "First flow read since 24 Dec's $281.7M inflow",
+      "time": "16:30"
+    },
+    {
+      "date": "2026-12-31",
+      "event": "Year-end close for crypto markets",
+      "importance": 2,
+      "note": "Thin liquidity; BTC on track for a ~45% annual loss",
+      "time": ""
+    }
+  ],
+  "watch": [
+    "Can BTC reclaim and hold $50,000 (resistance $51,100-51,800)?",
+    "Monday ETF flows after the Christmas break",
+    "Support at $47,500 and $45,000",
+    "SOL $52 and XRP $0.646 downside levels",
+    "Fed January hike pricing"
+  ]
+}
