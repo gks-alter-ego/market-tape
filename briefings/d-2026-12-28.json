@@ -1,0 +1,270 @@
+{
+  "calendar": [
+    {
+      "event": "US goods trade balance (advance, Nov)",
+      "importance": 1,
+      "time": "15:30"
+    },
+    {
+      "event": "Dallas Fed manufacturing survey",
+      "importance": 1,
+      "time": "17:30"
+    },
+    {
+      "event": "US 2-year note auction ($69B)",
+      "importance": 2,
+      "note": "Time approximate",
+      "time": "18:30"
+    },
+    {
+      "event": "US 5-year note auction ($70B)",
+      "importance": 2,
+      "note": "Time approximate",
+      "time": "20:00"
+    }
+  ],
+  "date": "2026-12-28",
+  "earnings": [],
+  "generatedAt": "2026-12-28T05:40:00Z",
+  "headline": "Stocks near highs into thin year-end; 10-year stuck at 5%",
+  "kind": "daily",
+  "mood": "risk-on",
+  "recap": [
+    {
+      "date": "2026-12-23",
+      "event": "US core PCE (Nov)",
+      "outcome": "3.4% y/y vs ~3.3% expected"
+    },
+    {
+      "date": "2026-12-24",
+      "event": "US-China trade truce",
+      "outcome": "Extended six months to July 10, 2027"
+    },
+    {
+      "date": "2026-12-24",
+      "event": "Wall St Christmas Eve session",
+      "outcome": "S&P 500 +0.71%, Dow +0.86%, Nasdaq +0.63%; volume well below average"
+    },
+    {
+      "date": "2026-12-09",
+      "event": "Fed decision",
+      "outcome": "Hiked to 4.00-4.25% in a 12-0 vote; median dot 4.6% for 2027"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Spokesman-Review / Reuters: Wall Street ends higher on Christmas Eve",
+      "url": "https://spokesman.com/stories/2026/dec/24/wall-street-ends-higher-on-christmas-eve-on-trade-"
+    },
+    {
+      "title": "Kalkine: week ahead after Christmas, auctions and Fed minutes",
+      "url": "https://kalkine.com/news/general-news/what-does-the-week-ahead-hold-after-christmas-with-usd-183-billion-of-treasury-auctions-and-fed-minutes"
+    },
+    {
+      "title": "Kitco: gold and silver gain, Christmas Eve PM report",
+      "url": "https://www.kitco.com/news/article/2026-12-24/gold-and-silver-gain-us-dollar-eases-equities-rally-christmas-eve-trading"
+    },
+    {
+      "title": "USAGold: daily precious metals report Dec 24, 2026",
+      "url": "https://www.usagold.com/daily-precious-metals-market-report-december-24-2026/"
+    },
+    {
+      "title": "FinanceFeeds: gold price Christmas Eve, core PCE 3.4%",
+      "url": "https://financefeeds.com/gold-price-today-3650-christmas-eve-core-pce/"
+    },
+    {
+      "title": "BBN Times: bitcoin reclaims $50,000 on Christmas Day",
+      "url": "https://www.bbntimes.com/financial/financial-bitcoin-price-today-btc-50000-christmas-day"
+    },
+    {
+      "title": "Crypto Briefing: bitcoin back-to-back Christmas declines",
+      "url": "https://cryptobriefing.com/bitcoin-back-to-back-christmas-declines-2013/"
+    },
+    {
+      "title": "Trading Economics: Week Ahead Dec 28",
+      "url": "https://tradingeconomics.com/articles/12242026175241.htm"
+    },
+    {
+      "title": "Newsquawk: weekly economic calendar Dec 28 - Jan 1",
+      "url": "https://www.newsquawk.com/headlines/weekly-economic-calendar-28th---1st-january-2027"
+    },
+    {
+      "title": "Stocktwits earnings calendar Dec 28",
+      "url": "https://stocktwits.com/markets/calendar/2026-12-28"
+    },
+    {
+      "title": "Zawya / Reuters: Wall St closes higher for fourth day",
+      "url": "https://www.zawya.com/en/capital-markets/wall-st-closes-higher-for-fourth-straight-day-as-alphabet-meta-climb-3086509"
+    },
+    {
+      "title": "Thrive in Markets: calendar week of Dec 28",
+      "url": "https://thriveinmarkets.com/calendar/2026-12-28/"
+    }
+  ],
+  "summary": "Wall St closed its last session (Dec 24) higher on a six-month US-China trade truce extension, with the S&P 500 at 7,430.93. Sticky inflation (core PCE 3.4%) keeps a January Fed hike near 80-85% priced and the 10-year near 5.03%. Four sessions remain in 2026; Fed minutes on Dec 30 are the main event.",
+  "tiles": [
+    {
+      "change": 0.71,
+      "label": "S&P 500",
+      "value": "7,430.93"
+    },
+    {
+      "change": 0.86,
+      "label": "Dow",
+      "value": "50,539.15"
+    },
+    {
+      "change": 0.63,
+      "label": "Nasdaq Comp",
+      "value": "25,187.15"
+    },
+    {
+      "change": null,
+      "label": "US 10y yield",
+      "value": "5.03%"
+    },
+    {
+      "change": 0.37,
+      "label": "Gold",
+      "value": "$3,646"
+    },
+    {
+      "change": -0.81,
+      "label": "WTI",
+      "value": "$80.63"
+    },
+    {
+      "change": -0.1,
+      "label": "Brent",
+      "value": "$90.59"
+    },
+    {
+      "change": null,
+      "label": "Bitcoin",
+      "value": "$49,300"
+    }
+  ],
+  "tilesNote": "Levels are from the last US session (Dec 24); US markets were shut Dec 25. Bitcoin is a Dec 25 print. DXY, EUR/USD and ETH omitted: no confirmed recent level.",
+  "top": [
+    {
+      "assets": [
+        "SPX",
+        "NDX",
+        "SOX"
+      ],
+      "cls": "macro",
+      "impact": "high",
+      "title": "US-China trade truce extended six months to July 10, 2027",
+      "why": "The extension lifted megacaps and helped Wall St end a second straight winning week. Beijing is still weighing retaliation over new US limits on AI-chip exports, a risk for semiconductors."
+    },
+    {
+      "assets": [
+        "SPX",
+        "DJI",
+        "META",
+        "GOOGL"
+      ],
+      "cls": "stocks",
+      "impact": "high",
+      "title": "Wall St closes at 7,430.93 on Christmas Eve, S&P up 1.78% on the week",
+      "why": "Communication services led (+1.2%, Meta and Alphabet) and the VIX touched a two-month low. Volume was thin, so year-end moves can overshoot."
+    },
+    {
+      "assets": [
+        "US10Y",
+        "DXY",
+        "SPX"
+      ],
+      "cls": "macro",
+      "impact": "high",
+      "title": "Core PCE hits 3.4% y/y; January Fed hike ~80-85% priced",
+      "why": "Sticky inflation and strong growth keep rate-hike bets alive after the Dec 9 hike to 4.00-4.25%. Higher-for-longer pressures long-duration tech and gold."
+    },
+    {
+      "assets": [
+        "US10Y",
+        "TLT"
+      ],
+      "cls": "macro",
+      "impact": "med",
+      "title": "US 10-year yield holds near 5.03%; $183B of 2y/5y/7y auctions this week",
+      "why": "Weak auction demand would push yields higher and weigh on equities and gold. Strong demand would ease the pressure."
+    },
+    {
+      "assets": [
+        "WTI",
+        "BRENT",
+        "XLE"
+      ],
+      "cls": "commodities",
+      "impact": "med",
+      "title": "Oil slips for a second session on supply outlook despite Hormuz risk",
+      "why": "WTI settled $80.63 and Brent is near $90.6. The risk premium from Middle East tanker attacks is offset by ample supply. Brent is up about 50% in 2026."
+    },
+    {
+      "assets": [
+        "XAU",
+        "XAG"
+      ],
+      "cls": "commodities",
+      "impact": "med",
+      "title": "Gold bounces to ~$3,646 as dollar eases, still on pace for a weak year",
+      "why": "Gold recovered Wednesday's losses in thin trade. With the 10-year near 5%, the opportunity cost of holding it keeps rallies capped."
+    },
+    {
+      "assets": [
+        "BTC",
+        "ETH"
+      ],
+      "cls": "crypto",
+      "impact": "med",
+      "title": "Bitcoin back near $50K on Christmas Day after the trade-truce news",
+      "why": "BTC rose to about $50,000 in thin trading but remains roughly 45% down on the year, with ETF flows weak. Fed-hike risk limits upside."
+    },
+    {
+      "assets": [
+        "DXY",
+        "EURUSD"
+      ],
+      "cls": "fx",
+      "impact": "low",
+      "title": "Dollar near 21-month highs vs euro earlier in the month; FX thin into year-end",
+      "why": "The Fed's tightening path keeps the dollar firm against the euro. Light liquidity can magnify moves into the new year."
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2026-12-29",
+      "event": "US 7-year note auction ($44B)",
+      "importance": 2,
+      "time": ""
+    },
+    {
+      "date": "2026-12-30",
+      "event": "FOMC minutes (Dec 8-9 meeting)",
+      "importance": 3,
+      "note": "Watch hike-path language for January",
+      "time": "21:00"
+    },
+    {
+      "date": "2026-12-31",
+      "event": "Last trading day of 2026; China PMIs around year-end",
+      "importance": 2,
+      "time": ""
+    },
+    {
+      "date": "2027-01-01",
+      "event": "New Year's Day: global markets closed",
+      "importance": 1,
+      "time": ""
+    }
+  ],
+  "watch": [
+    "FOMC minutes Dec 30",
+    "2y/5y/7y auction demand",
+    "US-China chip-export retaliation",
+    "10y yield vs 5%",
+    "Hormuz tanker attacks and oil",
+    "Bitcoin holding $50K"
+  ]
+}
