@@ -1,0 +1,250 @@
+{
+  "calendar": [
+    {
+      "event": "US FHFA/Case-Shiller house price index",
+      "importance": 1,
+      "note": "Exact release times not confirmed; Case-Shiller usually 16:00 Athens",
+      "time": "17:00"
+    },
+    {
+      "event": "Dallas Fed Services Index (Dec)",
+      "importance": 1,
+      "time": "17:00"
+    },
+    {
+      "event": "US 7-year note auction ($44B)",
+      "importance": 2,
+      "note": "Typically 20:00 Athens",
+      "time": ""
+    }
+  ],
+  "date": "2026-12-29",
+  "earnings": [],
+  "generatedAt": "2026-12-29T05:40:00Z",
+  "headline": "Thin year-end tape: Wall St dips, dollar firm, gold slides",
+  "kind": "daily",
+  "mood": "mixed",
+  "recap": [
+    {
+      "date": "2026-12-28",
+      "event": "US stocks",
+      "outcome": "S&P 500 about -0.2% as Big Tech and travel fell on US-Cuba strike reports"
+    },
+    {
+      "date": "2026-12-28",
+      "event": "US Treasury 2y/5y auctions",
+      "outcome": "$69B and $70B sold; results not confirmed"
+    },
+    {
+      "date": "2026-12-28",
+      "event": "BoJ summary of opinions (Dec meeting)",
+      "outcome": "Released after a December hike; details not confirmed"
+    },
+    {
+      "date": "2026-12-28",
+      "event": "Dollar and gold",
+      "outcome": "Dollar higher across the board; gold down over 1%"
+    }
+  ],
+  "sources": [
+    {
+      "title": "InvestingLive markets",
+      "url": "https://investinglive.com/"
+    },
+    {
+      "title": "Trading Economics: Week Ahead Dec 28",
+      "url": "https://tradingeconomics.com/articles/12242026175241.htm"
+    },
+    {
+      "title": "Newsquawk weekly calendar Dec 28 - Jan 1",
+      "url": "https://www.newsquawk.com/headlines/weekly-economic-calendar-28th---1st-january-2027"
+    },
+    {
+      "title": "Kalkine: Fed minutes and January hike odds",
+      "url": "https://kalkine.com/news/general-news/how-will-markets-read-the-fed-minutes-on-december-30-with-january-hike-odds-near-85"
+    },
+    {
+      "title": "Regards of Wall Street: FOMC minutes Dec 30",
+      "url": "https://www.regardsofwallstreet.com/news/fomc-minutes-december-30-2026-what-time-january-hike"
+    },
+    {
+      "title": "Boston Globe: Fed minutes and holiday week",
+      "url": "https://www.bostonglobe.com/2026/12/26/business/inflation-fight-federal-reserve-holiday-shortened-week/"
+    },
+    {
+      "title": "Bloomberg Government: Oil steadies, Hormuz flows",
+      "url": "https://news.bgov.com/states-of-play/oil-steadies-with-attacks-on-middle-eastern-shipping-in-focus"
+    },
+    {
+      "title": "FinanceFeeds: Crypto 2026 scoreboard",
+      "url": "https://financefeeds.com/crypto-market-2026-scoreboard-bitcoin-down-43-ether-47-xrp-56-with-five-days-left/"
+    },
+    {
+      "title": "Binance Square: crypto prices Dec 26",
+      "url": "https://www.binance.com/de/square/post/403286398793091"
+    },
+    {
+      "title": "Zacks: Stock Market News Dec 22, 2026",
+      "url": "https://www.zacks.com/stock/news/3048655/stock-market-news-for-dec-22-2026"
+    }
+  ],
+  "summary": "US stocks slipped about 0.2% on Monday as Big Tech and travel names fell on reports of US strikes on Cuba, while the dollar rose and gold dropped more than 1%. WTI reversed an early spike to settle just under $80. All eyes turn to Wednesday's FOMC minutes, with a January hike priced near 85%.",
+  "tiles": [
+    {
+      "change": -0.2,
+      "label": "S&P 500 (Dec 28, approx.)",
+      "value": "-0.2% (close n/a)"
+    },
+    {
+      "change": null,
+      "label": "WTI crude",
+      "value": "just under $80"
+    },
+    {
+      "change": null,
+      "label": "Gold",
+      "value": "fell >1% (level n/a)"
+    },
+    {
+      "change": null,
+      "label": "Bitcoin (Dec 26)",
+      "value": "$49,596"
+    },
+    {
+      "change": null,
+      "label": "Ether (Dec 26)",
+      "value": "$1,585"
+    }
+  ],
+  "tilesNote": "Only 5 tiles shown: exact closes for S&P/Nasdaq/Dow, 10y yield, DXY, EUR/USD, Brent and the latest bitcoin/ether prints could not be confirmed from sources dated within 2 days, so they are omitted. Crypto is from Dec 26.",
+  "top": [
+    {
+      "assets": [
+        "SPX",
+        "NDX",
+        "DAL",
+        "UAL"
+      ],
+      "cls": "stocks",
+      "impact": "high",
+      "title": "Wall Street dips on Big Tech and travel weakness; US strikes on Cuba reported",
+      "why": "The S&P 500 slipped about 0.2% in the first session after Christmas as megacap tech and travel stocks fell on reports of US strikes on Cuba. Thin liquidity can exaggerate moves in either direction into year-end."
+    },
+    {
+      "assets": [
+        "US10Y",
+        "DXY",
+        "SPX"
+      ],
+      "cls": "macro",
+      "impact": "high",
+      "title": "Fed minutes Wednesday with a January hike priced near 85%",
+      "why": "The Fed hiked 12-0 to 4.00-4.25% on Dec 9 and officials pencil in two to three more hikes in 2027. Hawkish minutes would lift yields and the dollar and pressure tech and crypto; a softer tone would do the opposite."
+    },
+    {
+      "assets": [
+        "DXY",
+        "EURUSD"
+      ],
+      "cls": "fx",
+      "impact": "med",
+      "title": "Dollar broadly firmer",
+      "why": "The dollar moved higher across the board on Monday as rate-hike bets stay alive. A stronger dollar tends to weigh on gold, commodities and risk assets."
+    },
+    {
+      "assets": [
+        "XAU"
+      ],
+      "cls": "commodities",
+      "impact": "med",
+      "title": "Gold falls more than 1%",
+      "why": "Gold dropped on the firmer dollar and high yields, extending a rough year after a peak near $5,600 in January. Further dollar strength or hawkish minutes could extend the slide."
+    },
+    {
+      "assets": [
+        "WTI",
+        "BRENT",
+        "XLE"
+      ],
+      "cls": "commodities",
+      "impact": "med",
+      "title": "Oil fades an early spike; WTI just under $80",
+      "why": "WTI reversed a roughly $1 jump and settled lower, with Hormuz flows resilient despite tanker attacks and traders focused on a 2027 surplus. Oil staying near four-month lows eases inflation pressure on the Fed."
+    },
+    {
+      "assets": [
+        "US10Y",
+        "US2Y"
+      ],
+      "cls": "macro",
+      "impact": "med",
+      "title": "Treasury supply: 2y, 5y and 7y auctions",
+      "why": "The Treasury sells $69B of 2-year, $70B of 5-year and $44B of 7-year notes this week. Weak demand could push yields higher into the minutes."
+    },
+    {
+      "assets": [
+        "BTC",
+        "ETH"
+      ],
+      "cls": "crypto",
+      "impact": "med",
+      "title": "Crypto stuck near $50K after a roughly 43% yearly loss",
+      "why": "Bitcoin traded around $49.6K and ether near $1.58K on Dec 26, with Bitcoin down about 43% in 2026. ETF flow data after the holiday and hawkish Fed minutes are the near-term swing factors."
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2026-12-30",
+      "event": "FOMC minutes (Dec 8-9 meeting)",
+      "importance": 3,
+      "note": "Watch hike path for 2027",
+      "time": "21:00"
+    },
+    {
+      "date": "2026-12-30",
+      "event": "Chicago PMI (Dec); Spain flash CPI",
+      "importance": 1,
+      "time": ""
+    },
+    {
+      "date": "2026-12-31",
+      "event": "China NBS PMIs (Dec); US jobless claims",
+      "importance": 2,
+      "note": "Early close UK; Germany, Japan, Korea shut",
+      "time": ""
+    },
+    {
+      "date": "2027-01-01",
+      "event": "Global markets closed (New Year)",
+      "importance": 1,
+      "time": ""
+    },
+    {
+      "date": "2027-01-08",
+      "event": "US December jobs report",
+      "importance": 3,
+      "time": "15:30"
+    },
+    {
+      "date": "2027-01-13",
+      "event": "US December CPI",
+      "importance": 3,
+      "time": "15:30"
+    },
+    {
+      "date": "2027-01-26",
+      "event": "FOMC meeting begins (decision Jan 27)",
+      "importance": 3,
+      "note": "Hike odds near 85%; date per kalkine, other sources say Jan 27-28",
+      "time": ""
+    }
+  ],
+  "watch": [
+    "FOMC minutes Wed 21:00 Athens",
+    "Treasury 7y auction today",
+    "US-Cuba headlines and Big Tech/AI moves",
+    "Dollar and gold direction",
+    "Thin year-end liquidity",
+    "Bitcoin $50K support"
+  ]
+}
