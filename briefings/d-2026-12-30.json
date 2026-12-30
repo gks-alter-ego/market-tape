@@ -1,0 +1,302 @@
+{
+  "calendar": [
+    {
+      "event": "Europe open: thin year-end trading, Euro Stoxx 50 futures slightly lower",
+      "importance": 1,
+      "time": "09:00"
+    },
+    {
+      "event": "FOMC minutes of the December meeting, when the Fed raised rates",
+      "importance": 3,
+      "note": "Watch the split over 2027 hikes under Chair Warsh",
+      "time": "21:00"
+    },
+    {
+      "event": "FAA airspace restriction over part of Cuba expires",
+      "importance": 1,
+      "note": "Headline risk for travel stocks",
+      "time": "21:00"
+    }
+  ],
+  "date": "2026-12-30",
+  "earnings": [],
+  "generatedAt": "2026-12-30T05:40:00Z",
+  "headline": "Tech slide, 5% yields and Cuba tension ahead of Fed minutes",
+  "kind": "daily",
+  "mood": "risk-off",
+  "recap": [
+    {
+      "date": "2026-12-29",
+      "event": "US stock close",
+      "outcome": "S&P 500 -0.34% to 7,393.40, Nasdaq -0.61% to 24,936.33, Dow -0.05% to 50,455.94"
+    },
+    {
+      "date": "2026-12-29",
+      "event": "US 7-year Treasury note auction ($44B)",
+      "outcome": "Sold at 4.985% yield; 10-year closed near 5.07% vs 5.04% Monday"
+    },
+    {
+      "date": "2026-12-28",
+      "event": "2y and 5y Treasury auctions",
+      "outcome": "Both tailed, meaning weaker demand than expected"
+    },
+    {
+      "date": "2026-12-28",
+      "event": "US November goods trade deficit",
+      "outcome": "Record $162.7B"
+    },
+    {
+      "date": "2026-12-29",
+      "event": "Google disclosure",
+      "outcome": "Intruder copied code from two Gemini models; no sign customer data was reached"
+    }
+  ],
+  "sources": [
+    {
+      "title": "AP: How major US stock indexes fared Tuesday 12/29/2026 (WTOP)",
+      "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-tuesday-12-29-2026/"
+    },
+    {
+      "title": "Yahoo Finance: How major US stock indexes fared Tuesday 12/29/2026",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html"
+    },
+    {
+      "title": "StockTitan: Stock Market Today, December 29, 2026",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
+    },
+    {
+      "title": "The Company Chronicle: S&P 500 and Dow death crosses, 10-year at 5.07%",
+      "url": "https://thecompanychronicle.com/story/stocks-close-death-cross-sp500-dow-yields-5-07-december-29-2026"
+    },
+    {
+      "title": "Reuters via Investing.com: Asia shares stumble, dollar steady ahead of Fed minutes",
+      "url": "https://www.investing.com/news/economy-news/asia-shares-stumble-dollar-steady-ahead-of-fed-minutes-5107001"
+    },
+    {
+      "title": "BusinessToday Malaysia: Asian markets slip ahead of Fed minutes",
+      "url": "https://www.businesstoday.com.my/2026/12/30/asian-markets-slip-ahead-of-fed-minutes/"
+    },
+    {
+      "title": "New Straits Times: Asia shares stumble, dollar steady ahead of Fed minutes",
+      "url": "https://www.nst.com.my/business/corporate/2026/12/1608858/asia-shares-stumble-dollar-steady-ahead-fed-minutes"
+    },
+    {
+      "title": "Market Alleys: Closing Tape, December 29, 2026",
+      "url": "https://marketalleys.com/post/marketalleys-closing-tape-2026-12-29"
+    },
+    {
+      "title": "Gorge News Center (AP): Stocks close lower as Big Tech pulls back",
+      "url": "https://gorgenewscenter.com/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/"
+    },
+    {
+      "title": "Cointelegraph: Gold worst year since 2013, Bitcoin braces for back-to-back annual losses",
+      "url": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses"
+    },
+    {
+      "title": "Newsquawk: Weekly Economic Calendar 28th - 1st January 2027",
+      "url": "https://www.newsquawk.com/headlines/weekly-economic-calendar-28th---1st-january-2027"
+    },
+    {
+      "title": "Hurriyet Daily News (AP): Federal Reserve takes its fight against inflation into 2027",
+      "url": "https://www.hurriyetdailynews.com/federal-reserve-takes-its-fight-against-inflation-into-2027-231060"
+    }
+  ],
+  "summary": "Wall Street fell for a second day as megacap tech and chips sold off and the 10-year yield rose to about 5.07%, with the S&P 500 and Dow forming first death crosses since April 2025. Asia fell again today on AI-trade and cyberattack worries while oil and gold edged lower and the dollar stayed near a 22-month high. The FOMC December minutes at 21:00 Athens are the day's main event before a thin year-end.",
+  "tiles": [
+    {
+      "change": -0.34,
+      "label": "S&P 500",
+      "value": "7,393.40"
+    },
+    {
+      "change": -0.61,
+      "label": "Nasdaq Comp",
+      "value": "24,936.33"
+    },
+    {
+      "change": -0.05,
+      "label": "Dow",
+      "value": "50,455.94"
+    },
+    {
+      "change": 0.78,
+      "label": "VIX",
+      "value": "15.55"
+    },
+    {
+      "change": null,
+      "label": "US 10y yield",
+      "value": "5.07%"
+    },
+    {
+      "change": -0.14,
+      "label": "EUR/USD",
+      "value": "1.0662"
+    },
+    {
+      "change": -0.06,
+      "label": "USD/JPY",
+      "value": "162.67"
+    },
+    {
+      "change": -0.15,
+      "label": "Gold",
+      "value": "$3,536"
+    },
+    {
+      "change": -0.57,
+      "label": "WTI",
+      "value": "$78.48"
+    },
+    {
+      "change": -0.9,
+      "label": "Brent",
+      "value": "$88.57"
+    },
+    {
+      "change": -1.11,
+      "label": "Bitcoin",
+      "value": "$48,087"
+    },
+    {
+      "change": -0.99,
+      "label": "Ether",
+      "value": "$1,539"
+    }
+  ],
+  "tilesNote": "DXY not confirmed, so omitted. EUR/USD, bitcoin and ether come from one aggregator's Dec 29 close; gold, WTI, Brent and USD/JPY are Asian-session Dec 30 levels. No earnings reported yesterday were found.",
+  "top": [
+    {
+      "assets": [
+        "SPX",
+        "NDX",
+        "MU",
+        "NVDA"
+      ],
+      "cls": "stocks",
+      "impact": "high",
+      "title": "Wall Street slips for a second day on Big Tech and chip weakness",
+      "why": "S&P 500 fell 0.34% to 7,393 and the Nasdaq 0.61%, with Micron down 4.5% and Nvidia down 1.2%; about 58% of S&P stocks fell. Asia opened lower today, so tech pressure may carry into the US open."
+    },
+    {
+      "assets": [
+        "US10Y",
+        "TLT"
+      ],
+      "cls": "macro",
+      "impact": "high",
+      "title": "10-year Treasury yield pushes to about 5.07%",
+      "why": "Weak 2y/5y auctions and rate-hike expectations lifted yields; the 30-year is near 5.5%. Higher yields pressure richly valued tech and gold."
+    },
+    {
+      "assets": [
+        "SPX",
+        "DJI"
+      ],
+      "cls": "stocks",
+      "impact": "med",
+      "title": "S&P 500 and Dow flash first death crosses since April 2025",
+      "why": "The 50-day average slipped below the 200-day on both indexes, a technical signal that may attract trend-following selling in thin holiday trade."
+    },
+    {
+      "assets": [
+        "CCL",
+        "USO",
+        "VIX"
+      ],
+      "cls": "macro",
+      "impact": "med",
+      "title": "US strikes on Cuba keep geopolitics in focus",
+      "why": "Trump said patience with Cuba is not unlimited, and travel stocks such as cruise lines are under pressure. Escalation could lift oil and haven demand; de-escalation would relieve travel names."
+    },
+    {
+      "assets": [
+        "SMH",
+        "NVDA",
+        "MU"
+      ],
+      "cls": "stocks",
+      "impact": "high",
+      "title": "US chip export law to China takes effect Friday",
+      "why": "Trump let the bill become law without signature and China threatened countermeasures. Retaliation would hit chip names and test the US-China trade truce extended to July 2027."
+    },
+    {
+      "assets": [
+        "XAU",
+        "DXY",
+        "USDJPY"
+      ],
+      "cls": "commodities",
+      "impact": "med",
+      "title": "Gold hovers near $3,536 on strong dollar and 5% yields",
+      "why": "Gold is heading for its worst year since 2013 as real yields and the dollar rise; the dollar sits near a 22-month high and USD/JPY at 162.7. Hawkish minutes would extend the pressure."
+    },
+    {
+      "assets": [
+        "WTI",
+        "Brent",
+        "XLE"
+      ],
+      "cls": "commodities",
+      "impact": "med",
+      "title": "Oil eases with Brent near $88.6 and WTI near $78.5",
+      "why": "Crude slipped as demand worries offset Middle East supply risks that kept Brent above $85 this month. Tanker attacks or Cuba escalation could reverse the move quickly."
+    },
+    {
+      "assets": [
+        "BTC",
+        "ETH"
+      ],
+      "cls": "crypto",
+      "impact": "med",
+      "title": "Bitcoin stuck below $50K, heading for a second yearly loss",
+      "why": "Bitcoin is near $48K and ether near $1.54K, down about 43% and 47% in 2026, as yields and the dollar weigh on crypto. A break under $48K could trigger more year-end selling."
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2026-12-31",
+      "event": "China NBS manufacturing and services PMIs for December",
+      "importance": 2,
+      "time": ""
+    },
+    {
+      "date": "2026-12-31",
+      "event": "US weekly initial jobless claims",
+      "importance": 2,
+      "time": "15:30"
+    },
+    {
+      "date": "2026-12-31",
+      "event": "New Year's Eve: German, Swiss, Italian, Japanese and Korean markets closed; UK early close",
+      "importance": 1,
+      "time": ""
+    },
+    {
+      "date": "2027-01-01",
+      "event": "New Year's Day: global markets closed; US chip export law to China takes effect",
+      "importance": 2,
+      "time": ""
+    },
+    {
+      "date": "2027-01-04",
+      "event": "First trading day of 2027; IonQ joins S&P MidCap 400",
+      "importance": 1,
+      "time": ""
+    },
+    {
+      "date": "2027-01-05",
+      "event": "Aptiv replaces World Acceptance in S&P SmallCap 600 (before the open)",
+      "importance": 1,
+      "time": ""
+    }
+  ],
+  "watch": [
+    "FOMC minutes at 21:00 Athens: hike-path language",
+    "10-year yield holding above 5%",
+    "Chip stocks ahead of Friday's China export law",
+    "USD/JPY near 163 and intervention risk",
+    "Bitcoin $48K support",
+    "Cuba headlines and oil"
+  ]
+}
