@@ -1,0 +1,265 @@
+{
+  "calendar": [
+    {
+      "event": "US initial jobless claims (expected ~188K)",
+      "importance": 2,
+      "note": "Labor read ahead of January hike decision",
+      "time": "15:30"
+    },
+    {
+      "event": "Last US equity session of 2026 closes",
+      "importance": 2,
+      "note": "Thin liquidity; bond market typically closes early",
+      "time": "23:00"
+    }
+  ],
+  "date": "2026-12-31",
+  "earnings": [],
+  "generatedAt": "2026-12-31T05:30:00Z",
+  "headline": "Hawkish Fed minutes sink stocks; oil slides, dollar at 22-month high",
+  "kind": "daily",
+  "mood": "risk-off",
+  "recap": [
+    {
+      "date": "2026-12-30",
+      "event": "FOMC minutes (Dec 8-9 meeting)",
+      "outcome": "Almost all officials saw further hikes as appropriate; January hike odds rose to about 85% from 63%"
+    },
+    {
+      "date": "2026-12-30",
+      "event": "EIA weekly crude inventories",
+      "outcome": "+4.96M barrels vs -2.1M expected; oil fell about 3%"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bloomberg Markets Wrap: Stocks Fall as Fed Minutes Show Support For Hikes",
+      "url": "https://www.swissinfo.ch/eng/stocks-fall-as-fed-minutes-show-support-for-hikes:-markets-wrap/92612489"
+    },
+    {
+      "title": "Yahoo Finance: Stock market today, Dec 30, 2026",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+    },
+    {
+      "title": "investingLive: Americas FX news wrap 30 Dec",
+      "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-dec-it-s-a-wrap-hawkish-fed-minutes-add-to-stock-market-woes/"
+    },
+    {
+      "title": "FX Leaders: 2026 Market Recap",
+      "url": "https://www.fxleaders.com/news/2026/12/31/2026-market-recap-iran-war-oil-gold-stocks-bitcoin/"
+    },
+    {
+      "title": "Eurasia Business News: Wall Street falls for a third day",
+      "url": "https://eurasiabusinessnews.com/2026/12/31/stock-market-today-december-30-2026-wall-street-falls-for-a-third-day-after-hawkish-fed-minutes/"
+    },
+    {
+      "title": "Reuters via BusinessDay: Wall Street week ahead",
+      "url": "https://businessday.co.za/markets/2026-12-27-wall-street-week-ahead-fed-minutes-to-close-out-volatile-us-stocks-year"
+    },
+    {
+      "title": "Khaleej Times (Reuters): Investors eye Fed minutes",
+      "url": "https://www.khaleejtimes.com/business/wall-street-investors-eye-fed-minutes-to-close-out-volatile-us-stocks-year"
+    },
+    {
+      "title": "AP via WRAL: Fed minutes dominate holiday-shortened week",
+      "url": "https://www.wral.com/news/ap/7e08a-federal-reserve-minutes-dominate-a-holiday-shortened-week-providing-insight-into-inflation-fight/"
+    },
+    {
+      "title": "Headlines Briefing: Public & Private Markets Dec 30, 2026",
+      "url": "https://headlinesbriefing.substack.com/p/public-and-private-markets-wednesday-4a1"
+    },
+    {
+      "title": "Political.org: Fed minutes week preview",
+      "url": "https://political.org/2026/12/26/federal-reserve-minutes-dominate-holiday-shortened-week-as-markets-assess-inflation-fight/"
+    }
+  ],
+  "summary": "Wall Street fell for a third straight session after Fed minutes showed near-universal support for more rate hikes in 2027, with January hike odds near 85%. Oil dropped about 3% on a large US crude inventory build, while the dollar index hit a 22-month high and the 10-year yield held near 5.07%. Today is the last US session of 2026; markets are shut tomorrow.",
+  "tiles": [
+    {
+      "change": -0.84,
+      "label": "S&P 500",
+      "value": "7,331.44"
+    },
+    {
+      "change": -0.83,
+      "label": "Nasdaq",
+      "value": "24,729.82"
+    },
+    {
+      "change": -0.98,
+      "label": "Dow",
+      "value": "49,962.51"
+    },
+    {
+      "change": -1.5,
+      "label": "Russell 2000",
+      "value": "2,645.17"
+    },
+    {
+      "change": null,
+      "label": "US 10y yield",
+      "value": "~5.07%"
+    },
+    {
+      "change": null,
+      "label": "Dollar index",
+      "value": "107.02"
+    },
+    {
+      "change": -0.57,
+      "label": "Gold",
+      "value": "$3,522"
+    },
+    {
+      "change": -1.83,
+      "label": "Silver",
+      "value": "$40.32"
+    },
+    {
+      "change": -3.26,
+      "label": "WTI",
+      "value": "$76.36"
+    },
+    {
+      "change": -2.62,
+      "label": "Brent",
+      "value": "$87.03"
+    },
+    {
+      "change": 0.3,
+      "label": "Bitcoin",
+      "value": "$48,898"
+    },
+    {
+      "change": 1.4,
+      "label": "Ether",
+      "value": "$1,585"
+    }
+  ],
+  "tilesNote": "EUR/USD, today's Asia closes and US futures levels could not be confirmed from sources dated within 2 days, so they are omitted. Levels are Dec 30 closes (bitcoin/ether intraday).",
+  "top": [
+    {
+      "assets": [
+        "SPX",
+        "NDX",
+        "TLT",
+        "GLD"
+      ],
+      "cls": "macro",
+      "impact": "high",
+      "title": "Fed minutes: nearly all officials back further hikes",
+      "why": "The Dec 8-9 minutes showed unanimous support for the latest hike, upside inflation risks and a couple of officials favoring 50bp. CME odds of a January hike jumped to about 85% from 63%, pressuring tech valuations and gold."
+    },
+    {
+      "assets": [
+        "SPX",
+        "NVDA",
+        "META",
+        "CRWD"
+      ],
+      "cls": "stocks",
+      "impact": "high",
+      "title": "Wall Street slides for a third day, tech leads losses",
+      "why": "S&P 500 fell 0.84%, Nasdaq 0.83% and small caps 1.5%, with Nvidia, Meta, Micron and Alphabet down 1-2.5%. Cybersecurity names (Okta, CrowdStrike, Palo Alto) rose 3-5% against the tide."
+    },
+    {
+      "assets": [
+        "WTI",
+        "Brent",
+        "XLE"
+      ],
+      "cls": "commodities",
+      "impact": "high",
+      "title": "Oil falls about 3% on big US inventory build",
+      "why": "EIA crude stocks rose 4.96M barrels versus a 2.1M draw expected, pushing WTI to $76.36 and Brent to $87.03. Houthi attacks on Saudi energy sites did not lift prices, but Gulf tension keeps downside limited."
+    },
+    {
+      "assets": [
+        "DXY",
+        "UST10Y",
+        "USDJPY"
+      ],
+      "cls": "fx",
+      "impact": "high",
+      "title": "Dollar hits 22-month high as yields stay above 5%",
+      "why": "DXY touched 107.02 with the 10-year near 5.07%, reflecting a US rate-hike path unlike other central banks. A strong dollar and high real yields weigh on gold, EM assets and commodities."
+    },
+    {
+      "assets": [
+        "XAU",
+        "XAG"
+      ],
+      "cls": "commodities",
+      "impact": "med",
+      "title": "Gold and silver drop again",
+      "why": "Gold closed near $3,522 (-0.57%), about 37% below its record, and silver fell 1.8% as hike bets lifted the opportunity cost of metals. Gold ends 2026 as one of the worst-performing major assets despite the Iran war."
+    },
+    {
+      "assets": [
+        "BTC",
+        "ETH"
+      ],
+      "cls": "crypto",
+      "impact": "med",
+      "title": "Bitcoin holds near $49k, ether firmer",
+      "why": "Bitcoin rose about 0.3% and ether 1.4% as crypto stayed steady while equities fell. Both end 2026 roughly 43-47% lower, with ETF outflows of about $7.7B for the year weighing on sentiment."
+    },
+    {
+      "assets": [
+        "STOXX600",
+        "KOSPI"
+      ],
+      "cls": "stocks",
+      "impact": "low",
+      "title": "Europe firm, Asia mixed into year-end",
+      "why": "STOXX 600 rose 0.2% to 663.04, near a record close, while Kospi fell 1.2% and China/Hong Kong stocks firmed. Thin holiday volumes can exaggerate moves."
+    },
+    {
+      "assets": [
+        "Brent",
+        "XLE"
+      ],
+      "cls": "macro",
+      "impact": "low",
+      "title": "US-Cuba strike and Gulf shipping risk linger",
+      "why": "A US strike on Cuba raised questions over a key oil and gas shipping route, though analysts see limited near-term market risk. Any escalation could lift energy and defense shares."
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2027-01-01",
+      "event": "US markets closed (New Year's Day); US chip export law takes effect",
+      "importance": 2,
+      "time": ""
+    },
+    {
+      "date": "2027-01-04",
+      "event": "US ISM manufacturing PMI (Dec)",
+      "importance": 2,
+      "note": "Date per usual calendar, not confirmed",
+      "time": ""
+    },
+    {
+      "date": "2027-01-06",
+      "event": "US ISM services / ADP employment (Dec)",
+      "importance": 2,
+      "note": "Dates per usual calendar, not confirmed",
+      "time": ""
+    },
+    {
+      "date": "2027-01-08",
+      "event": "US December jobs report (typical first-Friday timing)",
+      "importance": 3,
+      "note": "Outside 7 days; not confirmed; key for January Fed hike",
+      "time": ""
+    }
+  ],
+  "watch": [
+    "Fed January hike odds (~85%)",
+    "US 10y yield vs 5%",
+    "Dollar index above 107",
+    "Brent below $87 support / Gulf shipping attacks",
+    "Bitcoin $50k level",
+    "Tech/AI selloff into year-end"
+  ]
+}
