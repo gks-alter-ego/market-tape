@@ -1,0 +1,290 @@
+{
+  "calendar": [
+    {
+      "event": "US, European and most Asian markets closed for New Year's Day",
+      "importance": 1,
+      "note": "Thin liquidity; Japan and US/EU markets reopen Jan 4",
+      "time": "00:00"
+    }
+  ],
+  "date": "2027-01-01",
+  "earnings": [],
+  "generatedAt": "2027-01-01T05:35:00Z",
+  "headline": "Stocks end 2026 lower as oil, copper and yields surge",
+  "kind": "daily",
+  "mood": "risk-off",
+  "recap": [
+    {
+      "date": "2026-12-31",
+      "event": "US stocks and Treasuries",
+      "outcome": "S&P 500 -0.9% to 7,265.61; 10y yield +12bp to 5.20%, highest year-end since 1999"
+    },
+    {
+      "date": "2026-12-31",
+      "event": "Oil on Iran strike reports",
+      "outcome": "WTI settled +5.9% at $80.87; Brent about +5% near $89"
+    },
+    {
+      "date": "2026-12-31",
+      "event": "US refined copper tariff",
+      "outcome": "15% tariff announced; copper up about 10% to ~$6.02/lb"
+    },
+    {
+      "date": "2026-12-30",
+      "event": "FOMC December minutes",
+      "outcome": "Pointed to possible further hikes in 2027; S&P fell 0.8% to 7,331.44"
+    }
+  ],
+  "sources": [
+    {
+      "title": "TheStreet Pro: Stock Market Today, Dec 31, 2026",
+      "url": "https://pro.thestreet.com/stock-market-today/2026-12-31"
+    },
+    {
+      "title": "Pittsburgh Post-Gazette (AP): Markets slide, oil soars, yields tick higher",
+      "url": "https://www.post-gazette.com/business/economy/stock-markets-today-december-31-2026-EBZMASGR7TWEXHQMARFKVTYICE/"
+    },
+    {
+      "title": "Unbiased Headlines: S&P 500 closes 2026 up 6.14%",
+      "url": "https://unbiasedheadlines.com/article/sp-500-closes-2026-up-614-after-four-straight-daily-losses-weakest-year-since"
+    },
+    {
+      "title": "StockTitan: Stock Market Today, Dec 31, 2026",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+    },
+    {
+      "title": "BNN Bloomberg: Markets dip, oil soars, yields rise",
+      "url": "https://www.bnnbloomberg.ca/business/2026/12/31/markets-dip-oil-prices-soar-and-us-treasury-yields-rise-to-close-out-a-turbulent-2026/"
+    },
+    {
+      "title": "Washington Times (AP): Markets dip, oil prices soar",
+      "url": "https://www.washingtontimes.com/news/2026/dec/31/markets-dip-oil-prices-soar-treasury-yields-rise-close-turbulent-year/"
+    },
+    {
+      "title": "ABC News (AP): How major US stock indexes fared 12/30/2026",
+      "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12302026-139269383"
+    },
+    {
+      "title": "Kalkine: January Fed hike odds and December minutes",
+      "url": "https://kalkine.com/news/economic-news/why-do-traders-now-see-an-89-chance-of-a-january-fed-hike"
+    },
+    {
+      "title": "Cointelegraph: Gold worst year since 2013, bitcoin back-to-back losses",
+      "url": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses"
+    },
+    {
+      "title": "FinanceFeeds: Crypto Market 2026 Scoreboard",
+      "url": "https://financefeeds.com/crypto-market-2026-scoreboard-bitcoin-down-43-ether-47-xrp-56-with-five-days-left/"
+    },
+    {
+      "title": "TD Economics: Upcoming releases",
+      "url": "https://economics.td.com/domains/economics.td.com/documents/reports/bottom-line/tables/2026-12-24/upcoming.htm"
+    },
+    {
+      "title": "Thrive in Markets: Week of Jan 4-8, 2027 calendar",
+      "url": "https://thriveinmarkets.com/calendar/2027-01-04/"
+    },
+    {
+      "title": "Newsquawk: Calendar of Key Events, January 2027",
+      "url": "https://www.newsquawk.com/headlines/newsquawk-calendar-of-key-events---january-2027"
+    }
+  ],
+  "summary": "Wall Street closed 2026 on its fourth straight daily drop, with the S&P 500 down 0.9% and the 10-year yield at 5.20%, a year-end high since 1999. Oil jumped about 6% on reports of possible new US strikes on Iran, and copper spiked on a new US tariff. Most global markets are closed for New Year's Day, so liquidity is thin until the Jan 4 reopening.",
+  "tiles": [
+    {
+      "change": -0.9,
+      "label": "S&P 500",
+      "value": "7,265.61"
+    },
+    {
+      "change": -0.88,
+      "label": "Dow",
+      "value": "49,520.78"
+    },
+    {
+      "change": -1,
+      "label": "Nasdaq Comp",
+      "value": "-1.0% on day"
+    },
+    {
+      "change": null,
+      "label": "US 10y yield",
+      "value": "5.20%"
+    },
+    {
+      "change": null,
+      "label": "US 2y yield",
+      "value": "4.98%"
+    },
+    {
+      "change": 0.5,
+      "label": "Dollar index",
+      "value": "~107.5"
+    },
+    {
+      "change": 1.4,
+      "label": "Gold",
+      "value": "~$3,585"
+    },
+    {
+      "change": 5.9,
+      "label": "WTI",
+      "value": "$80.87"
+    },
+    {
+      "change": 5.3,
+      "label": "Brent",
+      "value": "~$88.81"
+    },
+    {
+      "change": 10,
+      "label": "Copper",
+      "value": "~$6.02/lb"
+    },
+    {
+      "change": 1.9,
+      "label": "Bitcoin (futures)",
+      "value": "~$49,400"
+    },
+    {
+      "change": null,
+      "label": "VIX",
+      "value": "17.69"
+    }
+  ],
+  "tilesNote": "Markets closed Jan 1 (no live Asia/Europe/futures levels). Nasdaq level, EUR/USD and ether could not be confirmed and are omitted. Brent is a morning-of-Dec-31 level.",
+  "top": [
+    {
+      "assets": [
+        "WTI",
+        "Brent",
+        "XLE"
+      ],
+      "cls": "commodities",
+      "impact": "high",
+      "title": "Oil jumps ~6% on reports Trump weighs new Iran strikes",
+      "why": "Reports of possible US strikes over attacks on ships near the Strait of Hormuz sent WTI to $80.87 and Brent near $89. Higher oil feeds inflation worries and supports a hawkish Fed, while energy was the only S&P sector to rise."
+    },
+    {
+      "assets": [
+        "US10Y",
+        "TLT",
+        "DXY"
+      ],
+      "cls": "macro",
+      "impact": "high",
+      "title": "10-year yield ends 2026 at 5.20%, highest year-end since 1999",
+      "why": "Yields rose 12bp on Dec 31 after the hawkish FOMC minutes and weak auction demand earlier in the week. Rising yields pressure growth and tech valuations and keep the dollar firm."
+    },
+    {
+      "assets": [
+        "SPX",
+        "NDX",
+        "DJI"
+      ],
+      "cls": "stocks",
+      "impact": "high",
+      "title": "S&P 500 closes down 0.9% at 7,265.61, fourth straight monthly loss",
+      "why": "The index finished 2026 up 6.1%, its weakest year since 2022, with about 88% of S&P stocks falling on the last day. The losing streak is the longest at year-end since 1941 and shows weak breadth heading into January."
+    },
+    {
+      "assets": [
+        "HG",
+        "FCX",
+        "CARR",
+        "LII"
+      ],
+      "cls": "commodities",
+      "impact": "med",
+      "title": "US 15% tariff on refined copper sends copper up ~10%",
+      "why": "Copper surged to about $6.02/lb and Freeport-McMoRan rose 12.5%. Heavy copper users such as Carrier and Lennox fell about 4%, and tariffs add to input-cost inflation risk."
+    },
+    {
+      "assets": [
+        "FF",
+        "USD",
+        "SPX"
+      ],
+      "cls": "macro",
+      "impact": "high",
+      "title": "Fed minutes point to more hikes; January hike priced ~85%",
+      "why": "December minutes showed officials leaning toward further increases in 2027 after the rate reached 4.00%-4.25%. Markets price about an 85% chance of a hike on Jan 26-27, a headwind for equities, gold and crypto."
+    },
+    {
+      "assets": [
+        "XAU",
+        "GLD"
+      ],
+      "cls": "commodities",
+      "impact": "med",
+      "title": "Gold heads for worst year since 2013 despite Dec 31 bounce",
+      "why": "Gold rose about 1.4% to roughly $3,585 but is down about 19% for 2026 as a strong dollar and high real yields weigh. A further rise in yields would keep it under pressure."
+    },
+    {
+      "assets": [
+        "DXY",
+        "EURUSD"
+      ],
+      "cls": "fx",
+      "impact": "med",
+      "title": "Dollar index at ~107.5, highest since Feb 2025",
+      "why": "The dollar rose about 0.5% on Fed-hike bets and safe-haven demand, and the euro is down about 9.8% for 2026. A stronger dollar tightens financial conditions and weighs on commodities and EM assets."
+    },
+    {
+      "assets": [
+        "BTC",
+        "ETH",
+        "IBIT"
+      ],
+      "cls": "crypto",
+      "impact": "med",
+      "title": "Bitcoin near $49K after a ~45% drop in 2026; ETFs saw first net outflow year",
+      "why": "Bitcoin futures rose about 1.9% to around $49,400, but the year is a second straight annual loss, with spot ETFs in net outflows. Higher yields and a hawkish Fed are the main risk to any New Year rebound."
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2027-01-04",
+      "event": "S&P Global US Manufacturing PMI (Dec, final)",
+      "importance": 1,
+      "note": "Prior 52.2; US markets and ETFs reopen",
+      "time": "16:45"
+    },
+    {
+      "date": "2027-01-05",
+      "event": "US ISM Manufacturing PMI (Dec)",
+      "importance": 3,
+      "note": "Consensus 54.7, prior 55.4",
+      "time": "17:00"
+    },
+    {
+      "date": "2027-01-05",
+      "event": "US JOLTS job openings (Nov)",
+      "importance": 2,
+      "note": "Prior 7.74M",
+      "time": "17:00"
+    },
+    {
+      "date": "2027-01-06",
+      "event": "US ADP employment change (Dec)",
+      "importance": 2,
+      "note": "Prior 76K",
+      "time": "15:15"
+    },
+    {
+      "date": "2027-01-08",
+      "event": "US December jobs report (nonfarm payrolls)",
+      "importance": 3,
+      "note": "Key input for the Jan 26-27 Fed hike decision",
+      "time": "15:30"
+    }
+  ],
+  "watch": [
+    "Jan 4 reopening: follow-through on oil, yields and copper",
+    "Iran/Strait of Hormuz headlines",
+    "10y yield vs 5.2% year-end level",
+    "Jan 5 ISM manufacturing and Jan 8 jobs report",
+    "Fed Jan 26-27 hike odds (~85%)",
+    "Bitcoin holding $49-50K"
+  ]
+}
