@@ -1,0 +1,282 @@
+{
+  "calendar": [
+    {
+      "event": "Token unlocks: BTW (about $72.2M, 3.16% of supply) and ENA (about $5.3M)",
+      "importance": 1,
+      "note": "New supply can weigh on these tokens; exact times not confirmed.",
+      "time": ""
+    }
+  ],
+  "date": "2027-01-02",
+  "edition": "crypto",
+  "generatedAt": "2027-01-02T07:55:00Z",
+  "headline": "Bitcoin slides below $47K as US strikes on Iran hit thin weekend markets",
+  "kind": "daily",
+  "mood": "risk-off",
+  "recap": [
+    {
+      "date": "2026-12-30",
+      "event": "Fed minutes and bitcoin's year-end spike",
+      "outcome": "Nearly all Fed officials saw further rate hikes as possibly appropriate; bitcoin briefly topped $51,000, then reversed."
+    },
+    {
+      "date": "2026-12-30",
+      "event": "South Korea ruling on Naver's takeover of Upbit's parent",
+      "outcome": "Blocked by the Fair Trade Commission; the deal valued Dunamu at about $11.3 billion."
+    },
+    {
+      "date": "2026-12-31",
+      "event": "Bitcoin's 2026 close",
+      "outcome": "Closed the year near $49,300, down about 43.6%; bonds sold off as Trump approved copper tariffs."
+    },
+    {
+      "date": "2027-01-01",
+      "event": "Iran strike reports and long liquidations",
+      "outcome": "Bitcoin closed 1 Jan at $47,346 (−4.01%) after $102M of futures liquidations."
+    },
+    {
+      "date": "2027-01-01",
+      "event": "Ripple escrow unlock",
+      "outcome": "1 billion XRP released, with about 700 million reportedly returned to escrow."
+    },
+    {
+      "date": "2027-01-02",
+      "event": "Trump confirms US strikes on Iran",
+      "outcome": "Bitcoin slipped to about $46,750, down more than 5% in 24 hours; oil contracts rose."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CoinDesk: latest crypto news and price ticker (2 Jan)",
+      "url": "https://www.coindesk.com/webinars/icos-whats-next-webinar/"
+    },
+    {
+      "title": "Crypto Times: Bitcoin enters 2027 near $46,800",
+      "url": "https://www.cryptotimes.io/2027/01/02/bitcoin-price-today-bitcoin-enters-2027-near-46800-after-sharp-weekly-drop/"
+    },
+    {
+      "title": "Rio Times: Crypto markets, 1 January 2027",
+      "url": "https://www.riotimesonline.com/crypto-markets-bitcoin-majors-friday-january-1-2027/"
+    },
+    {
+      "title": "KuCoin: Crypto Daily Market Report, 30 December 2026",
+      "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-30-2026"
+    },
+    {
+      "title": "Cryptonews: US spot bitcoin ETFs head for first year of net outflows",
+      "url": "https://cryptonews.com/news/us-spot-bitcoin-etfs-first-annual-net-outflow-2026/"
+    },
+    {
+      "title": "Cointelegraph: Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
+      "url": "https://cointelegraph.com/news/bitcoin-etf-inflow-streak-449-million-three-day"
+    },
+    {
+      "title": "BleepingComputer: Coinbase says Christmas Day hack didn't affect customer funds",
+      "url": "https://bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers"
+    },
+    {
+      "title": "FinanceFeeds: Coinbase confirms $87.5M loss from Solana deposit bug",
+      "url": "https://financefeeds.com/coinbase-confirms-87-5-million-loss-from-solana-deposit-bug-traces-attackers-earliest-tests-to-may-2025/"
+    },
+    {
+      "title": "Cryptonews.net (BSC News): XRP escrow frees 1 billion on 1 January",
+      "url": "https://cryptonews.net/news/altcoins/33963975/"
+    },
+    {
+      "title": "Cointelegraph: Ethereum to pause attester slashing on 7 January",
+      "url": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns/"
+    },
+    {
+      "title": "Unchained: Ethereum Foundation tells validators to update before 7 January",
+      "url": "https://unchainedcrypto.com/ethereum-foundation-tells-validators-to-update-before-a-slashing-penalty-pause-on-jan-7/"
+    },
+    {
+      "title": "Reuters via Zawya: South Korea blocks Naver's $11bn takeover of crypto exchange operator",
+      "url": "https://zawya.com/en/world/the-future-of-crypto/south-korea-blocks-navers-11bln-takeover-of-crypto-exchange-operator-3340086"
+    },
+    {
+      "title": "PrimeXBT: Bitcoin starts 2027 below $50,000",
+      "url": "https://primexbt.com/news/bitcoin-starts-2027-below-50000-with-us-data-and-a-fed-meeting-ahead"
+    },
+    {
+      "title": "Publish0x: Iran strike fears wipe out $102M in longs",
+      "url": "https://www.publish0x.com/cryptopromoter/bitcoin-starts-2027-below-50-dollars-000-cents-as-iran-strik-xnjggdj"
+    }
+  ],
+  "summary": "Crypto is the only big market open this weekend and it is taking the hit from fresh US strikes on Iran: bitcoin is near $46,750, down about 5% in 24 hours, with ether, Solana and XRP down 3.5–5%. The fall comes on top of a bond sell-off on New Year's Eve, hawkish Fed minutes and a 10-year US yield above 5%, so both geopolitics and interest rates are working against risk assets. Leveraged long positions were flushed out after bitcoin failed above $51,000 on 30 December, and sentiment gauges sit in extreme fear. US spot bitcoin ETFs have just finished their first calendar year of net outflows, so Monday's flows will show whether institutions buy this dip. Next week also brings an Ethereum upgrade on Thursday and the US jobs report on Friday.",
+  "tiles": [
+    {
+      "change": -5.33,
+      "label": "Bitcoin",
+      "value": "$46,753"
+    },
+    {
+      "change": -5,
+      "label": "Ether",
+      "value": "$1,519"
+    },
+    {
+      "change": -4.7,
+      "label": "Solana",
+      "value": "$57.31"
+    },
+    {
+      "change": -3.54,
+      "label": "XRP",
+      "value": "$0.71"
+    },
+    {
+      "change": -4.41,
+      "label": "CoinDesk 20 index",
+      "value": "1,312.83"
+    },
+    {
+      "change": null,
+      "label": "Fear & Greed (30 Dec)",
+      "value": "10 · extreme fear"
+    },
+    {
+      "change": null,
+      "label": "BTC ETFs, 2026 net flow (to 24 Dec)",
+      "value": "−$7.45B"
+    }
+  ],
+  "tilesNote": "Prices from CoinDesk's market ticker on Saturday morning, 2 Jan, with the move over 24 hours; CoinGecko showed bitcoin at $46,831 at about the same time. Fear & Greed is KuCoin's 30 Dec reading. ETF figure is Farside data through 24 Dec; flows after that were small.",
+  "top": [
+    {
+      "assets": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP"
+      ],
+      "cls": "crypto",
+      "impact": "high",
+      "title": "US strikes on Iran knock bitcoin below $47,000",
+      "why": "President Trump confirmed new missile, air and drone strikes on Iran while US stock and bond markets were shut for the holiday, and oil contracts rose. Crypto trades around the clock, so it absorbed the first reaction: bitcoin fell about 5% to roughly $46,750, ether 5% to $1,519, Solana 4.7% to $57.31 and XRP 3.5% to $0.71. In past flare-ups crypto has sold off as a risk asset first and steadied once tensions eased, so the direction from here depends on whether the weekend brings escalation or calm. The levels traders are watching are $45,000 and then the 5 December closing low at $43,018."
+    },
+    {
+      "assets": [
+        "BTC",
+        "ETH"
+      ],
+      "cls": "crypto",
+      "impact": "high",
+      "title": "Rates are a second headwind: bond sell-off, hawkish Fed, 10-year yield above 5%",
+      "why": "The last sessions of 2026 were rough for bonds: the 10-year US yield briefly hit 5.105% on 29 December, Fed minutes on 30 December showed nearly all officials think further rate hikes may be appropriate, and New Year's Eve brought another bond sell-off as Trump approved copper tariffs. Bitcoin had jumped above $51,000 on 30 December but reversed and closed the year near $49,300, down about 44% in 2026. Higher yields and a stronger dollar pull money away from assets that pay no income, which is why crypto struggled even before the Iran news. Friday's US jobs report is the next test: a strong number would add to rate-hike bets and pressure prices, a weak one would give relief."
+    },
+    {
+      "assets": [
+        "BTC"
+      ],
+      "cls": "crypto",
+      "impact": "med",
+      "title": "Leverage flushed: $102M of bitcoin futures liquidated, mostly longs",
+      "why": "About $102 million of bitcoin futures positions were force-closed on 1 January, roughly $90 million of them bets on higher prices, after the failed move above $51,000. Sentiment is already very weak: the Fear & Greed index read 10 (extreme fear) on 30 December, and the Coinbase premium, a gauge of US buying, has been negative for a record 98 days. With less leverage left in the market, the risk of a chain reaction of forced selling is lower, and extreme fear has often come before bounces. But Polymarket traders still price a 77% chance of a dip to $45,000 in January, so the market expects more downside first."
+    },
+    {
+      "assets": [
+        "BTC",
+        "ETH"
+      ],
+      "cls": "crypto",
+      "impact": "med",
+      "title": "Spot bitcoin ETFs end 2026 with their first yearly net outflow",
+      "why": "US spot bitcoin ETFs lost a net $7.45 billion in 2026 through 24 December, after taking in $35.25 billion in 2024 and $21.35 billion in 2025; November's $6.20 billion outflow was the worst month since launch, and ether ETFs lost $1.71 billion over the year. There was a small late recovery, with about $449 million of inflows over three sessions to 28 December, followed by small outflows on 29 and 31 December. These funds are now the main way institutions buy and sell bitcoin, so their flows act as a daily measure of demand. Monday 4 January is the first US session of 2027: inflows after this weekend's drop would support a rebound, while renewed outflows would point to further weakness."
+    },
+    {
+      "assets": [
+        "SOL"
+      ],
+      "cls": "crypto",
+      "impact": "med",
+      "title": "Solana: Coinbase details $87.5M loss from a Solana deposit bug; SOL below $60",
+      "why": "Coinbase said the Christmas Day attacker exploited a flaw in how the exchange credits Solana token deposits, making 298 fake deposits across 54 accounts and draining about $87.5 million of Coinbase's own money; customer funds were not touched. Coinbase blocked 42 of the fake deposits worth $16.2 million and reversed about $11 million more, and says the bug is fixed. The fault was in Coinbase's software and not in the Solana network, but it has other exchanges re-checking how they verify Solana deposits, which can mean slower or paused deposits. SOL trades at $57.31 after ending 2026 down 52%; $60 is the level it needs to reclaim to ease the downtrend."
+    },
+    {
+      "assets": [
+        "XRP"
+      ],
+      "cls": "crypto",
+      "impact": "low",
+      "title": "XRP: monthly 1 billion escrow release lands as price slips to $0.71",
+      "why": "Ripple's escrow released 1 billion XRP on 1 January, the first of twelve scheduled releases this year, and reports say about 700 million went straight back into escrow, the same pattern as every month of 2026. That leaves roughly 300 million XRP with Ripple and about 29.8 billion still locked, so the extra supply reaching the market is limited. The bigger problem is demand: XRP lost about 9% in the last week of 2026 and is down another 3.5% today at $0.71. It needs a sustained move back above $0.75 to regain momentum; until then rallies are likely to be sold."
+    },
+    {
+      "assets": [
+        "ETH"
+      ],
+      "cls": "crypto",
+      "impact": "low",
+      "title": "Ethereum upgrade on 7 January pauses a validator penalty",
+      "why": "Ethereum will activate EIP-8560 on Thursday 7 January at 08:27 Athens time, temporarily switching off automatic slashing, the penalty for validators that cast conflicting votes. Developers are doing this as a precaution against forged signatures while the network moves to quantum-resistant signatures; the penalty should return with the Izar upgrade expected in the first quarter, and the larger Glamsterdam upgrade is set for 26 January. Validators must update their software beforehand, while ordinary holders need do nothing. The direct price effect should be small, but a smooth upgrade would help confidence in ether, which is down 5% today at $1,519."
+    },
+    {
+      "assets": [
+        "BTC",
+        "ETH"
+      ],
+      "cls": "crypto",
+      "impact": "med",
+      "title": "Quantum-security worries stay in focus for bitcoin",
+      "why": "US agencies led by the NSA called this week for an urgent move to post-quantum encryption and a faster phase-out of older methods. Bitcoin developers updated their Waystone proposal, the plan to protect bitcoin against quantum computers, and say a rough consensus is in sight. Fear that future computers could break crypto's encryption was one of the drivers of December's sell-off and of some high-profile exits. Visible progress on a fix lowers that long-term risk and would remove one reason for selling, though any upgrade is still months away."
+    },
+    {
+      "assets": [
+        "BTC",
+        "ETH"
+      ],
+      "cls": "crypto",
+      "impact": "low",
+      "title": "Regulation: South Korea blocks Naver–Upbit deal; US court halts stock perpetuals",
+      "why": "South Korea's competition regulator blocked Naver's $11.3 billion takeover of Dunamu, which runs Upbit, the exchange handling about 70% of the country's crypto trading, citing risks to competition in payments and a future won stablecoin. In the US, a New York federal court halted single-stock perpetual futures from Kalshi, Coinbase and Bitnomial, and New York said its stablecoin rules meet the federal GENIUS Act standard. Several exchanges warned European users they face trading and withdrawal limits if they have not submitted required tax details. None of this moves prices today, but together it shows regulators tightening their grip on exchanges, which matters for Coinbase and for trading volumes."
+    },
+    {
+      "assets": [
+        "BTC"
+      ],
+      "cls": "crypto",
+      "impact": "low",
+      "title": "More hacks: $36M Bittensor theft, Lightning wallet breach",
+      "why": "Bittensor's founder pledged to repay users after a reported $36 million theft of TAO tokens, with part of the funds reportedly recovered. Alby said attackers reached its systems and its hosted Lightning nodes lost 3.23 BTC, and Kaspersky flagged a fake Android VPN app that reads wallet keys. Each loss is small next to the Coinbase incident, but a run of thefts over the holidays adds to the damage to confidence after a year of hacks. Keeping funds off lightly used apps and checking app sources is the practical lesson."
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2027-01-04",
+      "event": "US stock markets reopen; first spot crypto ETF flows of 2027",
+      "importance": 2,
+      "note": "Shows whether institutions buy the weekend dip.",
+      "time": ""
+    },
+    {
+      "date": "2027-01-06",
+      "event": "Yen-backed stablecoin JPYSC launches on Ethereum mainnet",
+      "importance": 1,
+      "time": ""
+    },
+    {
+      "date": "2027-01-07",
+      "event": "Ethereum upgrade (EIP-8560) pauses automatic attester slashing",
+      "importance": 2,
+      "note": "Validators must update their software before it activates.",
+      "time": "08:27"
+    },
+    {
+      "date": "2027-01-08",
+      "event": "US December jobs report",
+      "importance": 3,
+      "note": "Time not confirmed, usually 15:30 Athens. The Fed is in hiking mode (target range 4.00–4.25%).",
+      "time": ""
+    }
+  ],
+  "watch": [
+    "Bitcoin at $45,000: a break opens the way to the 5 December closing low at $43,018.",
+    "News from Iran and the oil price over the weekend: escalation would extend the sell-off, calm could bring a relief bounce.",
+    "Monday's spot bitcoin and ether ETF flows, the first of 2027, for signs of institutional dip-buying.",
+    "Solana at $60 and XRP at $0.75: both need to reclaim these levels to ease their downtrends.",
+    "Thursday 7 January, 08:27 Athens: the Ethereum upgrade should pass without missed blocks or validator problems.",
+    "Friday 8 January: the US jobs report, with a strong number adding to rate-hike bets that weigh on crypto.",
+    "The US 10-year yield around 5%: a move higher on Monday would add pressure on all risk assets."
+  ]
+}
